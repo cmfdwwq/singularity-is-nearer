@@ -1,0 +1,36 @@
+Items in U.S. City Average (CPIAUCSL),” retrieved from FRED, Federal Reserve Bank of St. Louis,
+updated April 12, 2023, https://fred.stlouisfed.org/series/CPIAUCSL.
+1939  Z2
+Real price: $50,489.31
+Computations per second: 0.33
+Computations/second/dollar: 0.0000065
+Price source: Jane Smiley, The Man Who Invented the Computer: The Biography of John Atanasoff,
+Digital Pioneer (New York: Doubleday, 2010), loc. 638, Kindle (v3.1_r1); “Purchasing Power
+Comparisons of Historical Monetary Amounts,” Deutsche Bundesbank, accessed December 20,
+2021, https://www.bundesbank.de/en/statistics/economic-activity-and-prices/producer-and-consumer-
+prices/purchasing-power-comparisons-of-historical-monetary-amounts-795290#tar-5; “Purchasing
+Power Equivalents of Historical Amounts in German Currencies,” Deutsche Bundesbank, 2021,
+https://www.bundesbank.de/resource/blob/622372/154f0fc435da99ee935666983a5146a2/mL/purchai
+sing-power-equivalents-data.pdf; Lawrence H. Officer, “Exchange Rates,” in Historical Statistics of
+the United States, Millennial Edition, ed. Susan B. Carter et al. (Cambridge, UK: Cambridge
+University Press, 2002), reproduced in Harold Marcuse, “Historical Dollar-to-Marks Currency
+Conversion Page,” University of California, Santa Barbara, updated October 7, 2018,
+https://marcuse.faculty.history.ucsb.edu/projects/currency.htm; “Euro to US Dollar Spot Exchange
+Rates for 2020,” Exchange Rates UK, accessed December 20, 2021,
+https://www.exchangerates.org.uk/EUR-USD-spot-exchange-rates-history-2020.html. In purchasing
+power, 7,000 reichsmarks was equivalent to about 30,100 euros in 2020. This averages $40,124 in
+early 2023 US dollars. This has the advantage of avoiding the commensurability problem posed by
+purchasing power differences between Nazi Germany and the United States. But it has the
+disadvantage of focusing on price levels, which were largely set by the totalitarian government, with
+rationing and black market transactions limiting the relevance of nominal prices. By exchange rates,
+7,000 reichsmarks in 1939 averaged $2,800, which is the equivalent of $60,853 in early 2023. This
+has the advantage of avoiding distortions from Germany’s totalitarian war economy, but the
+disadvantage of introducing uncertainty due to differing purchasing power between the two
+currencies. Because the advantages and disadvantages of both figures are complementary, and
+because there is no clear principle by which to judge which is the most representative of relevant
+ground truth, this chart uses the average of the two: $50,489.
+Performance source: Horst Zuse, “Z2,” Horst-Zuse.Homepage.t-online.de, accessed December 20,
+2021, http://www.horst-zuse.homepage.t-online.de/z2.html.
+1941  Z3
+Real price: $136,849.13
+Computations per second: 1.25

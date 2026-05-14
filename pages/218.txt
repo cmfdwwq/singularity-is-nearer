@@ -1,0 +1,24 @@
+CHAPTER 5
+THE FUTURE OF JOBS: GOOD OR BAD?
+THE CURRENT REVOLUTION
+The convergent technologies of the next two decades will create enormous
+prosperity and material abundance around the world. But these same forces
+will also unsettle the global economy, forcing society to adapt at an
+unprecedented pace.
+In 2005, the year The Singularity Is Near was released, DARPA awarded
+a $2 million prize to a Stanford team that won its grand challenge race for
+autonomous vehicles.[1] At the time, self-driving cars were still science
+fiction as far as the public was concerned, and even many experts believed
+they were as far as a century away. But when Google launched an ambitious
+AI-driven project in 2009, progress began to rapidly accelerate. The project
+became an independent company called Waymo, which by 2020 was
+offering fully autonomous ride-hailing taxis to the public in the Phoenix
+area, followed by expansion to San Francisco.[2] By the time you read this,
+its passenger service will have expanded to Los Angeles and possibly other
+cities.[3]
+Waymo’s self-driving vehicles have traveled well over 20 million fully
+autonomous miles at the time of this writing (a figure that is rapidly
+increasing—one of the challenges in writing this book!).[4] This real-world
+experience provided a basis for Waymo to create and fine-tune a realistic
+simulator—a virtual environment that can re-create the many vagaries of
+driving.

@@ -1,0 +1,32 @@
+for Disease Control. The GRRT, as it is known, was formed in response to
+the 2014–2016 Ebola virus outbreak in West Africa. The team is able to
+rapidly deploy anywhere in the world and provide high-level expertise to
+assist local authorities in the identification, containment, and treatment of
+threatening disease outbreaks.
+As for deliberately released viruses, the overall federal bioterrorism
+defense efforts of the United States are coordinated through the National
+Interagency Confederation for Biological Research (NICBR). One of the
+most important institutions in this work is the United States Army Medical
+Research Institute of Infectious Diseases (USAMRIID). I have worked with
+them (via the Army Science Board) to provide advice on developing better
+capabilities to quickly respond in the event of such an outbreak.[30]
+When such an outbreak occurs, millions of lives depend on how quickly
+authorities can analyze the virus and form a strategy for containment and
+treatment. Fortunately, the speed of virus sequencing is following a long-
+term trend of acceleration. It took thirteen years after its discovery to
+sequence full-length genome of HIV in 1996, and only thirty-one days to
+sequence the SARS virus in 2003, and we can now sequence many
+biological viruses in a single day.[31] A rapid response system would entail
+capturing a new virus, sequencing it in about a day, and then quickly
+designing medical countermeasures.
+One strategy for treatment is to use RNA interference, which consists of
+small pieces of RNA that can destroy the messenger RNA expressing a gene
+(based on the observation that viruses are analogous to disease-causing
+genes).[32] Another approach is an antigen-based vaccine that targets
+distinctive protein structures on the surface of a virus.[33] As discussed in
+the previous chapter, AI-augmented drug discovery can already enable
+potential vaccines or therapies for a newly emerging viral outbreak to be
+identified in a matter of days or weeks—hastening the start of the much
+longer process of clinical trials. Later in the 2020s, though, we will have the
+technology to accelerate an increasing proportion of the clinical trial
+pipeline via simulated biology.

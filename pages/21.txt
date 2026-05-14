@@ -1,0 +1,28 @@
+THE BIRTH OF AI
+In 1950, the British mathematician Alan Turing (1912–1954) published an
+article in Mind titled “Computing Machinery and Intelligence.”[1] In it,
+Turing asked one of the most profound questions in the history of science:
+“Can machines think?” While the idea of thinking machines dates back at
+least as far as the bronze automaton Talos in Greek myth,[2] Turing’s
+breakthrough was boiling the concept down to something empirically
+testable. He proposed using the “imitation game”—which we now know as
+the Turing test—to determine whether a machine’s computation was able to
+perform the same cognitive tasks that our brains can. In this test, human
+judges interview both the AI and human foils using instant messaging
+without seeing whom they are talking to. The judges then pose questions
+about any subject matter or situation they wish. If after a certain period of
+time the judges are unable to tell which was the AI responder and which
+were the humans, then the AI is said to have passed the test.
+By transforming this philosophical idea into a scientific one, Turing
+generated tremendous enthusiasm among researchers. In 1956, mathematics
+professor John McCarthy (1927–2011) proposed a two-month, ten-person
+study to be conducted at Dartmouth College, in Hanover, New Hampshire.
+[3] The goal was the following:
+The study is to proceed on the basis of the conjecture that every
+aspect of learning or any other feature of intelligence can in principle
+be so precisely described that a machine can be made to simulate it.
+An attempt will be made to find how to make machines use
+language, form abstractions and concepts, solve kinds of problems
+now reserved for humans, and improve themselves.[4]
+In preparing for the conference, McCarthy proposed that this field,
+which would ultimately automate every other field, be called “artificial

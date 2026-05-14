@@ -1,0 +1,80 @@
+170. Pinker, Better Angels of Our Nature, 193–98.
+BACK TO NOTE REFERENCE 170
+171. Pinker, Better Angels of Our Nature, 175–77, 580–92; Peter Singer, The Expanding Circle:
+Ethics, Evolution, and Moral Progress (Princeton, NJ: Princeton University Press, 1981).
+BACK TO NOTE REFERENCE 171
+172. For several more detailed summaries of recent applications of AI to materials discovery for
+solar electricity and energy storage, see Elizabeth Montalbano, “AI Enables Design of Spray-on
+Coating That Can Generate Solar Energy,” Design News, December 26, 2019,
+https://www.designnews.com/materials-assembly/ai-enables-design-spray-coating-can-
+generate-solar-energy; Shinji Nagasawa, Eman Al-Naamani, and Akinori Saeki, “Computer-
+Aided Screening of Conjugated Polymers for Organic Solar Cell: Classification by Random
+Forest,” Journal of Physical Chemistry Letters 9, no. 10 (May 7, 2018): 2639–46,
+https://doi.org/10.1021/acs.jpclett.8b00635; Geun Ho Gu et al., “Machine Learning for
+Renewable Energy Materials,” Journal of Materials Chemistry A 7, no. 29 (April 30, 2019):
+17096–117, https://doi.org/10.1039/C9TA02356A; Ziyi Luo et al., “A Survey of Artificial
+Intelligence Techniques Applied in Energy Storage Materials R&D,” Frontiers in Energy
+Research 8, no. 116 (July 3, 2020), https://doi.org/10.3389/fenrg.2020.00116; An Chen, Xu
+Zhang, and Zhen Zhou, “Machine Learning: Accelerating Materials Development for Energy
+Storage 
+and 
+Conversion,” 
+InfoMat 
+2, 
+no. 
+3 
+(February 
+23, 
+2020): 
+553–76,
+https://doi.org/10.1002/inf2.12094; Xinyi Yang et al., “Development Status and Prospects of
+Artificial Intelligence in the Field of Energy Conversion Materials,” Frontiers in Energy
+Research 8, no. 167 (July 31, 2020), https://doi.org/10.3389/fenrg.2020.00167; Teng Zhou,
+Zhen Song, and Kai Sundmacher, “Big Data Creates New Opportunities for Materials
+Research: A Review on Methods and Applications of Machine Learning for Materials Design,”
+Engineering 5, no. 6 (December 2019): 1017–26, https://doi.org/10.1016/j.eng.2019.02.011.
+BACK TO NOTE REFERENCE 172
+173. Hannah Ritchie and Max Roser, “Renewable Energy,” Our World in Data, accessed April 28,
+2023, 
+https://ourworldindata.org/renewable-energy; 
+International 
+Energy 
+Agency
+Statistics/OECD, “Electricity Production from Renewable Sources, Excluding Hydroelectric
+(% 
+of 
+Total),” 
+retrieved 
+from 
+Worldbank.org, 
+2014,
+https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS; BP Statistical Review of World
+Energy 2021 (London: BP, 2021), 64–65, https://www.bp.com/content/dam/bp/business-
+sites/en/global/corporate/pdfs/energy-economics/statistical-review/bp-stats-review-2021-full-
+report.pdf; BP, “Statistical Review of World Energy—All Data, 1965–2021,” from BP
+Statistical 
+Review 
+of 
+World 
+Energy 
+2022 
+(London: 
+BP, 
+2022),
+https://www.bp.com/content/dam/bp/business-sites/en/global/corporate/xlsx/energy-
+economics/statistical-review/bp-stats-review-2022-all-data.xlsx.
+BACK TO NOTE REFERENCE 173
+174. BP 
+Statistical 
+Review 
+of 
+World 
+Energy 
+2022 
+(London: 
+BP, 
+2022): 
+45, 
+51,
+https://www.bp.com/content/dam/bp/business-sites/en/global/corporate/pdfs/energy-
+economics/statistical-review/bp-stats-review-2022-full-report.pdf; BP Statistical Review of

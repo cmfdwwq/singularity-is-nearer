@@ -1,0 +1,33 @@
+almost nothing. It doesn’t cost Facebook any more money to connect you to
+one thousand friends than to connect you to only one hundred. So they give
+the public free access and cover their marginal costs with ads.
+Even though such services are free to consumers, we can approximate
+people’s willingness to pay for them (also known as consumer surplus) by
+looking at their choices.[98] For example, if you could earn $20 by mowing
+a neighbor’s lawn but choose to spend that time on TikTok instead, we can
+say that TikTok is giving you at least $20 of value. As Tim Worstall
+estimated in Forbes in 2015, Facebook’s US-based revenue was about $8
+billion, which would thus be its official contribution to GDP.[99] But if you
+value the amount of time people spend on Facebook even at minimum
+wage, the true benefit to consumers was around $230 billion.[100] As of
+2020 (the most recent year for which data is available as this book goes to
+press), US social media–using adults spent an average of thirty-five minutes
+each day on Facebook.[101] With around 72 percent of America’s roughly
+258 million adults using social media, this suggests $287 billion of
+economic value from Facebook that year, using Worstall’s methodology.
+[102] And a 2019 global survey found that American internet users spent an
+average of two hours and three minutes per day on all social media—which
+contributed around $36.1 billion in advertising revenue to GDP but implies
+a total benefit to users of over $1 trillion per year![103]
+Valuing social media use at minimum wage is hardly a perfect measure,
+since, for example, it’s more practical to surf Facebook while waiting in
+line for coffee than to use those few minutes doing remote freelance work.
+But as a general approximation, it reveals that people place enormous value
+on social media usage, yet only a small fraction of that value is visible to
+economists as revenue. Wikipedia is an even more extreme example: its
+official contribution to GDP is basically zero. The same analysis applies to
+countless web- and app-based services.
+This suggests that as digital technology takes up a larger and larger share
+of the economy, consumer surplus is rising much faster than GDP suggests.
+Thus, productivity in terms of consumer surplus has been increasing more
+rapidly than the traditional output-per-hour metric. Since consumer surplus

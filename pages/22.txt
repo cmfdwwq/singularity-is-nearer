@@ -1,0 +1,33 @@
+intelligence.”[5] This is not a designation I like, given that “artificial” makes
+this form of intelligence seem “not real,” but it is the term that has endured.
+The study was conducted, but its goal—specifically, getting machines to
+understand problems described in natural language—was not achieved
+within the two-month time frame. We are still working on it—of course,
+now with far more than ten people. According to Chinese tech giant
+Tencent, in 2017 there were already about 300,000 “AI researchers and
+practitioners” worldwide,[6] and the 2019 Global AI Talent Report, by Jean-
+François Gagné, Grace Kiser, and Yoan Mantha, counted some 22,400 AI
+experts publishing original research—of whom around 4,000 were judged
+to be highly influential.[7] And according to Stanford’s Institute for Human-
+Centered Artificial Intelligence, AI researchers in 2021 generated more than
+496,000 publications and over 141,000 patent filings.[8] In 2022, global
+corporate investment in AI was $189 billion, a thirteenfold increase over the
+past decade.[9] The numbers will be even higher by the time you read this.
+All this would have been hard to imagine in 1956. Yet the Dartmouth
+workshop’s goal was roughly equivalent to creating an AI that could pass
+the Turing test. My prediction that we’ll achieve this by 2029 has been
+consistent since my 1999 book The Age of Spiritual Machines, published at
+a time when many observers thought this milestone would never be
+reached.[10] Until recently this projection was considered extremely
+optimistic in the field. For example, a 2018 survey found an aggregate
+prediction among AI experts that human-level machine intelligence would
+not arrive until around 2060.[11] But the latest advances in large language
+models have rapidly shifted expectations. As I was writing early drafts of
+this book, the consensus on Metaculus, the world’s top forecasting website,
+hovered between the 2040s and the 2050s. But surprising AI progress over
+the past two years upended expectations, and by May 2022 the Metaculus
+consensus exactly agreed with me on the 2029 date.[12] Since then it has
+even fluctuated to as soon as 2026, putting me technically in the slow-
+timelines camp![13]
+Even experts in the field have been surprised by many of the recent
+breakthroughs in AI. It’s not just that they are happening sooner than most

@@ -1,0 +1,35 @@
+with an escape tunnel.[46] When lab-raised mice with no previous
+experience of burrows were placed on sand, they each dug the kind of
+burrow made by their respective species in the wild.
+For the most part, a given action in the cerebellum—like a frog’s ability
+to precisely catch a fly with its tongue—persists in a species until a
+population with an improved action outcompetes it via natural selection.
+When behaviors are driven by genetics instead of learning, they are orders
+of magnitude slower to adapt. While learning allows creatures to
+meaningfully modify their behavior during a single lifetime, innate
+behaviors are limited to gradual change over many generations.
+Interestingly, 
+though, 
+computer 
+scientists 
+now 
+sometimes 
+use
+“evolutionary” approaches that mirror genetically determined behavior.[47]
+This involves creating a set of programs with certain random characteristics
+and seeing how well they function at a certain task. Those that perform well
+can have their characteristics combined, much like the genetic mixing of
+animal reproduction. Random “mutations” can then be introduced to see
+which boost performance. Over many generations, this can optimize
+problem-solving in ways that human programmers might never think of.
+Implementing the equivalent of this approach in the real world takes
+millions of years. This may seem slow, but remember that evolution prior to
+biology—like the formation of the complex precursor chemicals needed for
+life—tended to take hundreds of millions of years, so the cerebellum was
+actually an accelerator.
+THE NEOCORTEX: A SELF-MODIFYING, HIERARCHICAL,
+FLEXIBLE STRUCTURE
+In order to make faster progress, evolution needed to devise a way for the
+brain to develop new behaviors without waiting for genetic change to
+reconfigure the cerebellum. This was the neocortex. Meaning “new rind,” it
+emerged some 200 million years ago in a novel class of animals: mammals.

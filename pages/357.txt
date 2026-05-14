@@ -1,0 +1,47 @@
+Teratogenesis and Behavioral Mutagenesis: A Primer in Abnormal Development (New York:
+Plenum Press, 1989), 113, https://books.google.co.uk/books?id=gV0rBgAAQBAJ.
+BACK TO NOTE REFERENCE 143
+144. “Neuron Firing Rates in Humans,” AI Impacts, April 14, 2015, https://aiimpacts.org/rate-of-
+neuron-firing; Peter Steinmetz et al., “Firing Behavior and Network Activity of Single Neurons
+in Human Epileptic Hypothalamic Hamartoma,” Frontiers in Neurology 2, no. 210 (December
+27, 2013), https://doi.org/10.3389/fneur.2013.00210.
+BACK TO NOTE REFERENCE 144
+145. “Neuron Firing Rates in Humans,” AI Impacts.
+BACK TO NOTE REFERENCE 145
+146. Ray Kurzweil, The Singularity Is Near (New York: Viking, 2005), 125; Hans Moravec, Mind
+Children: The Future of Robot and Human Intelligence (Cambridge, MA; Harvard University
+Press, 1988), 59, https://books.google.co.uk/books?id=56mb7XuSx3QC.
+BACK TO NOTE REFERENCE 146
+147. Preeti Raghavan, “Stroke Recovery Timeline,” Johns Hopkins Medicine, accessed April 27,
+2023, https://www.hopkinsmedicine.org/health/conditions-and-diseases/stroke/stroke-recovery-
+timeline; Apoorva Mandavilli, “The Brain That Wasn’t Supposed to Heal,” Atlantic, April 7,
+2016, https://www.theatlantic.com/health/archive/2016/04/brain-injuries/477300.
+BACK TO NOTE REFERENCE 147
+148. As of early 2023, $1,000 per hour of time on Google Cloud’s TPU v5e systems translates to
+around 328 quadrillion operations per second, which is on the order of 1017. The wide
+availability of rented cloud computing has effectively brought costs way down for many users,
+but note that this is not fully commensurable with past computation cost figures, which derive
+mainly from equipment purchase costs. Rented time cannot be directly compared to time in use
+on purchased hardware, but a plausible rough comparison (neglecting a lot of minutiae, like IT
+personnel wages, electricity, and depreciation) is to the cost of 4,000 hours of working time. By
+that metric, the TPU v5e averages more than a sustained 130 trillion operations per second (on
+the order of 1014) per $1,000. See the appendix for the sources used for all the cost-of-
+computation calculations in this book.
+BACK TO NOTE REFERENCE 148
+149. Extrapolating forward the long-term trend, which has shown a doubling time of just over 1.34
+years since 1983. See the appendix for the sources used for all the cost-of-computation
+calculations in this book.
+BACK TO NOTE REFERENCE 149
+150. Anders Sandberg and Nick Bostrom, Whole Brain Emulation: A Roadmap, technical report
+2008-3, 
+Future 
+of 
+Humanity 
+Institute, 
+Oxford 
+University 
+(2008), 
+80–81,
+https://www.fhi.ox.ac.uk/brain-emulation-roadmap-report.pdf.
+BACK TO NOTE REFERENCE 150
+151. Sandberg and Bostrom, Whole Brain Emulation.

@@ -1,0 +1,75 @@
+58. Richie et al., “Global Education”; Lee and Lee, “Human Capital in the Long Run”; Vito Tanzi
+and Ludger Schuknecht, Public Spending in the 20th Century: A Global Perspective
+(Cambridge, 
+UK: 
+Cambridge 
+University 
+Press, 
+2000),
+https://www.google.com/books/edition/Public_Spending_in_the_20th_Century/kHl6xCgd3aA
+C?gbpv=1.
+BACK TO NOTE REFERENCE 58
+59. Richie et al., “Global Education”; Lee and Lee, “Human Capital in the Long Run”; Robert J.
+Barro and Jong Wha Lee, “A New Data Set of Educational Attainment in the World, 1950–
+2010,” 
+Journal 
+of 
+Development 
+Economics 
+104 
+(September 
+2013): 
+184–98,
+https://doi.org/10.1016/j.jdeveco.2012.10.001, 
+data 
+available 
+at
+http://www.barrolee.com/data/yrsch2.htm.
+BACK TO NOTE REFERENCE 59
+60. “Human Development Index and Its Components,” United Nations Development Programme,
+accessed 
+March 
+19, 
+2023, 
+available 
+for 
+download 
+at
+https://hdr.undp.org/sites/default/files/2021-22_HDR/HDR21-
+22_Statistical_Annex_HDI_Table.xlsx.
+BACK TO NOTE REFERENCE 60
+61. “Human Development Index and Its Components,” United Nations Development Programme.
+BACK TO NOTE REFERENCE 61
+62. National Center for Education Statistics, “Expenditures of Educational Institutions Related to
+the Gross Domestic Product, by Level of Institution: Selected Years, 1929–30 Through 2020–
+21,” in Digest of Education Statistics: 2021, US Department of Education, March 2023,
+https://nces.ed.gov/programs/digest/d21/tables/dt21_106.10.asp; 
+“Consumer 
+Price 
+Index,
+1913–,” 
+Federal 
+Reserve 
+Bank 
+of 
+Minneapolis, 
+accessed 
+April 
+28, 
+2023,
+https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-
+index-1913-; US Bureau of Labor Statistics, “Consumer Price Index for All Urban Consumers:
+All Items in U.S. City Average (CPIAUCSL),” retrieved from FRED, Federal Reserve Bank of
+St. Louis, updated April 12, 2023, https://fred.stlouisfed.org/series/CPIAUCSL.
+BACK TO NOTE REFERENCE 62
+63. National Center for Education Statistics, “Expenditures of Educational Institutions Related to
+the Gross Domestic Product”; “Consumer Price Index, 1913–,” Federal Reserve Bank of
+Minneapolis; US Bureau of Economic Analysis, “Population (B230RC0A052NBEA),”
+retrieved from FRED, Federal Reserve Bank of St. Louis, updated January 26, 2023,
+https://fred.stlouisfed.org/series/B230RC0A052NBEA; US Bureau of Labor Statistics,
+“Consumer Price Index for All Urban Consumers.”
+BACK TO NOTE REFERENCE 63
+64. The United Nations Development Programme publishes the most comprehensive and
+authoritative data, but it reaches back to only 1990. The 1870–2017 dataset from Our World in
+Data draws on older sources with less consistent methodology. To preserve relative changes
+while maximizing commensurability across the period in question, the UNDP data for 1990–

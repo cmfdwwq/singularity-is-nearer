@@ -1,0 +1,33 @@
+decline, it corresponds to almost a 4 percent drop per year, or around 0.011
+percent per day. While there is considerable uncertainty over the precise
+number, we can be reasonably confident that this is correct to within an
+order of magnitude. Meanwhile, UNESCO found that from 2015 to 2020
+(again, the most recent data available), worldwide literacy rose from about
+85.5 to 86.8 percent.[5] That averages about 0.0008 percent per day. And
+during the same 2015–2020 span, the proportion of the world’s population
+with access to “basic” or “safely managed” sanitation facilities (flush toilets
+or similar) increased from an estimated 73 to 78 percent.[6] This translates
+to an average improvement of around 0.003 percent per day. Numerous
+similar trends are constantly unfolding.
+Yet these findings alone are already well documented. I’ve reviewed the
+extensive positive impact of technological change on human well-being in
+The Age of Spiritual Machines (1999)[7] and The Singularity Is Near (2005)
+[8] and in scores of lectures and articles since. In their 2012 book
+Abundance,[9] Peter Diamandis and Steven Kotler fleshed out how we are
+headed toward an era of abundance in resources that used to be
+characterized by scarcity. And in his 2018 book Enlightenment Now,[10]
+Steven Pinker described the continual progress being made in a variety of
+areas of social impact.
+My emphasis in this chapter is specifically on the exponential nature of
+this progress, how the law of accelerating returns is the fundamental driver
+of many individual trends we see, and how the result will be a dramatic
+improvement of most aspects of life in the very near future—not just in the
+digital realm.
+Before we explore specific examples in detail, it’s important to begin
+with a clear conceptual understanding of this dynamic. My work has
+sometimes been mischaracterized as claiming that technological change
+itself is inherently exponential, and that the law of accelerating returns
+applies to all forms of innovation. That’s not my view. Rather, the LOAR
+describes a phenomenon wherein certain kinds of technologies create
+feedback loops that accelerate innovation. Broadly, these are technologies
+that give us greater mastery over information—gathering it, storing it,

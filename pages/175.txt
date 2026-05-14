@@ -1,0 +1,3 @@
+Wind Power Costs[180]
+Levelized costs for US land-based generation projects
+Source: US Department of Energy

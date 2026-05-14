@@ -1,0 +1,32 @@
+trials, and according to a recent MIT study, only 13.8 percent of candidate
+drugs make it all the way through to FDA approval.[5] The ultimate result is
+a process that typically takes a decade to bring a new drug to market, at an
+average cost estimated between $1.3 billion and $2.6 billion.[6]
+In just the past few years, the pace of AI-assisted breakthroughs has
+increased noticeably. In 2019 researchers at Flinders University, in
+Australia, created a “turbocharged” flu vaccine by using a biology simulator
+to discover substances that activate the human immune system.[7] It
+digitally generated trillions of chemicals, and the researchers, seeking the
+ideal formulation, used another simulator to determine whether each of
+them would be useful as an immune-boosting drug against the virus.[8]
+In 2020 a team at MIT used AI to develop a powerful antibiotic that kills
+some of the most dangerous drug-resistant bacteria in existence. Rather than
+evaluate just a few types of antibiotics, it analyzed 107 million of them in a
+matter of hours and returned twenty-three potential candidates, highlighting
+two that appear to be the most effective.[9] According to University of
+Pittsburgh drug design researcher Jacob Durrant, “The work really is
+remarkable. This approach highlights the power of computer-aided drug
+discovery. It would be impossible to physically test over 100 million
+compounds for antibiotic activity.”[10] The MIT researchers have since
+started applying this method to design effective new antibiotics from
+scratch.
+But by far the most important application of AI to medicine in 2020 was
+the key role it played in designing safe and effective COVID-19 vaccines in
+record time. On January 11, 2020, Chinese authorities released the virus’s
+genetic sequence.[11] Moderna scientists got to work with powerful
+machine-learning tools that analyzed what vaccine would work best against
+it, and just two days later they had created the sequence for its mRNA
+vaccine.[12] On February 7 the first clinical batch was produced. After
+preliminary testing, it was sent to the National Institutes of Health on
+February 24. And on March 16—just sixty-three days after sequence
+selection—the first dose went into a trial participant’s arm. Before the

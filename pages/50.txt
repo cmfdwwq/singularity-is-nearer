@@ -1,0 +1,33 @@
+autonomous cars but initially had a human monitor participate in all the
+rides.[89] Every aspect of these rides was recorded, and from that survey a
+very comprehensive simulator was created. Now that the actual vehicles
+have recorded well over 20 million miles (at the time of this writing),[90]
+simulated cars can travel billions of miles training in this realistic virtual
+space.[91] With the accumulation of this vast experience, an actual self-
+driving car will ultimately be able to perform much, much better than
+human drivers. Similarly, as described further in chapter 6, AI is using a
+range of novel simulation techniques to make better predictions about how
+proteins fold. This is one of the most challenging problems in biology and
+solving it is opening the door to discovering breakthrough medicines.
+Yet while MuZero can conquer many different games, its achievements
+are still relatively narrow—it can’t write a sonnet or comfort the sick. In
+order to reach the breathtaking generality of the human neocortex, AI will
+need to master language. It is language that enables us to connect vastly
+disparate domains of cognition and allows high-level symbolic transfer of
+knowledge. That is, with language we don’t need to see a million examples
+of raw data to learn something—we can dramatically update our knowledge
+just by reading a single-sentence summary.
+The fastest progress in this area is now coming from approaches that
+process language by using deep neural nets to represent the meanings of
+words in a (very) many-dimensional space. There are several mathematical
+techniques for doing this, but the upshot is that they allow the AI to
+discover the meaning of language without any of the hard-coded linguistic
+rules that a symbolic approach would require. As one example, we can
+construct a multilayer feed-forward neural net and find billions (or trillions)
+of sentences to train it. These can be gathered from public sources on the
+web. The neural net is then used to assign each sentence a point in 500-
+dimensional space (that is, a list of 500 numbers, though this number is
+arbitrary; it can be any substantial large number). At first, the sentence is
+given a random assignment for each of the 500 values. During training, the
+neural net adjusts the sentence’s place within the 500-dimensional space
+such that sentences that have similar meanings are placed close together;

@@ -1,0 +1,33 @@
+data were stored for a longer time prior to analysis than healthy cells, and
+the AI learns to recognize subtle genetic alterations that result. If the AI
+designs a cancer-killing virus based on this information, it won’t work on
+live patients. These examples are relatively simple, but as AI models are
+given increasingly complex tasks, it will become more challenging to detect
+misalignments.
+There is a field of technical research that is actively seeking ways to
+prevent both kinds of AI misalignment. There are many promising
+theoretical approaches, though much work remains to be done. “Imitative
+generalization” involves training AI to imitate how humans draw
+inferences, so as to make it safer and more reliable when applying its
+knowledge in unfamiliar situations.[59] “AI safety via debate” uses
+competing AIs to point out flaws in each other’s ideas, allowing humans to
+judge issues too complex to properly evaluate unassisted.[60] “Iterated
+amplification” involves using weaker AIs to assist humans in creating well-
+aligned stronger AIs, and repeating this process to eventually align AIs
+much stronger than unaided humans could ever align on their own.[61]
+And so, while the AI alignment problem will be very hard to solve,[62]
+we will not have to solve it on our own—with the right techniques, we can
+use AI itself to dramatically augment our own alignment capabilities. This
+also applies to designing AI that resists misuse. In the biochemistry
+example described previously, a safely aligned AI would have to recognize
+the dangerous request and refuse to comply. But we will also need ethical
+bulwarks against misuse—strong international norms favoring safe and
+responsible deployment of AI.
+As AI systems have become dramatically more powerful over the past
+decade, limiting perils from misuse has taken on greater global priority.
+Over the past several years we have seen a concerted effort to create an
+ethical prescription for artificial intelligence. In 2017 I attended the
+Asilomar Conference on Beneficial AI, inspired by the biotechnology
+guidelines established at its counterpart four decades earlier.[63] Some
+useful principles were established there, and I have signed on to them.
+However, it remains easy to see how entities with ideas that are

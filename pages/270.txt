@@ -1,0 +1,33 @@
+well as human doctors do. Just two weeks later, Stanford researchers
+announced CheXNet, which used 100,000 X-ray images to train a 121-layer
+convolutional neural network to diagnose fourteen different diseases. It
+outperformed the human doctors to whom it was compared, providing
+preliminary but encouraging evidence of huge diagnostic potential.[35]
+Other neural networks have shown similar capabilities. A 2019 study
+showed that a neural net analyzing natural-language clinical metrics was
+able to diagnose pediatric diseases better than eight junior physicians
+exposed to the same data—and outperformed all twenty human doctors in
+some areas.[36] In 2021 a Johns Hopkins team developed an AI system
+called DELFI that is able to recognize subtle patterns of DNA fragments in
+a person’s blood to detect 94 percent of lung cancers via a simple lab test—
+something even expert humans cannot do alone.[37]
+Such clinical tools are rapidly making the jump from proof of concept to
+large-scale deployment. In July 2022, Nature Medicine published results of
+a massive study of more than 590,000 hospital patients who were monitored
+with an AI-powered system called the Targeted Real-Time Early Warning
+System (TREWS) to detect sepsis—a life-threatening infection response
+that kills around 270,000 Americans a year.[38] TREWS gave doctors early
+warning to begin treatment, lowering sepsis deaths among patients by 18.7
+percent—indicating the potential to save tens of thousands of lives annually
+as adoption widens. Increasingly, such models will incorporate richer forms
+of information like data from our wearable fitness trackers and will be able
+to suggest treatment before someone even knows they’re sick.
+As the 2020s progress, AI-powered tools will reach superhuman
+performance levels at virtually all diagnostic tasks.[39] Interpreting medical
+imaging is a task that allows neural networks to use their natural strengths
+most powerfully. Clinically significant information can be buried in images
+too subtly for a human to visually detect, yet can be obvious to an AI
+system. And unlike other forms of diagnosis, which require integrating
+many disparate and qualitative kinds of information, the pixel patterns in
+images are totally reducible to quantifiable data—AI’s strong suit. This is
+why medical imaging is one of the first fields to see AI reach such

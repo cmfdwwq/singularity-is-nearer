@@ -1,0 +1,33 @@
+model Gopher performed even better.[98] Also in 2021, Google debuted a
+1.6-trillion-parameter transformer called Switch, making it open-source to
+freely apply and build on.[99] Although Switch’s record-breaking size turned
+heads, its most important innovation was a technique called “mixture of
+experts.” With this approach, the transformer is able to focus more
+efficiently on using the most relevant parts of the model for a given task.
+This is important progress toward preventing computational costs from
+spiraling out of control as models get ever larger.
+So why is scale so important? In short, it lets models access deeper
+features of their training data. Smaller models do relatively well when the
+task is something narrow like using historical data to predict temperatures.
+But language is fundamentally different. Because the number of ways to
+start a sentence is essentially infinite, even if a transformer has been trained
+on hundreds of billions of tokens of text, it can’t simply memorize verbatim
+quotes to complete it. Instead, with many billions of parameters, it can
+process the input words in the prompt at the level of associative meaning
+and then use the available context to piece together a completion text never
+before seen in history. And because the training text features many different
+styles of text, such as question-and-answer, op-ed pieces, and theatrical
+dialogue, the transformer can learn to recognize the nature of the prompt
+and generate an output in the appropriate style. While cynics may dismiss
+this as a fancy trick of statistics, because those statistics are synthesized
+from the combined creative output of millions of humans, the AI attains
+genuine creativity of its own.
+GPT-3 was the first such model to be commercially marketed and to
+display this creativity in a way that impressed its users.[100] For example,
+scholar Amanda Askell prompted it with a passage from philosopher John
+Searle’s famous “Chinese room argument.”[101] This thought experiment
+observes that a non-Chinese-speaking human translating the language by
+manually operating a computer translation algorithm with pen and paper
+wouldn’t understand the stories being translated. Thus, how could an AI
+running the same program be said to truly understand? GPT-3 responded,
+“It is obvious that I do not understand a word of the stories,” explaining that

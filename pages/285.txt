@@ -1,0 +1,33 @@
+2010s. Thanks to this life extension, they got to enjoy retirements during an
+age with cheap air travel, safer cars, cable television, and the internet. For
+babies born in 2024, the technological advances during the years that get
+added to their lives will be exponentially faster than those of the previous
+century. In addition to these enormous material advantages, they will also
+enjoy richer culture—all the art, music, literature, television, and video
+games created by humanity during those extra years. Perhaps most
+importantly, they will get to enjoy more time with family and friends,
+loving and being loved. All this, in my view, is what gives life its greatest
+meaning.
+But how will nanotechnology actually make this possible? As I see it,
+the long-term goal is medical nanorobots. These will be made from
+diamondoid parts with onboard sensors, manipulators, computers,
+communicators, and possibly power supplies.[102] It is intuitive to imagine
+nanobots as tiny metal robotic submarines chugging through the
+bloodstream, but physics at the nanoscale requires a substantially different
+approach. At this scale, water is a powerful solvent, and oxidant molecules
+are highly reactive, so strong materials like diamondoid will be needed.
+And whereas macro-scale submarines can smoothly propel themselves
+through liquids, for nanoscale objects, fluid dynamics are dominated by
+sticky frictional forces.[103] Imagine trying to swim through peanut butter!
+So nanobots will need to harness different principles of propulsion.
+Likewise, nanobots probably won’t be able to store enough onboard energy
+or computing power to accomplish all their tasks independently, so they
+will need to be designed to draw energy from their surroundings and either
+obey outside control signals or collaborate with one another to do
+computation.
+To maintain our bodies and otherwise counteract health problems, we
+will all need a huge number of nanobots, each about the size of a cell. The
+best available estimates say that the human body is made of several tens of
+trillions of biological cells.[104] If we augment ourselves with just one
+nanobot per one hundred cells, this would amount to several hundred billion
+nanobots. It remains to be seen, though, what ratio is optimal. It might turn

@@ -1,0 +1,29 @@
+given the following input: “I was supposed to start writing the paper at 5:00
+PM. But then I started playing with this cool new language model for 10
+minutes. 10 minutes later, it’s suddenly 9:30 PM!”[113] It gave this perfect
+exposition:
+This joke is about how time flies when you’re having fun. The
+person was supposed to start writing a paper at 5:00 PM, but they
+started playing with a language model instead. They thought they
+were only playing with it for 10 minutes, but it was actually 4.5
+hours.[114]
+Even more importantly, PaLM could explain how it reached conclusions
+via “chain-of-thought” reasoning, although not yet (at least as of 2023) as
+deeply as what humans can do. This is what teachers want when they assign
+essays—the goal isn’t just parroting a correct answer; it’s demonstrating
+deeper understanding by building up a coherent sequence of inferences
+step-by-step. Too often, though, large language models are so opaque that
+nobody can figure out how they arrived at a particular output. So by
+clarifying this process, PaLM both provides more trustworthy results and
+helps software engineers diagnose the exact problem when it makes an
+error. It also turns out that breaking down questions into smaller chunks
+helps PaLM correctly answer highly complex questions that would be
+challenging for even a bright human:[115]
+“Input: Michael is at that really famous museum in France looking at
+its most famous painting. However, the artist who made this painting
+just makes Michael think of his favorite cartoon character from his
+childhood. What was the country of origin of the thing that the
+cartoon character usually holds in his hand?”
+“Model Output: The most famous painting in the Louvre is the
+Mona Lisa. The artist who made the Mona Lisa is Leonardo da
+Vinci. Leonardo da Vinci is also the name of the main character in

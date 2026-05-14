@@ -1,0 +1,28 @@
+2008  GTX 285
+Real price: $502.98
+Computations per second: 708,500,000,000
+Computations/second/dollar: 1,408,604,222
+Price source: “NVIDIA GeForce GTX 285,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/geforce-gtx-285.c238.
+Performance source: “NVIDIA GeForce GTX 285,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/geforce-gtx-285.c238.
+2010  GTX 580
+Real price: $690.15
+Computations per second: 1,581,000,000,000
+Computations/second/dollar: 2,290,796,652
+Price source: “NVIDIA GeForce GTX 580,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/geforce-gtx-580.c270.
+Performance source: “NVIDIA GeForce GTX 580,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/geforce-gtx-580.c270.
+2012  GTX 680
+Real price: $655.59
+Computations per second: 3,250,000,000,000
+Computations/second/dollar: 4,957,403,270
+Price source: “NVIDIA GeForce GTX 680,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/geforce-gtx-680.c342 [inactive].
+Performance source: “NVIDIA GeForce GTX 680,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/geforce-gtx-680.c342.
+2015  TITAN X (MAXWELL 2.0)
+Real price: $1,271.50
+Computations per second: 6,691,000,000,000
+Computations/second/dollar: 5,262,273,757

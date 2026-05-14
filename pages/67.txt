@@ -1,0 +1,38 @@
+For the purpose of thinking about the Singularity, though, the most
+important fiber in our bundle of cognitive skills is computer programming
+(and a range of related abilities, like theoretical computer science). This is
+the main bottleneck for superintelligent AI. Once we develop AI with
+enough programming abilities to give itself even more programming skill
+(whether on its own or with human assistance), there’ll be a positive
+feedback loop. Alan Turing’s colleague I. J. Good foresaw as early as 1965
+that this would lead to an “intelligence explosion.”[138] And because
+computers operate much faster than humans, cutting humans out of the loop
+of AI development will unlock stunning rates of progress. Artificial
+intelligence theorists jokingly refer to this as “FOOM”—like a comic book–
+style sound effect of AI progress whizzing off the far end of the graph.[139]
+Some researchers, like Eliezer Yudkowsky, see this as more likely to
+happen extremely fast (a “hard takeoff” in minutes to months), while others,
+like Robin Hanson, think it will be relatively more gradual (a “soft takeoff”
+over years or longer).[140] I fall somewhere in the middle. My view is that
+physical constraints on hardware, resources, and real-world data suggest
+limits to the speed of FOOM but that we should nonetheless take
+precautions to avoid a potential hard takeoff going wrong. Relating this
+back to human cognitive abilities, once we trigger an intelligence explosion,
+any abilities that are harder for AI than self-improving programming will
+also be achieved in short order.
+With machine learning getting so much more cost-efficient, raw
+computing power is very unlikely to be the bottleneck in achieving human-
+level AI. 
+Supercomputers 
+already 
+significantly 
+exceed 
+the 
+raw
+computational requirements to simulate the human brain. Oak Ridge
+National Laboratory’s Frontier, the world’s top supercomputer as of 2023,
+[141] can perform on the order of 1018 operations per second. This is already
+on the order of 10,000 times as much as the brain’s likely maximum
+computation speed (1014 operations per second).[142]
+My 2005 calculations in The Singularity Is Near noted 1016 operations
+per second as an upper bound on the brain’s processing speed (as we have

@@ -1,0 +1,33 @@
+significant strides in precision control of atoms, and the 2020s will see
+many more key breakthroughs.
+Drexler’s design for a nanoscale constructor arm still appears to be the
+most promising. Instead of an awkward and complex grasping claw, it
+would have a single tip that uses a mechanical and electric function to pick
+up an atom or small molecule and then release it at a different location.[70]
+Drexler’s 1992 book Nanosystems provides a number of different
+chemistries that could achieve this.[71] One approach is to move carbon
+atoms around to build objects out of a nano-size diamond substance called
+diamondoid.[72]
+Diamondoids are tiny cages of carbon atoms (as few as ten), arranged as
+the most basic types of diamond crystal—with hydrogen atoms bonded to
+the outside of the cage. These may be able to form the building blocks of
+extremely light, strong nanoengineered structures. When Drexler explored
+the ideas of nanotechnology and diamondoid manufacturing in his 1986
+book Engines of Creation and in Nanosystems, he inspired science fiction
+author Neal Stephenson to write the Hugo Award–winning 1995 novel The
+Diamond Age, imagining a future where diamond-based nanotechnology
+defines civilization, much like bronze defined the Bronze Age and iron the
+Iron Age.[73] More than a quarter century beyond the novel’s release,
+diamondoid research has made huge advances, and scientists are beginning
+to see practical applications in laboratory research. Over the next decade,
+though, AI will allow detailed chemistry simulations that unlock much
+faster progress.
+Many proposed nanotech designs use this approach. We know from the
+chemical vapor deposition process that artificial diamonds can be created
+this way.[74] Not only is diamondoid extremely strong, but it can have
+impurities precisely added via “doping” to alter physical properties like
+thermal conductivity or to create electronic components like transistors.[75]
+Research over the past decade has shown promising methods of engineering
+both electronic and mechanical systems from various arrangements of
+carbon atoms at the nanoscale.[76] This area of nanotech is now attracting
+serious attention all over the world, but some of the most intriguing

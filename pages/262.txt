@@ -1,0 +1,23 @@
+CHAPTER 6
+THE NEXT THIRTY YEARS IN HEALTH
+AND WELL-BEING
+THE 2020S: COMBINING AI WITH BIOTECHNOLOGY
+When you take your car to the shop to get it fixed, the mechanic has a full
+understanding of its parts and how they work together. Automotive
+engineering is effectively an exact science. Thus, well-maintained cars can
+last almost indefinitely, and even the worst wrecks are technically possible
+to repair. The same is not true of the human body. Despite all the marvelous
+advances of scientific medicine over the past two hundred years, medicine
+is not yet an exact science. Doctors still do many things that are known to
+work without fully understanding how they work. Much of medicine is built
+on messy approximations that are usually mostly right for most patients but
+probably aren’t totally right for you.
+Turning medicine into an exact science will require transforming it into
+an information technology—allowing it to benefit from the exponential
+progress of information technologies. This profound paradigm shift is now
+well underway, and it involves combining biotechnology with AI and digital
+simulations. We are already seeing immediate benefits, as I’ll describe in
+this chapter—from drug discovery to disease surveillance and robotic
+surgery. For example, in 2023 the first drug designed end-to-end by AI
+entered phase II clinical trials to treat a rare lung disease.[1] But the most
+fundamental benefit of AI–biotech convergence is even more significant.

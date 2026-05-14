@@ -1,0 +1,62 @@
+McKenna and Justin D. Coates, “Compatibilism,” in Stanford Encyclopedia of Philosophy, ed.
+Edward N. Zalta (Winter 2018), https://plato.stanford.edu/entries/compatibilism.
+BACK TO NOTE REFERENCE 15
+16. For a range of interesting nontechnical views on free will and predetermination, see Shaun
+Nichols, “Free Will Versus the Programmed Brain,” Scientific American, August 19, 2008,
+https://www.scientificamerican.com/article/free-will-vs-programmed-brain; Bill Nye, “Hey Bill
+Nye, Do Humans Have Free Will?,” Big Think, YouTube video, January 19, 2016,
+https://www.youtube.com/watch?v=ITdMa2bCaVc; Michio Kaku, “Why Physics Ends the Free
+Will Debate,” Big Think, YouTube video, May 20, 2011, https://www.youtube.com/watch?
+v=Jint5kjoy6I; Stephen Cave, “There’s No Such Thing as Free Will,” Atlantic, June 2016,
+https://www.theatlantic.com/magazine/archive/2016/06/theres-no-such-thing-as-free-
+will/480750.
+BACK TO NOTE REFERENCE 16
+17. Simon Blackburn, Think: A Compelling Introduction to Philosophy (Oxford, UK: Oxford
+University Press, 1999), 85, https://books.google.co.uk/books?id=yEEITQSyxAMC.
+BACK TO NOTE REFERENCE 17
+18. For deeper explanations and demonstrations of cellular automata, see Daniel Shiffman,
+“Cellular Automata,” chap. 7 in The Nature of Code (Magic Book Project, 2012),
+https://natureofcode.com/book/chapter-7-cellular-automata; Devin Acker, “Elementary Cellular
+Automaton,” Github.io, accessed March 10, 2023, http://devinacker.github.io/celldemo;
+Francesco Berto and Jacopo Tagliabue, “Cellular Automata,” in Stanford Encyclopedia of
+Philosophy, 
+ed. 
+Edward 
+N. 
+Zalta 
+(Fall 
+2017),
+https://plato.stanford.edu/archives/fall2017/entries/cellular-automata.
+BACK TO NOTE REFERENCE 18
+19. “John 
+Conway’s 
+Game 
+of 
+Life,” 
+Bitstorm.org, 
+accessed 
+March 
+10, 
+2023,
+https://bitstorm.org/gameoflife; “Life in Life,” Phillip Bradbury, YouTube video, May 13, 2012,
+https://www.youtube.com/watch?v=xP5-iIeKXE8; Amanda Ghassaei, “OTCA Metapixel—
+Conway’s 
+Game 
+of 
+Life,” 
+Trybotics, 
+accessed 
+March 
+10, 
+2023,
+https://trybotics.com/project/OTCA-Metapixel-Conways-Game-of-Life-98534.
+BACK TO NOTE REFERENCE 19
+20. Stephen Wolfram, A New Kind of Science (Champaign, IL: Wolfram Media, 2002), 23–41, 58–
+70.
+BACK TO NOTE REFERENCE 20
+21. Wolfram, New Kind of Science, 56, wolframscience.com/nks.
+BACK TO NOTE REFERENCE 21
+22. Wolfram, New Kind of Science, 56, wolframscience.com/nks.
+BACK TO NOTE REFERENCE 22
+23. Wolfram, New Kind of Science, 23–27, 31, wolframscience.com/nks.
+BACK TO NOTE REFERENCE 23

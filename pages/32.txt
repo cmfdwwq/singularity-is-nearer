@@ -1,0 +1,36 @@
+matches the correct answer. One way to do this is to try both incrementing and
+decrementing and see which has the more desirable effect. This can be time-
+consuming, so other methods exist for making local decisions on whether to
+increment or decrement each synaptic strength.
+ii. Other statistical methods exist for modifying the synaptic strengths after each
+recognition trial so that the performance of the neural net on that trial more
+closely matches the correct answer.
+iii. Note that neural net training will work even if the answers to the training trials
+are not all correct. This allows using real-world training data that may have an
+inherent error rate. One key to the success of a neural net–based recognition
+system is the amount of data used for training. Usually a very substantial
+amount is needed to obtain satisfactory results. Just as with human students,
+the amount of time that a neural net spends learning its lessons is a key factor
+in its performance.
+VARIATIONS
+Many variations of the above are feasible:
+There are different ways of determining the topology. In particular, the interneuronal
+wiring can be set either randomly or using an evolutionary algorithm, which mimics
+the effects of mutation and natural selection on network design.
+There are different ways of setting the initial synaptic strengths.
+The inputs to the neurons in layeri do not necessarily need to come from the outputs
+of the neurons in layeri–1. Alternatively, the inputs to the neurons in each layer can
+come from any lower or higher layer.
+There are different ways to determine the final output.
+The method described above results in an “all or nothing” (1 or 0) firing, called a
+nonlinearity. There are other nonlinear functions that can be used. Commonly, a
+function is used that goes from 0 to 1 in a rapid but relatively more gradual fashion.
+Also, the outputs can be numbers other than 0 and 1.
+The different methods for adjusting the synaptic strengths during training represent
+key design decisions.
+The above schema describes a “synchronous” neural net, in which
+each recognition trial proceeds by computing the outputs of each layer,
+starting with layer0 through layerM. In a true parallel system, in which
+each neuron is operating independently of the others, the neurons can
+operate “asynchronously” (i.e., independently). In an asynchronous
+approach, each neuron is constantly scanning its inputs and fires

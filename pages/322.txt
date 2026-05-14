@@ -1,0 +1,29 @@
+Performance source: Eckert-Mauchly Computer Corp., The BINAC (Philadelphia: Eckert-Mauchly
+Computer Corp., 1949), 2,
+http://s3data.computerhistory.org/brochures/eckertmauchly.binac.1949.102646200.pdf.
+1953  UNIVAC 1103
+Real price: $10,356,138.62
+Computations per second: 50,000
+Computations/second/dollar: 0.0048
+Price source: Martin H. Weik, A Third Survey of Domestic Electronic Digital Computing Systems,
+report no. 1115 (Aberdeen, MD: Ballistic Research Laboratories, March 1961), 913,
+http://web.archive.org/web/20160403031739/http://www.textfiles.com/bitsavers/pdf/brl/compSurvey
+_Mar1961/brlReport1115_0900.pdf;
+https://bitsavers.org/pdf/brl/compSurvey_Mar1961/brlReport1115_0000.pdf.
+Performance source: Martin H. Weik, A Third Survey of Domestic Electronic Digital Computing
+Systems, report no. 1115 (Aberdeen, MD: Ballistic Research Laboratories, March 1961), 906,
+http://web.archive.org/web/20160403031739/http://www.textfiles.com/bitsavers/pdf/brl/compSurvey
+_Mar1961/brlReport1115_0900.pdf.
+1959  DEC PDP-1
+Real price: $1,239,649.32
+Computations per second: 100,000
+Computations/second/dollar: 0.081
+Price source: “PDP 1 Price List,” Digital Equipment Corporation, February 1, 1963,
+https://www.computerhistory.org/pdp-1/_media/pdf/DEC.pdp_1.1963.102652408.pdf.
+Performance source: Digital Equipment Corporation, PDP-1 Handbook (Maynard, MA: Digital
+Equipment Corporation, 1963), 10, http://s3data.computerhistory.org/pdp-
+1/DEC.pdp_1.1963.102636240.pdf.
+1962  DEC PDP-4
+Real price: $647,099.67
+Computations per second: 62,500
+Computations/second/dollar: 0.097

@@ -1,0 +1,72 @@
+Molecular Platform on Au(111),” ACS Nano 14, no. 4 (February 19, 2020): 3907–16,
+https://doi.org/10.1021/acsnano.0c00029; Kwanoh Kim et al., “Man-Made Rotary Nanomotors:
+A Review of Recent Development,” Nanoscale 8, no. 20 (May 19, 2016): 10471–90,
+https://doi.org/10.1039/c5nr08768f; The Optical Society, “Nanoscale Machines Convert Light
+into 
+Work,” 
+Phys.org, 
+October 
+8, 
+2020, 
+https://phys.org/news/2020-10-nanoscale-
+machines.html.
+BACK TO NOTE REFERENCE 67
+68. For the original Drexler–Smalley debate, my commentary, two talks by Drexler, and a sampling
+of recent research paving the way for molecular assemblers, see Richard E. Smalley, “Of
+Chemistry, 
+Love 
+and 
+Nanobots,” 
+Scientific 
+American, 
+September 
+2001,
+https://www.scientificamerican.com/article/of-chemistry-love-and-nanobots; 
+Rudy 
+Baum,
+“Nanotechnology: Drexler and Smalley Make the Case for and Against ‘Molecular
+Assemblers,’ ” Chemical & Engineering News 81, no. 48 (September 8, 2003): 37–42,
+https://web.archive.org/web/20230116122623/http://pubsapp.acs.org/cen/coverstory/8148/8148
+counterpoint.html; Eric Drexler, “Transforming the Material Basis of Civilization | Eric Drexler
+| 
+TEDxISTAlameda,” 
+TEDx 
+Talks, 
+YouTube 
+video, 
+November 
+16, 
+2015,
+https://www.youtube.com/watch?v=Q9RiB_o7Szs; Eric Drexler, “Dr. Eric Drexler—The Path
+to Atomically Precise Manufacturing,” The Artificial Intelligence Channel, YouTube video,
+September 18, 2017, https://www.youtube.com/watch?v=dAA-HWMaF9o; UT-Battelle,
+Productive Nanosystems: A Technology Roadmap, Battelle Memorial Institute and Foresight
+Nanotech 
+Institute, 
+2007, 
+https://foresight.org/wp-
+content/uploads/2023/05/Nanotech_Roadmap_2007_main.pdf; James Lewis, “Atomically
+Precise Manufacturing as the Future of Nanotechnology,” Foresight Institute, March 8, 2015,
+https://foresight.org/atomically-precise-manufacturing-as-the-future-of-nanotechnology; Xiqiao
+Wang et al., “Atomic-Scale Control of Tunneling in Donor-Based Devices,” Communications
+Physics 3, article 82 (May 11, 2020), https://doi.org/10.1038/s42005-020-0343-1; “Paving the
+Way for Atomically Precise Manufacturing,” UT Dallas, YouTube video, February 9, 2018,
+https://www.youtube.com/watch?v=or3jYNZ6fn8; University of Texas at Dallas, “Microscopy
+Breakthrough Paves the Way for Atomically Precise Manufacturing,” Phys.org, February 12,
+2018, https://phys.org/news/2018-02-microscopy-breakthrough-paves-atomically-precise.html;
+Kiel University, “Towards a Light Driven Molecular Assembler,” Phys.org, July 23, 2019,
+https://phys.org/news/2019-07-driven-molecular.html; Jonathan Wyrick et al., “Atom-by-Atom
+Fabrication of Single and Few Dopant Quantum Devices,” Advanced Functional Materials 29,
+no. 52 (August 14, 2019), https://doi.org/10.1002/adfm.201903475; Farid Tajaddodianfar et al.,
+“On the Effect of Local Barrier Height in Scanning Tunneling Microscopy: Measurement
+Methods and Control Implications,” Review of Scientific Instruments 89, no. 1, article 013701
+(January 2, 2018), https://doi.org/10.1063/1.5003851.
+BACK TO NOTE REFERENCE 68
+69. Ray Kurzweil, “The Drexler-Smalley Debate on Molecular Assembly,” KurzweilAI.net,
+December 
+1, 
+2003, 
+https://www.kurzweilai.net/the-drexler-smalley-debate-on-molecular-
+assembly [inactive].
+BACK TO NOTE REFERENCE 69
+70. Drexler, Nanosystems, 398–410.

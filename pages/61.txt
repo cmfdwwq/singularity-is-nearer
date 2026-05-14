@@ -1,0 +1,29 @@
+Pentium (the processor in a desktop computer from 1993) to be as
+intelligent as a human. Because we had such different opinions on this, we
+held a public debate at MIT’s primary debate hall (Room 10-250), attended
+by several hundred students. Neither of us was able to win that day, as I did
+not have enough computation to demonstrate intelligence and he did not
+have the right algorithms.
+Yet the connectionist breakthroughs of 2020–2023 have made clear that
+the amount of computation is key to achieving sufficient intelligence. I
+started in AI around 1963, and it has taken sixty years to reach this level of
+computation. The amount of computation used to train a state-of-the-art
+model is now increasing by about a factor of four each year—and
+capabilities are rapidly maturing.[125]
+WHAT DOES AI STILL NEED TO ACHIEVE?
+As the past few years demonstrate, we are already well on our way to re-
+creating the capabilities of the neocortex. Today, AI’s remaining
+deficiencies fall into several main categories, most notably: contextual
+memory, common sense, and social interaction.
+Contextual memory is the ability to keep track of how all the ideas in a
+conversation or written work dynamically fit together. As the size of the
+relevant context increases, the number of relationships among ideas grows
+exponentially. Recall the complexity ceiling idea from earlier in this chapter
+—similar math makes it very computation-intensive to increase the context
+window that a large language model can handle.[126] If there are ten
+wordlike ideas (i.e., tokens) in a given sentence, the number of possible
+relationships among subsets of them is 210–1, or 1,023. If there are fifty
+such ideas in a paragraph, that’s 1.12 quadrillion possible contextual
+relationships among them! Although the vast majority of these are
+irrelevant, the demands of remembering the context for an entire chapter or
+book by brute force spiral rapidly out of control. This is why GPT-4 forgets

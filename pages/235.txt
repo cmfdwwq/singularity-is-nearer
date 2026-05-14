@@ -1,0 +1,33 @@
+quarterly increases averaged 0.68 percent.[88] It appeared that the World
+Wide Web had unleashed a new age of rapid growth, and as late as 2003
+there was a widespread expectation that this pace would continue.[89] Yet
+starting in 2004, productivity growth began to significantly slow. From the
+first quarter of 2003 to the first quarter of 2022, it averaged just 0.36
+percent per quarter.[90] This has been one of the great economic mysteries of
+the past decade. With information technology transforming business in so
+many ways, we’d expect to see much stronger productivity growth.
+Theories abound as to why we haven’t.
+If automation is really having such a huge impact, there appears to be
+several trillion dollars of the economy “missing.” In my view, which has
+been growing in acceptance among economists, much of the explanation is
+that we don’t count the exponentially increasing value of information
+products in GDP, many of which are free and represent categories of value
+that did not exist until recently. When MIT bought the IBM 7094 computer
+I used as an undergraduate for around $3.1 million in 1963, that counted
+for, well, $3.1 million ($30 million in 2023 dollars) in economic activity.[91]
+A smartphone today is hundreds of thousands of times more powerful in
+terms of computation and communication and has myriad capabilities that
+did not exist at any price in 1965, yet it counts for only a few hundred
+dollars of economic activity, because that is what you paid for it.
+This general explanation for the missing productivity has also been
+notably advanced by Erik Brynjolfsson and venture capitalist Marc
+Andreessen.[92] As a condensed explanation, gross domestic product
+measures economic activity via the prices of all finished goods and services
+in a country. So if you pay $20,000 for a new car, that adds $20,000 to that
+year’s GDP—even if you would have been willing to pay $25,000 or
+$30,000 for the same car. This method worked well during the twentieth
+century because across the entire population the average willingness to pay
+for an item would be reasonably close to its actual price. A major reason for
+this is that when goods and services are produced with physical materials
+and human labor, it costs businesses a significant amount of money to
+produce each new unit. Building a car, for example, requires a combination

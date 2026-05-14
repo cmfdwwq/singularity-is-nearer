@@ -1,0 +1,19 @@
+The following graph, which I’ll discuss in depth later in the book,
+summarizes the most important trend powering our technological
+civilization: the long-term exponential growth (shown as a roughly straight
+line on this logarithmic scale) in the amount of computing power a constant
+dollar can purchase. Moore’s law famously observes that transistors have
+been steadily shrinking, allowing computers to get ever more powerful—
+but that is just one manifestation of the law of accelerating returns, which
+already held true long before transistors were invented and can be expected
+to continue even after transistors reach their physical limits and are
+succeeded by new technologies. This trend has defined the modern world,
+and almost all the coming breakthroughs discussed in this book will be
+enabled by it directly or indirectly.
+Price-Performance of Computation, 1939–2023[1]
+Best achieved price-performance in computations per second per constant
+2023 dollar
+To maximize comparability of machines, this graph focuses on price-
+performance during the era of programmable computers, but approximations for
+earlier electromechanical computing devices show that this trend stretches back
+at least to the 1880s.[2]

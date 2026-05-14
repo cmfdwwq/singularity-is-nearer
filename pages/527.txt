@@ -1,0 +1,20 @@
+Lagarde, Christine,  166–67,  168–69,  171
+Lamarck, Jean-Baptiste,  38–39
+language
+AI mastery of,  9,  43–49,  63–69
+brain and,  37,  89
+Chinese room argument,  48,  330n
+thought-to-text technology,  70–71
+translation of,  48,  222
+Turing test,  8–9,  9,  12–13,  60,  63–69,  71,  287
+large language models (LLMs),  2,  13,  51,  55,  64–65
+GPT-3,  47–48,  49,  52,  55,  239,  324n
+GPT-4,  2,  9,  52–56,  65
+hallucinations,  65
+transformer-based,  46–47
+law of accelerating returns (LOAR),  2–3,  5,  40,  112–14,  164–72
+computation,  164–72
+exponential growth in,  112–14,  159–60,  164–72,  175,  181–82,  194
+lead,  150–51
+learning. See  education and learning
+Learning Channel,  220

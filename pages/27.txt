@@ -1,0 +1,24 @@
+use dumb nodes that are arranged in a way that can extract insight from data
+itself. As a result, they have the potential to discover subtle patterns that
+would never occur to human programmers trying to devise symbolic rules.
+One of the key advantages of the connectionist approach is that it allows
+you to solve problems without understanding them. Even if we had a
+perfect ability to formulate and implement error-free rules for symbolic AI
+problem-solving (which we do not), we would be limited by our imperfect
+understanding of which rules would be optimal in the first place.
+This is a powerful way to tackle complex problems, but it is a double-
+edged sword. Connectionist AI is prone to becoming a “black box”—
+capable of spitting out the correct answer, but unable to explain how it
+found it.[24] This has the potential to become a major issue because people
+will want to be able to see the reasoning behind high-stakes decisions about
+things like medical treatment, law enforcement, epidemiology, or risk
+management. This is why many AI experts are now working to develop
+better forms of “transparency” (or “mechanistic interpretability”) in
+machine learning–based decisions.[25] It remains to be seen how effective
+transparency will be as deep learning becomes more complex and more
+powerful.
+Back when I started in connectionism, though, the systems were much
+simpler. The basic idea was to create a computerized model inspired by how
+human neural networks work. At first this was very abstract because the
+method was devised before we had a detailed understanding of how
+biological neural networks are actually organized.

@@ -1,0 +1,31 @@
+3D PRINTING WILL REVOLUTIONIZE THE CREATION
+AND DISTRIBUTION OF PHYSICAL THINGS
+For most of the twentieth century, manufacturing three-dimensional solid
+objects usually took two forms. Some processes involved shaping material
+inside a mold, such as injecting molten plastic into a tooling, or shaping
+heated metal in a press. Other processes involved selectively removing
+material from a block or sheet, much like a sculptor chipping away at a
+marble block to carve a statue. Both of these methods have major
+disadvantages. Creating molds is very expensive, and the molds are quite
+hard to modify once completed. By comparison, so-called subtractive
+manufacturing wastes a lot of material and is unable to produce certain
+shapes.
+In the 1980s, though, a new family of technologies began to emerge.[261]
+Unlike previous methods, they created parts by stacking or depositing
+relatively flat layers and building them up into a three-dimensional shape.
+These techniques have come to be known as additive manufacturing, three-
+dimensional printing, or 3D printing.
+The most common types of 3D printers work somewhat like an ink-jet
+printer.[262] A typical ink-jet passes back and forth over a piece of paper,
+squirting ink from a cartridge out of a nozzle in the places software directs
+it to. Instead of ink, 3D printers use a material like plastic and heat it until it
+is soft. Their nozzles deposit the material, following a software-run pattern
+for each layer, repeating the process many times as the object gradually
+becomes more three-dimensional. The layers fuse together as they harden,
+and the finished object is ready to use. Over the past two decades 3D
+printing has continued to advance in terms of higher resolutions, reductions
+in cost, and increases in speed.[263] 3D-printing systems can now create
+objects out of a wide variety of materials, including paper, plastic, ceramic,
+and metal. As 3D-printing technology advances, it will be able to handle
+even more exotic materials. For example, medical implants may be created
+with drug molecules built in to be gradually released into the body.

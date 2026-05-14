@@ -1,0 +1,48 @@
+17. Amin Vahdat and Mark Lohmeyer, “Enabling Next-Generation AI Workloads: Announcing
+TPU 
+v5p 
+and 
+AI 
+Hypercomputer,” 
+Google 
+Cloud, 
+December 
+6, 
+2023,
+https://cloud.google.com/blog/products/ai-machine-learning/introducing-cloud-tpu-v5p-and-ai-
+hypercomputer.
+BACK TO NOTE REFERENCE 17
+18. See the appendix for the sources used for all the cost-of-computation calculations in this book.
+BACK TO NOTE REFERENCE 18
+19. V. L. Yu et al., “Antimicrobial Selection by a Computer: A Blinded Evaluation by Infectious
+Diseases Experts,” Journal of the American Medical Association 242, no. 12 (September 21,
+1979): 1279–82, https://jamanetwork.com/journals/jama/article-abstract/366606.
+BACK TO NOTE REFERENCE 19
+20. Bruce G. Buchanan and Edward Hance Shortliffe, eds., Rule-Based Expert Systems: The
+MYCIN Experiments of the Stanford Heuristic Programming Project (Reading, MA: Addison-
+Wesley, 1984); Edward Edelson, “Programmed to Think,” MOSAIC 11, no. 5
+(September/October 1980): 22, https://books.google.co.uk/books?id=PU79ZK2tXeAC.
+BACK TO NOTE REFERENCE 20
+21. T. Grandon Gill, “Early Expert Systems: Where Are They Now?,” MIS Quarterly 19, no. 1
+(March 1995): 51–81, https://www.jstor.org/stable/249711.
+BACK TO NOTE REFERENCE 21
+22. For a short and nontechnical explainer on why machine learning reduces the complexity ceiling
+problem, see Deepanker Saxena, “Machine Learning vs. Rules Based Systems,” Socure, August
+6, 2018, https://www.socure.com/blog/machine-learning-vs-rule-based-systems.
+BACK TO NOTE REFERENCE 22
+23. Cade Metz, “One Genius’ Lonely Crusade to Teach a Computer Common Sense,” Wired,
+March 24, 2016, https://www.wired.com/2016/03/doug-lenat-artificial-intelligence-common-
+sense-engine; “Frequently Asked Questions,” Cycorp, accessed November 20, 2021,
+https://cyc.com/faq.
+BACK TO NOTE REFERENCE 23
+24. For further information on the black box problem and AI transparency, see Will Knight, “The
+Dark Secret at the Heart of AI,” MIT Technology Review, April 11, 2017,
+https://www.technologyreview.com/s/604087/the-dark-secret-at-the-heart-of-ai; “AI Detectives
+Are Cracking Open the Black Box of Deep Learning,” Science Magazine, YouTube video, July
+6, 2017, https://www.youtube.com/watch?v=gB_-LabED68; Paul Voosen, “How AI Detectives
+Are Cracking Open the Black Box of Deep Learning,” Science, July 6, 2017,
+https://doi.org/10.1126/science.aan7059; Harry Shum, “Explaining AI,” a16z, YouTube video,
+January 16, 2020, https://www.youtube.com/watch?v=rI_L95qnVkM; Future of Life Institute,
+“Neel Nanda on What Is Going On Inside Neural Networks,” YouTube video, February 9,
+2023, https://www.youtube.com/watch?v=mUhO6st6M_0.
+BACK TO NOTE REFERENCE 24

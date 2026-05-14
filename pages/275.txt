@@ -1,0 +1,33 @@
+work together in parallel, the “noise” gets canceled out and we’re able to
+think just fine.
+When building nonbiological computers, though, we can control the
+internal environment much more precisely. The interior of a computer chip
+is much more clean and stable than brain tissue, so all that parallelism won’t
+be necessary. This will allow for more efficient computation, so it’s
+plausible that a mind could be simulated with even fewer than 1014
+operations per second. But because it remains unclear how much
+parallelism brains have, I use this larger estimate to be conservative.
+Theoretically, then, a perfectly efficient one-liter nanologic computer would
+provide the equivalent of about 10,000 times 10 billion human beings (or
+about 100 trillion human beings) in terms of brain capability. To be clear,
+I’m not arguing that this is achievable in practice. The point is that
+nanoscale engineering offers staggering amounts of headroom for future
+progress. Even a tiny fraction of a percent of theoretical maximums would
+be an utterly revolutionary new paradigm for computing—and allow
+nanoscale machines to attain useful amounts of computing power.
+In the context of self-replicating nanobots, this would enable the
+massive coordination required to achieve macroscopic results. The control
+system would be similar to the computer instruction architecture called
+SIMD (single instruction, multiple data), meaning that a single
+computational unit would read the program instructions and then transmit
+them to the trillions of molecular-size assemblers (each with its own simple
+computer) simultaneously.[63]
+Using this “broadcast” architecture would also address a key safety
+concern. If the self-replication process gets out of control, or in the event of
+a bug or security breach, the source of the replication instructions could be
+immediately shut down, preventing any further nanobot activity.[64] As will
+be discussed further in chapter 7, the worst-case scenario for
+nanotechnology would be so-called gray goo—self-replicating nanobots
+that form an uncontrollable chain reaction.[65] In theory, this could consume
+most of the biomass of the earth and turn it into more nanobots. But the
+“broadcast” architecture advocated by Ralph Merkle is a strong defense

@@ -1,0 +1,73 @@
+Zhihong Chen, “Gate-All-Around Nanosheet Transistors Go 2D,” Nature Electronics 5, no. 12
+(December 12, 2022): 830–31, https://doi.org/10.1038/s41928-022-00899-4.
+BACK TO NOTE REFERENCE 75
+76. In 1888, the Hollerith tabulating machine represented the first practically deployed device to
+perform large-scale computation. The exponential price-performance trend has remained
+remarkably steady right up through the present. See Emile Cheysson, The Electric Tabulating
+Machine, 
+trans. Arthur 
+W. 
+Fergusson 
+(New York: 
+C. 
+C. 
+Shelley, 
+1892), 
+2,
+https://books.google.com/books?id=rJgsAAAAYAAJ; Robert Sobel, Thomas Watson, Sr.: IBM
+and the Computer Revolution (Washington, DC: BeardBooks, 2000; originally published as
+I.B.M., 
+Colossus 
+in 
+Transition 
+by 
+Times 
+Books 
+in 
+1981), 
+17,
+https://www.google.com/books/edition/Thomas_Watson_Sr/H8EFNMBGpY4C; US Bureau of
+Labor Statistics, “Consumer Price Index for All Urban Consumers: All Items in U.S. City
+Average (CPIAUCSL),” retrieved from FRED, Federal Reserve Bank of St. Louis, updated
+April 12, 2023, https://fred.stlouisfed.org/series/CPIAUCSL; Marguerite Zientara, “Herman
+Hollerith: Punched Cards Come of Age,” Computerworld 15, no. 36 (September 7, 1981): 35,
+https://books.google.com/books?id=tk74jLc6HggC&pg=PA35&lpg=PA35; Frank da Cruz,
+“Hollerith 1890 Census Tabulator,” Columbia University Computing History, April 17, 2021,
+http://www.columbia.edu/cu/computinghistory/census-tabulator.html.
+BACK TO NOTE REFERENCE 76
+77. Nick Bostrom, “Nick Bostrom The Intelligence Explosion Hypothesis eDay 2012,” eAcast55,
+YouTube video, August 9, 2015, https://www.youtube.com/watch?v=VFE-96XA92w.
+BACK TO NOTE REFERENCE 77
+78. DeepMind, 
+“AlphaGo,” 
+DeepMind, 
+accessed 
+November 
+20, 
+2021,
+https://deepmind.com/research/case-studies/alphago-the-story-so-far.
+BACK TO NOTE REFERENCE 78
+79. DeepMind, “AlphaGo.”
+BACK TO NOTE REFERENCE 79
+80. For an engaging account of the significance of the Deep Blue–Kasparov match, see Mark
+Robert Anderson, “Twenty Years On from Deep Blue vs. Kasparov: How a Chess Match
+Started 
+the 
+Big 
+Data 
+Revolution,” 
+The 
+Conversation, 
+May 
+11, 
+2017,
+https://theconversation.com/twenty-years-on-from-deep-blue-vs-kasparov-how-a-chess-match-
+started-the-big-data-revolution-76882.
+BACK TO NOTE REFERENCE 80
+81. DeepMind, “AlphaGo Zero: Starting from Scratch,” DeepMind, October 18, 2017,
+https://deepmind.com/blog/article/alphago-zero-starting-scratch; DeepMind, “AlphaGo”; Tom
+Simonite, “This More Powerful Version of AlphaGo Learns on Its Own,” Wired, October 18,
+2017, https://www.wired.com/story/this-more-powerful-version-of-alphago-learns-on-its-own;
+David Silver et al., “Mastering the Game of Go with Deep Neural Networks and Tree Search,”
+Nature 529, no. 7587 (January 27, 2016): 484–89, https://doi.org/10.1038/nature16961.
+BACK TO NOTE REFERENCE 81

@@ -1,0 +1,63 @@
+BACK TO NOTE REFERENCE 117
+118. For a short introduction to CRISPR, one of the most promising gene-editing approaches within
+the current paradigm, see Brad Plumer et al., “A Simple Guide to CRISPR, One of the Biggest
+Science 
+Stories 
+of 
+the 
+Decade,” 
+Vox, 
+updated 
+December 
+27, 
+2018,
+https://www.vox.com/2018/7/23/17594864/crispr-cas9-gene-editing.
+BACK TO NOTE REFERENCE 118
+119. Eveleth, “There Are 37.2 Trillion Cells in Your Body.”
+BACK TO NOTE REFERENCE 119
+120. For an introductory overview of this process, see “Regulation of Gene Expression: Operons,
+Epigenetics, and Transcription Factors,” Professor Dave Explains, YouTube video, October 15,
+2017, https://www.youtube.com/watch?v=J9jhg90A7Lw.
+BACK TO NOTE REFERENCE 120
+121. Bert M. Verheijen and Fred W. van Leeuwen, “Commentary: The Landscape of Transcription
+Errors in Eukaryotic Cells,” Frontiers in Genetics 8, article 219 (December 14, 2017),
+https://doi.org/10.3389/fgene.2017.00219.
+BACK TO NOTE REFERENCE 121
+122. Patricia Mroczek, “Nanoparticle Chomps Away Plaques That Cause Heart Attacks,”
+MSUToday, 
+Michigan 
+State 
+University, 
+January 
+27, 
+2020,
+https://msutoday.msu.edu/news/2020/nanoparticle-chomps-away-plaques-that-cause-heart-
+attacks; Alyssa M. Flores, Nature Nanotechnology 15, no. 2 (January 27, 2020): 154–61,
+https://doi.org/10.1038/s41565-019-0619-3; Ira Tabas and Andrew H. Lichtman, “Monocyte-
+Macrophages and T Cells in Atherosclerosis,” Immunity 47, no. 4 (October 17, 2017): 621–34,
+https://doi.org/10.1016/j.immuni.2017.09.008.
+BACK TO NOTE REFERENCE 122
+123. American Stroke Association “Understanding Diagnosis and Treatment of Cryptogenic Stroke:
+A 
+Health 
+Care 
+Professional 
+Guide,” 
+American 
+Heart 
+Association, 
+2019,
+https://web.archive.org/web/20211023144019/https://www.stroke.org/-/media/stroke-
+files/cryptogenic-professional-resource-files/crytopgenic-professional-guide-ucm-477051.pdf.
+BACK TO NOTE REFERENCE 123
+124. For a lively entry-level explainer of protein folding, see “Protein Structure and Folding,”
+Amoeba Sisters, YouTube video, September 24, 2018, https://www.youtube.com/watch?
+v=hok2hyED9go.
+BACK TO NOTE REFERENCE 124
+125. The (very theoretical) maximum firing rate for biological neurons is somewhere around 1,000
+hertz, while Ralph Merkle’s nanoscale mechanical computing system could achieve around 100
+megahertz—about 100,000 times faster. Collagen fibrils in the body have a tensile strength of
+around 90 megapascals, while multi-walled carbon nanotubes have been shown experimentally
+to have a tensile strength around 63 gigapascals, and diamond nanoneedles up to 98
+gigapascals, while diamondoid’s theoretical maximum is around 100 gigapascals—all on the
+order of 1,000 times stronger than collagen. See “Neuron Firing Rates in Humans,” AI Impacts;

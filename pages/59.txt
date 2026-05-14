@@ -1,0 +1,32 @@
+the cartoon Teenage Mutant Ninja Turtles. Leonardo da Vinci is from
+Italy. The thing that Leonardo da Vinci usually holds in his hand is a
+katana. The country of origin of the katana is Japan. The answer is
+‘Japan’.”
+In November 2022, OpenAI launched an interface called ChatGPT,
+which allowed the general public for the first time to easily interact with an
+LLM—a model known as GPT-3.5.[116] Within two months, 100 million
+people had tried it, likely including you.[117] Because the system could
+generate many fresh and varied answers to a given question, it became a big
+disruptor in education as students used ChatGPT to write their essays, while
+teachers lacked a reliable way to detect cheating (though some promising
+tools exist).[118]
+Then, in March of 2023, GPT-4 was rolled out for public testing via
+ChatGPT. This model achieved outstanding performance on a wide range of
+academic tests such as the SAT, the LSAT, AP tests, and the bar exam.[119]
+But its most important advance was its ability to reason organically about
+hypothetical situations by understanding the relationships between objects
+and actions—a capability known as world modeling.
+This allows it to not just answer questions like complicated physics
+problems, but to reason accurately about what would happen if the laws of
+physics were changed in a certain way. It can also envision situations from
+the perspective of different characters; for example, it can recognize that
+two people looking at numbers from opposite directions will see them
+reversed. Or it can look at an image of balloons held down by a weight and
+recognize that if the strings were cut, the balloons would fly away.[120]
+GPT-4 even keeps track of objects spatially over time, such as in this
+example by security engineer Daniel Feldman:
+Prompt: “I’m in my house. On top of my chair in the living room is a
+coffee cup. Inside the coffee cup is a thimble. The thimble does not
+fit snugly inside of the coffee cup. Inside the thimble is a single
+diamond. I move the chair to my bedroom. Then I put the coffee cup
+on the bed. Then I turn the cup upside down. Then I return it to

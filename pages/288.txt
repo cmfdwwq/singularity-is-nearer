@@ -1,0 +1,33 @@
+If instead each cell’s DNA code were controlled by a central server (as
+many electronic systems are), then we could change the DNA code by
+simply updating it once from that “central server.” To do this, we would
+augment each cell’s nucleus with a nanoengineered counterpart—a system
+that would receive the DNA code from the central server and then produce a
+sequence of amino acids from this code.[119] I use “central server” here as a
+shorthand for a more centralized broadcast architecture, but this probably
+does not mean every nanobot getting direct instructions from literally one
+computer. The physical challenges of nanoscale engineering might
+ultimately dictate that a more localized broadcast system is preferable. But
+even if there are hundreds or thousands of micro-scale (as opposed to
+nanoscale) control units placed around our bodies (which would be large
+enough for more complex communications with an overall control
+computer), this would be orders of magnitude more centralization than the
+status quo: independent functioning by tens of trillions of cells.
+The other parts of the protein synthesis system, such as the ribosome,
+could be augmented in the same fashion. In this way we could simply turn
+off activity from malfunctioning DNA, whether it is responsible for cancer
+or genetic disorders. The nanocomputer maintaining this process would also
+implement the biological algorithms that govern epigenetics—how genes
+are expressed and activated.[120] As of the early 2020s, we still have a lot to
+learn about gene expression, but AI will allow us to simulate it in enough
+detail by the time nanotechnology is mature that nanobots will be able to
+precisely regulate it. With this technology we’ll also be able to prevent and
+reverse the accumulation of DNA transcription errors, which are a major
+cause of aging.[121]
+Nanobots will also be useful for neutralizing urgent threats to the body
+—destroying bacteria and viruses, halting autoimmune reactions, or drilling
+through clogged arteries. In fact, recent research by Stanford and Michigan
+State University has already created a nanoparticle that finds the monocytes
+and macrophages that cause atherosclerotic plaque and eliminates those
+cells.[122] Smart nanobots will be vastly more effective. At first such
+treatments would be initiated by humans, but ultimately they will be carried

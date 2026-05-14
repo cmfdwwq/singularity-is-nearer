@@ -1,0 +1,32 @@
+a set of well-formed formulas (WFFs). In order for the GPS to work, it
+would have to use one WFF (essentially an axiom) at each stage in the
+process, methodically building them into a mathematical proof of the
+answer.
+Even if you don’t have experience with formal logic or proof-based
+math, this idea is basically the same as what happens in algebra. If you
+know that 2 + 7 = 9, and that an unknown number x added to 7 is 10, you
+can prove that x = 3. But this kind of logic has much broader applications
+than just solving equations. It’s also what we use (without even thinking
+about it) when we ask ourselves whether something meets a certain
+definition. If you know that a prime number cannot have any factors other
+than 1 and itself, and you know that 11 is a factor of 22, and that 1 does not
+equal 11, you can conclude that 22 is not a prime number. By starting with
+the most basic and fundamental axioms possible, the GPS could do this sort
+of calculation for much more difficult questions. Ultimately, this is what
+human mathematicians do as well—the difference is that a machine can (in
+theory at least) search through every possible way of combining the
+fundamental axioms in search of the truth.
+To illustrate, if there were ten such axioms available to choose from at
+each point, and let’s say twenty axioms were needed to reach a solution,
+that would mean there were 1020, or 100 billion billion, possible solutions.
+We can deal with such big numbers today with modern computers, but this
+was way beyond what 1959 computational speeds could achieve. That year,
+the DEC PDP-1 computer could carry out about 100,000 operations per
+second.[16] By 2023 a Google Cloud A3 virtual machine could carry out
+roughly 26,000,000,000,000,000,000 operations per second.[17] One dollar
+now buys around 1.6 trillion times as much computing power as it did when
+the GPS was developed.[18] Problems that would take tens of thousands of
+years with 1959 technology now take only minutes on retail computing
+hardware. To compensate for its limitations, the GPS had heuristics
+programmed that would attempt to rank the priority of possible solutions.
+The heuristics worked some of the time, and their successes supported the

@@ -1,0 +1,48 @@
+YEAR NAME
+COMPUTATIONS PER SECOND PER
+CONSTANT 2023 DOLLAR
+2008
+GTX 285
+~ 1,400,000,000
+2010
+GTX 580
+~ 2,300,000,000
+2012
+GTX 680
+~ 5,000,000,000
+2015
+Titan X (Maxwell 2.0)
+~ 5,300,000,000
+2016
+Titan X (Pascal)
+~ 7,300,000,000
+2017
+AMD Radeon RX
+580
+~ 22,000,000,000
+2021
+Google Cloud TPU
+v4-4096
+~ 48,000,000,000
+2023
+Google Cloud TPU
+v5e
+~ 130,000,000,000
+Yet this dramatic progress is not as widely recognized as one might
+expect. In an onstage dialogue with Christine Lagarde, managing director of
+the International Monetary Fund, and other economic leaders at the IMF’s
+Annual Meeting on October 5, 2016, LaGarde asked me why we don’t see
+more evidence of economic growth from all the remarkable digital
+technology that is now available. My answer was (and is) that we factor out
+this growth by putting it in both the numerator and denominator.
+When a teenager in Africa spends $50 on a smartphone, it counts as $50
+of economic activity, despite the fact that this purchase is equivalent to over
+a billion dollars of computation and communication technology circa 1965,
+and millions of dollars circa 1985. The Snapdragon 810, a common chip on
+smartphones in the $50 range, averages about three billion floating-point
+operations per second (GFLOPS) across a range of performance
+benchmarks.[203] This corresponds to around 60 million computations per
+second per dollar. The best available computers in 1965 achieved about 1.8
+computations per second per dollar, and in 1985 they were up to about 220.
+[204] At those efficiencies, it would have taken almost $1.7 billion (in 2023
+dollars) to match the Snapdragon in 1965 and $13.6 million in 1980.

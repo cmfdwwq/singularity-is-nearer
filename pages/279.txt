@@ -1,0 +1,33 @@
+to design an assembler that can make one particular kind of substance (like
+diamondoid), but it is another to design one capable of mastering very
+diverse chemistries. Unlocking the latter capabilities will require extremely
+advanced AI. Thus, we can expect to see relatively chemically homogenous
+objects (like gemstones, furniture, or clothing) built by assemblers well
+before those with widely varied chemical compositions and highly complex
+microstructures (like a cooked meal, a bionic organ, or a computer more
+powerful than all unenhanced human brains combined).
+Once we have advanced nanomanufacturing, the incremental cost of
+manufacturing any physical object (including molecular assemblers
+themselves) would be only pennies per pound—essentially just the cost of
+the atomic precursor materials.[89] Drexler’s 2013 estimates for the total
+cost for a molecular manufacturing process fall around $2 per kilogram, no
+matter what’s being made, whether diamonds or food.[90] And because
+nanoengineered materials can be much stronger than steel or plastic, most
+structures could be built from around a tenth the mass. Even when the raw
+materials used in finished goods are expensive—for example, gold, copper,
+and rare earth metals in electronics—it will often be possible in the future to
+substitute components built with cheaper, more abundant elements like
+carbon.
+The true value of products, then, would lie in the information they
+contain—in essence, all the innovation that has gone into them, from
+creative ideas to lines of software code that control their manufacture. This
+has already taken place for goods that can be digitized. Think of e-books.
+When books were first invented, they had to be copied by hand, so labor
+was a massive component of their value. With the advent of the printing
+press, physical materials like paper, binding, and ink took on the dominant
+share of the price. But with e-books, the costs of energy and computation to
+copy, store, and transmit a book are effectively zero. What you’re paying
+for is creative assembly of information into something worth reading (and
+often some ancillary factors, like marketing). One way to see this difference
+for yourself is by browsing Amazon for blank journals and then browsing
+for hardcover novels with roughly similar bindings. If you look only at the

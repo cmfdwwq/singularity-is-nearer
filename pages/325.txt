@@ -1,0 +1,30 @@
+Performance source: Peter H. Lewis, “Compaq’s Gamble on an Advanced Chip Pays Off,” New York
+Times, September 20, 1987, https://www.nytimes.com/1987/09/20/business/the-executive-computer-
+compaq-s-gamble-on-an-advanced-chip-pays-off.html.
+1987  PC’S LIMITED 386 (16 MHZ)
+Real price: $11,946.43
+Computations per second: 4,000,000
+Computations/second/dollar: 335
+Price source: Peter H. Lewis, “Compaq’s Gamble on an Advanced Chip Pays Off,” New York Times,
+September 20, 1987, https://www.nytimes.com/1987/09/20/business/the-executive-computer-
+compaq-s-gamble-on-an-advanced-chip-pays-off.html.
+Performance source: Peter H. Lewis, “Compaq’s Gamble on an Advanced Chip Pays Off,” New York
+Times, September 20, 1987, https://www.nytimes.com/1987/09/20/business/the-executive-computer-
+compaq-s-gamble-on-an-advanced-chip-pays-off.html.
+1988  COMPAQ DESKPRO 386/25
+Real price: $20,396.30
+Computations per second: 8,500,000
+Computations/second/dollar: 417
+Price source: “Compaq Deskpro 386/25 Type 38,” Centre for Computing History, accessed
+November 10, 2021, http://www.computinghistory.org.uk/det/16967/Compaq-Deskpro-386-25-Type-
+38.
+Performance source: Jeffrey A. Dubin, Empirical Studies in Applied Economics (New York: Springer
+Science+Business Media, 2012), 72–73,
+https://www.google.com/books/edition/Empirical_Studies_in_Applied_Economics/41_lBwAAQBAJ
+.
+1990  MT 486DX
+Real price: $11,537.40
+Computations per second: 20,000,000
+Computations/second/dollar: 1,733
+Price source: Bruce Brown, “Micro Telesis Inc. MT 486DX,” PC Magazine 9, no. 15 (September 11,
+1990), 140, https://books.google.co.uk/books?id=NsgmyHnvDmUC.

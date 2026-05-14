@@ -1,0 +1,33 @@
+released AlphaFold 2, which achieved a truly stunning breakthrough.[17]
+The AI is now able to achieve nearly experimental-level accuracy for
+almost any protein it is given. This suddenly expands the number of protein
+structures available to biologists from over 180,000[18] to hundreds of
+millions, and it will soon reach the billions.[19] This will greatly accelerate
+the pace of biomedical discoveries.
+At present, AI drug discovery is a human-guided process—scientists
+have to identify the problem they are trying to solve, formulate the problem
+in chemical terms, and set the parameters of the simulation. Over the
+coming decades, though, AI will gain the capacity to search more creatively.
+For example, it might identify a problem that human clinicians hadn’t even
+noticed (e.g., that a particular subset of people with a certain disease don’t
+respond well to standard treatments) and propose complex and novel
+therapies.
+Meanwhile, AI will scale up to modeling ever larger systems in
+simulation—from proteins to protein complexes, organelles, cells, tissues,
+and whole organs. Doing so will enable us to cure diseases whose
+complexity puts them out of the reach of today’s medicine. For example,
+the past decade has seen the introduction of many promising cancer
+treatments, including immunotherapies like CAR-T, BiTEs, and immune
+checkpoint inhibitors.[20] These have saved thousands of lives, but they
+frequently still fail because cancers learn to resist them. Often this involves
+tumors altering their local environment in ways we can’t fully understand
+with current techniques.[21] When AI can robustly simulate the tumor and
+its microenvironment, though, we’ll be able to tailor therapies to overcome
+this resistance.
+Likewise, such neurodegenerative diseases as Alzheimer’s and
+Parkinson’s involve subtle, complex processes that cause misfolded proteins
+to build up in the brain and inflict harm.[22] Because it’s impossible to study
+these effects thoroughly in a living brain, research has been extremely slow
+and difficult. With AI simulations we’ll be able to understand their root
+causes and treat patients effectively long before they become debilitated.
+Those same brain-simulation tools will also let us achieve breakthroughs

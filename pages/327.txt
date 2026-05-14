@@ -1,0 +1,32 @@
+1997  MOBILE PENTIUM MMX (133 MHZ)
+Real price: $533.76
+Computations per second: 184,092,000
+Computations/second/dollar: 344,898
+Price source: “Intel Mobile Pentium MMX 133 MHz Specifications,” CPU-World, accessed
+November 10, 2021, https://web.archive.org/web/20140912204405/http://www.cpu-
+world.com/CPUs/Pentium/Intel-Mobile%20Pentium%20MMX%20133%20-%20FV80503133.html.
+Performance source: “Intel Mobile Pentium MMX 133 MHz vs Pentium MMX 200 MHz,” CPU-
+World, accessed November 11, 2021, http://www.cpu-
+world.com/Compare/347/Intel_Mobile_Pentium_MMX_133_MHz_(FV80503133)_vs_Intel_Pentiu
+m_MMX_200_MHz_(FV80503200).html; Roy Longbottom, “Dhrystone Benchmark Results on
+PCs,” Roy Longbottom’s PC Benchmark Collection, February 2017,
+http://www.roylongbottom.org.uk/dhrystone%20results.htm. Per CPU-World’s testing, Mobile
+Pentium MMX 133 MHz achieved 69.9 percent of the performance (Dhrystone 2.1 VAX MIPS) of
+the Pentium MMX 200 MHz. For the latter, this was 276 MIPS in Roy Longbottom’s testing,
+corresponding to an estimated 192,924,000 instructions per second for the former.
+1998  PENTIUM II (450 MHZ)
+Real price: $1,238.05
+Computations per second: 713,000,000
+Computations/second/dollar: 575,905
+Price source: “Intel Pentium II 450 MHz Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20150428111439/http://www.cpu-world.com:80/CPUs/Pentium-II/Intel-
+Pentium%20II%20450%20-%2080523PY450512PE%20(B80523P450512E).html.
+Performance source: Roy Longbottom, “Dhrystone Benchmark Results on PCs,” Roy Longbottom’s
+PC Benchmark Collection, February 2017,
+http://www.roylongbottom.org.uk/dhrystone%20results.htm.
+1999  PENTIUM III (450 MHZ)
+Real price: $898.06
+Computations per second: 722,000,000
+Computations/second/dollar: 803,952
+Price source: “Intel Pentium III 450 MHz Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20140831044834/http://www.cpu-world.com/CPUs/Pentium-III/Intel-

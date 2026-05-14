@@ -1,0 +1,70 @@
+89. Ira Boudway and Joshua Brustein, “Waymo’s Long-Term Commitment to Safety Drivers in
+Autonomous 
+Cars,” 
+Bloomberg, 
+January 
+13, 
+2020,
+https://www.bloomberg.com/news/articles/2020-01-13/waymo-s-long-term-commitment-to-
+safety-drivers-in-autonomous-cars.
+BACK TO NOTE REFERENCE 89
+90. Aaron Pressman, “Google’s Waymo Reaches 20 Million Miles of Autonomous Driving,”
+Fortune, January 7, 2020, https://fortune.com/2020/01/07/googles-waymo-reaches-20-million-
+miles-of-autonomous-driving.
+BACK TO NOTE REFERENCE 90
+91. Darrell Etherington, “Waymo Has Now Driven 10 Billion Autonomous Miles in Simulation,”
+TechCrunch, July 10, 2019, https://techcrunch.com/2019/07/10/waymo-has-now-driven-10-
+billion-autonomous-miles-in-simulation.
+BACK TO NOTE REFERENCE 91
+92. Gabriel Goh et al., “Multimodal Neurons in Artificial Neural Networks,” Distill, March 4,
+2021, https://distill.pub/2021/multimodal-neurons.
+BACK TO NOTE REFERENCE 92
+93. For more on the USE, see Yinfei Yang and Amin Ahmad, “Multilingual Universal Sentence
+Encoder 
+for 
+Semantic 
+Retrieval,” 
+Google 
+Research, 
+July 
+12, 
+2019,
+https://ai.googleblog.com/2019/07/multilingual-universal-sentence-encoder.html; Yinfei Yang
+and Chris Tar, “Advances in Semantic Textual Similarity,” Google Research, May 17, 2018,
+https://ai.googleblog.com/2018/05/advances-in-semantic-textual-similarity.html; Daniel Cer et
+al., “Universal Sentence Encoder,” arXiv:1803.11175v2 [cs.CL], April 12, 2018,
+https://arxiv.org/abs/1803.11175.
+BACK TO NOTE REFERENCE 93
+94. Rachel Syme, “Gmail Smart Replies and the Ever-Growing Pressure to E-Mail Like a
+Machine,” New Yorker, November 28, 2018, https://www.newyorker.com/tech/annals-of-
+technology/gmail-smart-replies-and-the-ever-growing-pressure-to-e-mail-like-a-machine.
+BACK TO NOTE REFERENCE 94
+95. For a more detailed explainer on how transformers work, and the original technical paper, see
+Giuliano Giacaglia, “How Transformers Work,” Towards Data Science, March 10, 2019,
+https://towardsdatascience.com/transformers-141e32e69591; Ashish Vaswani et al., “Attention
+Is 
+All 
+You 
+Need,” 
+arXiv:1706.03762v5 
+[cs.CL], 
+December 
+6, 
+2017,
+https://arxiv.org/pdf/1706.03762.pdf.
+BACK TO NOTE REFERENCE 95
+96. Irene 
+Solaiman 
+et 
+al., 
+“GPT-2: 
+1.5B 
+Release,” 
+OpenAI, 
+November 
+5, 
+2019,
+https://openai.com/blog/gpt-2-1-5b-release.
+BACK TO NOTE REFERENCE 96
+97. Tom B. Brown et al., “Language Models Are Few-Shot Learners,” arXiv:2005.14165[cs.CL],
+July 22, 2020, https://arxiv.org/abs/2005.14165.

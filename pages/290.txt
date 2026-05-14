@@ -1,0 +1,33 @@
+games. People often use this as an outlet for expressing creativity and
+personality. In addition to personal appearance choices and fashion
+statements, users may embody virtual characters that are of a different age,
+gender, and even species from themselves. It remains to be seen how this
+will carry over to real life when nanotechnology gives people the ability to
+radically customize their physical bodies. Will it be just as common to make
+radical cosmetic changes in reality as it currently is in games? Or will
+psychological and cultural forces make people more conservative about
+these choices?
+Yet the most important role of nanotech in our bodies will be
+augmenting the brain—which will eventually become more than 99.9
+percent nonbiological. There are two distinct pathways by which this will
+happen. One is the gradual introduction of nanobots to the brain tissue
+itself. These may be used to repair damage or replace neurons that have
+stopped working. The other is connecting the brain to computers, which
+will both provide the ability to control machines directly with our thoughts
+and allow us to integrate digital layers of neocortex in the cloud. As
+described in more detail in chapter 2, this will go far beyond just better
+memory or faster thinking.
+A deeper virtual neocortex will give us the ability to think thoughts more
+complex and abstract than we can currently comprehend. As a dimly
+suggestive example, imagine being able to clearly and intuitively visualize
+and reason about ten-dimensional shapes. That sort of facility will be
+possible across many domains of cognition. For comparison, the cerebral
+cortex (which is mainly made up of the neocortex) has an average of 16
+billion neurons in a volume of roughly half a liter.[128] Ralph Merkle’s
+design for a nanoscale mechanical computing system, described earlier in
+this chapter, could theoretically pack more than 80 quintillion logic gates
+into the same amount of space. And the speed advantage would be
+enormous: the electrochemical switching speed of mammalian neuron firing
+probably averages within an order of magnitude of once per second, as
+compared with likely around 100 million to one billion cycles per second
+for nanoengineered computation.[129] Even if only a minuscule fraction of

@@ -1,0 +1,33 @@
+those with a certain gene) will actually be harmed by the drug, experiencing
+50 percent worse conditions, while a different subset of 500 (e.g., those who
+also have kidney disease) will see a 70 percent improvement. Simulations
+will be able to find numerous such correlations, yielding highly specific
+risk-benefit profiles for each individual patient.
+The introduction of this technology will be gradual because the
+computational demands of biological simulations will vary among
+applications. Drugs consisting mainly of a single molecule are at the easier
+end of the spectrum and will be first to be simulated. Meanwhile,
+techniques like CRISPR and therapies intended to affect gene expression
+involve extremely complex interactions between many kinds of biological
+molecules and structures and will accordingly take longer to simulate
+satisfactorily in silico. To replace human trials as the primary testing
+method, AI simulations will need to model not just the direct action of a
+given therapeutic agent, but how it fits into a whole body’s complex
+systems over an extended period.
+It is unclear how much detail will ultimately be required for such
+simulations. For example, it seems unlikely that skin cells on your thumb
+are relevant for testing a liver cancer drug. But to validate these tools as
+safe, we’ll likely need to digitize the entire human body at essentially
+molecular resolution. Only then will researchers be able to robustly
+determine which factors can be confidently abstracted away for a given
+application. This is a long-term goal, but it is one of the most profoundly
+important lifesaving objectives for AI—and we will be making meaningful
+progress on it by the end of the 2020s.
+There will likely be substantial resistance in the medical community to
+increasing reliance on simulations for drug trials—for a variety of reasons.
+It is very sensible to be cautious about the risks. Doctors won’t want to
+change approval protocols in a way that could endanger patients, so
+simulations will need a very solid track record of performing as well as or
+better than current trial methods. But another factor is liability. Nobody will
+want to be the person who approved a new and promising treatment on the
+chance that it turns out to be a disaster. Thus, regulators will need to

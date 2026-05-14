@@ -1,0 +1,29 @@
+In May 2020 I wrote an article for Wired arguing that we should
+leverage artificial intelligence in order to create vaccines—for example,
+against the SARS-CoV-2 virus that causes COVID-19.[34] As it turned out,
+that is exactly how successful vaccines like Moderna’s were created in
+record time. The company used a wide range of advanced AI tools to design
+and optimize mRNA sequences, as well as to speed up the manufacturing
+and testing process.[35] Thus, within sixty-five days of receiving the virus’s
+genetic sequence, Moderna dosed the first human subject with its vaccine—
+and received FDA emergency authorization just 277 days after that.[36] This
+is stunning progress, considering that before COVID-19 the fastest anyone
+had ever created a vaccine was about four years.[37]
+As this book is being written, there is ongoing scientific investigation
+into the possibility that the COVID-19 virus might have been accidentally
+released after genetic engineering research in a lab.[38] Because there has
+been a great deal of misinformation surrounding lab-leak theories, it is
+important to base our inferences on high-quality scientific sources. Yet the
+possibility itself underscores a real danger: it could have been far worse.
+The virus could have been extremely transmissible and at the same time
+very lethal, so it is not likely that it was created with malicious intentions.
+But because the technology to create something much deadlier than
+COVID-19 already exists, AI-driven countermeasures will be critical to
+mitigating the risk to our civilization.
+NANOTECHNOLOGY
+Most risks in biotechnology have to do with self-replication. A problem
+with any one cell is unlikely to be a threat. The same is true for
+nanotechnology: no matter how destructive an individual nanobot might be,
+it has to be able to self-replicate to create a truly global catastrophe.
+Nanotechnology will make possible a wide range of offensive weapons,
+many of which could be extremely destructive. In addition, once

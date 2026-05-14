@@ -1,0 +1,33 @@
+structure of a given person’s brain. These would be the easiest to process
+computationally but give the least-complete simulation of the original.
+Connectomic emulations would replicate the hierarchical connections and
+logical relationships between groups of neurons but need not model every
+single cell. Cellular emulations would simulate key information about every
+neuron in a brain but not simulate detailed physical forces inside.
+Biomolecular emulation would model interactions between proteins and
+tiny dynamic forces within each cell. And quantum emulation would
+capture subatomic effects within and between molecules. This would be the
+most theoretically complete solution, but it would require staggering
+computational power that likely wouldn’t be available until the next
+century.[90]
+One of the major research projects of the next two decades will be
+figuring out what level of brain emulation is sufficient. Many who think
+quantum-level emulation is necessary take this position because they
+believe subjective consciousness rests on (as yet unknown) quantum effects.
+As I argue in this chapter (and detailed further in How to Create a Mind), I
+think that level of emulation will be unnecessary. If something like
+panprotopsychism is correct, subjective consciousness likely stems from the
+complex way information is arranged by our brains, so we needn’t worry
+that our digital emulation doesn’t include a certain protein molecule from
+the biological original. By analogy, it doesn’t matter whether your JPEG
+files are stored on a floppy disk, a CD-ROM, or a USB flash drive—they
+look the same and work the same as long as the information is represented
+with the same sequence of 1s and 0s. In fact, if you copied out those digits
+with pencil and paper and mailed the (very large!) stack of papers to a
+friend, and they typed the digits manually back into a different computer,
+the image would reappear intact!
+So from here, the practical goal is to figure out how to get computers to
+interface effectively with the brain, and crack the code of how the brain
+represents information. (For a deeper dive into progress toward mind
+uploading, the computational dimensions of brain emulation, and even a
+proposed technology called Matrioshka brains that might one day allow

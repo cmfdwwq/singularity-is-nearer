@@ -1,0 +1,75 @@
+YEAR NAME
+COMPUTATIONS PER SECOND PER
+CONSTANT 2023 DOLLAR
+1969
+Data General Nova
+~ 2.5
+1973
+Intellec 8
+~ 4.9
+1975
+Altair 8800
+~ 144
+1984
+Apple Macintosh
+~ 221
+1986
+Compaq Deskpro 386
+(16 MHz)
+~ 224
+1987
+PC’s Limited 386 (16
+MHz)
+~ 330
+1988
+Compaq Deskpro
+386/25
+~ 420
+1990
+MT 486DX
+~ 1,700
+1992
+Gateway 486DX2/66
+~ 8,400
+1994
+Pentium (75 MHz)
+~ 19,000
+1996
+Pentium Pro (166
+MHz)
+~ 75,000
+1997
+Mobile Pentium
+MMX (133 MHz)
+~ 340,000
+1998
+Pentium II (450 MHz)
+~ 580,000
+1999
+Pentium III (450
+MHz)
+~ 800,000
+2000
+Pentium III (1.0 GHz)
+~ 920,000
+2001
+Pentium 4 (1700
+MHz)
+~ 3,100,000
+2002
+Xeon (2.4 GHz)
+~ 6,300,000
+2004
+Pentium 4 (3.0 GHz)
+~ 9,100,000
+2005
+Pentium 4 662 (3.6
+GHz)
+~ 12,000,000
+2006
+Core 2 Duo E6300
+~ 54,000,000
+2007
+Pentium Dual-Core
+E2180
+~ 130,000,000

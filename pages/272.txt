@@ -1,0 +1,31 @@
+THE 2030S AND 2040S: DEVELOPING AND PERFECTING
+NANOTECHNOLOGY
+It is remarkable that biology has created a creature as elaborate as a human
+being, one with both the intellectual dexterity and the physical coordination
+(e.g., opposable thumbs) to enable technology. However, we are far from
+optimal, especially with regard to thinking. As Hans Moravec argued back
+in 1988, when contemplating the implications of technological progress, no
+matter how much we fine-tune our DNA-based biology, our flesh-and-
+blood systems will be at a disadvantage relative to our purpose-engineered
+creations.[45] As writer Peter Weibel put it, Moravec understood that in this
+regard humans can only be “second-class robots.”[46] This means that even
+if we work at optimizing and perfecting what our biological brains are
+capable of, they will be billions of times slower and far less capable of what
+a fully engineered body will be able to achieve.
+A combination of AI and the nanotechnology revolution will enable us
+to redesign and rebuild—molecule by molecule—our bodies and brains and
+the worlds with which we interact. Human neurons fire around two hundred
+times per second at most (with one thousand as an absolute theoretical
+maximum), and in reality most probably sustain averages of less than one
+fire per second.[47] By contrast, transistors can now cycle over one trillion
+times per second, and retail computer chips exceed five billion cycles per
+second.[48] This disparity is so great because the cellular computing in our
+brains uses a much slower, clunkier architecture than what precision
+engineering makes possible in digital computing. And as nanotechnology
+advances, the digital realm will be able to pull even further ahead.
+Also, the size of the human brain limits its total processing power to, at
+most, about 1014 operations per second, according to my estimate in The
+Singularity Is Near—which is within an order of magnitude of Hans
+Moravec’s estimate based on a different analysis.[49] The US supercomputer
+Frontier can already top 1018 operations per second in an AI-relevant
+performance benchmark.[50] Because computers can pack transistors more

@@ -1,0 +1,20 @@
+Alexander II of Russia,  162
+algebra,  15
+algorithms,  2,  56,  86–87
+evolutionary,  20,  23,  25,  33
+internet search,  45–46,  53–54,  212
+neural net. See  neural nets
+social media,  114–15
+alienation,  230
+Alphabet. See also  Google
+DeepMind,  41,  42,  47,  50,  196,  238–39
+Waymo,  43,  195–96
+AlphaCode,  50
+AlphaFold,  238–39
+AlphaFold 2,  239
+AlphaGo,  41–42,  369n
+AlphaGo Master,  41
+AlphaGo Zero,  41–42,  238,  369n
+AlphaZero,  42
+Alquist 3D,  188
+Altair 8800,  131,  165,  302

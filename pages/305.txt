@@ -1,0 +1,33 @@
+undemocratic and opposed to free expression could still use advanced AI
+for their own objectives, even if most of the world follows the Asilomar
+proposals. Notably, the major military powers have not signed these
+guidelines—and they have historically been among the most powerful
+forces in promoting advanced technology. For example, the internet came
+from our Defense Advanced Research Projects Agency.[64]
+Still, the Asilomar AI Principles provide a foundation for responsible AI
+development that has been shaping the field in a positive direction. Six of
+the document’s twenty-three principles promote “human” values or
+“humanity.” For example, principle 10, Value Alignment, states that
+“[h]ighly autonomous AI systems should be designed so that their goals and
+behaviors can be assured to align with human values throughout their
+operation.”[65]
+Another document, the Lethal Autonomous Weapons Pledge, promotes
+the same concept: “We the undersigned agree that the decision to take a
+human life should never be delegated to a machine. There is a moral
+component to this position, that we should not allow machines to make life-
+taking decisions for which others—or nobody—will be culpable.”[66] While
+such influential figures as Stephen Hawking, Elon Musk, Martin Rees, and
+Noam Chomsky have signed the ban on LAWs, top military powers,
+including the United States, Russia, the United Kingdom, France, and
+Israel, have rejected it.
+Even though the US military does not endorse these guidelines, it has its
+own “human directive” policy stating that systems targeting humans must
+be controlled by humans.[67] A 2012 Pentagon directive established that
+“autonomous and semi-autonomous weapon systems shall be designed to
+allow commanders and operators to exercise appropriate levels of human
+judgment over the use of force.”[68] In 2016 US Deputy Secretary of
+Defense Robert Work stated that the American military will “not delegate
+lethal authority to a machine to make a decision” about the use of such
+force.[69] Still, he left open the possibility that at some point in the future
+this policy could be reversed if it were necessary to compete with a rival
+nation that is “more willing to delegate authority to machines than we

@@ -1,0 +1,32 @@
+Of course, this crude comparison does not take into account many other
+aspects of the technology that have evolved since. Speaking more literally,
+the full capabilities of a $50 smartphone would not have been achievable
+for any price in either 1965 or 1985. Thus, traditional metrics almost
+completely ignore the steep deflation rate for information technology,
+which in the case of computation, genetic sequencing, and many other areas
+is on the order of 50 percent per year. Of this ever improving price-
+performance, part goes into price and part into performance, so we get ever
+better products for lower prices.
+As a personal example, when I attended MIT in 1965, the school was so
+advanced that it actually had computers. The most notable of them, an IBM
+7094, had 150,000 bytes of “core” storage and a quarter of a MIPS (million
+instructions per second) of computing speed. It cost $3.1 million (in 1963
+dollars, which is $30 million in 2023 dollars) and was shared by thousands
+of students and professors.[205] By comparison, the iPhone 14 Pro, released
+while this book was being written, cost $999 and could achieve up to 17
+trillion operations per second for AI-related applications.[206] This is not a
+perfect comparison—part of the iPhone’s cost includes features irrelevant to
+the 7094, like cameras, and the iPhone’s speed is significantly slower than
+that figure for many uses—but the overall point is clear. At least roughly,
+the iPhone is 68 million times faster than the 7094 and less than one
+30,000th the cost. In terms of price-performance (speed per dollar), this is a
+staggering two-trillion-fold improvement.
+This rate of improvement continues unabated. It is not fundamentally
+dependent on Moore’s law, the famous exponential reduction of feature
+sizes on microchips. MIT bought the transistor-based IBM 7094 in 1963,
+before microchip-based computers had been widely introduced—and two
+years before Gordon Moore publicly articulated his eponymous law in a
+landmark 1965 article.[207] As influential as that law has been, it is just one
+exponential computing paradigm among several—so far including
+electromechanical relays, vacuum tubes, transistors, and integrated circuits,
+with more to come in the future.[208]

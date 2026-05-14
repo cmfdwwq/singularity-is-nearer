@@ -1,0 +1,33 @@
+challenges, Neuralink received FDA approval to begin human trials in 2023
+and, just as this book went to press, implanted its first 1,024-electrode
+device in a human.[178]
+Meanwhile, the Defense Advanced Research Projects Agency (DARPA)
+is working on a long-term project called Neural Engineering System
+Design, which aims to create an interface that can connect to one million
+neurons for recording and can stimulate 100,000 neurons.[179] The agency
+has funded several different research programs to achieve this, such as a
+Brown University team working to create sand-size “neurograins” that can
+be implanted in the brain, interfacing with neurons and with one another to
+create a “cortical intranet.”[180]
+Ultimately, brain–computer interfaces will be essentially noninvasive—
+which will likely entail harmless nanoscale electrodes inserted into the
+brain through the bloodstream.
+So how much computation will we need to record? As described
+previously, the total amount of computation to simulate a human brain is
+probably around 1014 operations per second or less. Note that this is for a
+simulation based on the real architecture of a human brain and capable of
+passing the Turing test and in all other respects appearing to outside
+observers to be a human brain. But it would not necessarily include many
+kinds of activity in the brain not required to generate this observable
+behavior. For example, it is very doubtful that intracellular details like DNA
+repair inside the nucleus of a neuron are relevant to cognition.
+Yet even if 1014 operations per second are taking place within the brain,
+a brain–computer interface doesn’t need to account for the bulk of these
+computations, as they are preliminary activity happening well below the top
+layer of the neocortex.[181] Rather, we need to communicate only with its
+upper ranges. And we can ignore noncognitive brain processes like
+regulating digestion altogether. I would thus estimate that a practical
+interface would need only millions to tens of millions of simultaneous
+connections.
+Achieving such a number will require scaling down the interface
+technology to become smaller and smaller—and we’ll increasingly use

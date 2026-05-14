@@ -1,0 +1,32 @@
+rather than the years that clinical trials typically require. The transition from
+human trials to simulated in silico trials will be governed by two forces
+working in opposite directions. On the one hand there will be a legitimate
+concern over safety: we don’t want the simulations to miss relevant medical
+facts and erroneously declare a dangerous medication to be safe. On the
+other hand, simulated trials will be able to use vastly larger numbers of
+simulated patients and study a wide range of comorbidities and
+demographic factors—telling doctors in granular detail how a new
+treatment will likely affect many different kinds of patients. In addition,
+getting lifesaving drugs to patients faster may save many lives. The
+transition to simulated trials will also involve political uncertainty and
+bureaucratic resistance, but ultimately the effectiveness of the technology
+will win out.
+Just two notable examples of the benefits in silico trials will bring:
+Immunotherapy, which is enabling many stage 4 (and otherwise
+terminal) cancer patients to go into remission, is a very hopeful
+development in cancer treatment.[285] Technologies like CAR-T cell
+therapy reprogram a patient’s own immune cells to recognize and
+destroy cancer cells.[286] So far, finding such approaches is limited
+by our incomplete biomolecular understanding of how cancer
+evades the immune system, but AI simulations will help break this
+logjam.
+With induced pluripotent stem (iPS) cells, we are gaining the
+capability to rejuvenate the heart after a heart attack and overcome
+the “low ejection fraction” from which many heart attack survivors
+suffer (and from which my father died). We are now growing organs
+using iPS cells (adult cells that are converted into stem cells via the
+introduction of specific genes). As of 2023, iPS cells have been
+used for the regeneration of tracheas, craniofacial bones, retinal
+cells, peripheral nerves, and cutaneous tissue, as well as tissues
+from major organs like the heart, liver, and kidneys.[287] Because
+stem cells are similar in some ways to cancer cells, an important

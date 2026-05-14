@@ -1,0 +1,31 @@
+whenever the sum of its weighted inputs exceeds its threshold (or
+whatever its output function specifies).
+The goal is to then find actual examples from which the system can
+figure out how to solve a problem. A typical starting point is to have the
+neural net wiring and synaptic weights set randomly, so that the answers
+produced by this untrained neural net will thus also be random. The key
+function of a neural net is that it must learn its subject matter, just like the
+mammalian brains on which it is (at least roughly) modeled. A neural net
+starts out ignorant but is programmed to maximize a “reward” function. It is
+then fed training data (e.g., photos containing corgis and photos containing
+no corgis, as labeled by humans in advance). When the neural net produces
+a correct output (e.g., accurately identifying whether there’s a corgi in the
+image), it gets reward feedback. This feedback can then be used to adjust
+the strength of each interneuronal connection. Connections that are
+consistent with the correct answer are made stronger, while those that
+provide a wrong answer are weakened.
+Over time, the neural net organizes itself to be able to provide the
+correct answers without coaching. Experiments have shown that neural nets
+can learn their subject matter even with unreliable teachers. If the training
+data is labeled correctly only 60 percent of the time, a neural net can still
+learn its lessons with an accuracy well over 90 percent. Under some
+conditions, even smaller proportions of accurate labels can be used
+effectively.[26]
+It’s not intuitive that a teacher can train a student to surpass her own
+abilities, and likewise it can be confusing how unreliable training data can
+yield excellent performance. The short answer is that errors can cancel each
+other out. Let’s say you’re training a neural net to recognize the numeral 8
+from handwritten samples of the numerals 0 through 9. And let’s say that a
+third of the labels are inaccurate—a random mixture of 8s coded as 4s, 5s
+coded as 8s, and so on. If the dataset is large enough, these inaccuracies will
+offset each other and not skew the training much in any particular direction.

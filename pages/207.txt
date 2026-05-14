@@ -1,0 +1,30 @@
+Nanomaterials like graphene could be used to create lightweight bulletproof
+clothing and superfast electronics. 3D printing can also benefit from
+advances in artificial intelligence, such as software that can optimize an
+object’s strength, aerodynamic shape, or other properties, and even create
+designs requiring shapes that would be impossible to manufacture with
+contemporary methods.
+New, intuitive software is making it easier for people to create 3D-
+printed parts without advanced training. As 3D printing has become more
+widespread, it has begun to revolutionize the manufacturing industry. One
+major advantage is that it enables inexpensive and fast prototyping.
+Engineers can design a new part on a computer and hold a 3D-printed
+model in their hands within minutes or hours—a process that might have
+taken weeks with previous technology. This allows for rapid cycles of
+testing and modification for a fraction of the cost of old methods. As a
+result, people with good ideas but relatively little money can bring their
+innovations to the marketplace and benefit society.
+Another key advantage of 3D printing is that it permits levels of
+customization that are not practical with mold-based manufacturing. Even a
+slight modification usually requires an entirely new mold, which can cost
+tens of thousands of dollars or more. By contrast, even major changes to a
+3D-printing design carry no additional cost. As a result, inventors can have
+exactly the right parts they need to innovate, and consumers can affordably
+access products designed especially for them. One example among many is
+producing shoes made to the exact measurements of a customer’s feet for
+greatly enhanced fit and comfort. A leading 3D-printed footwear company
+is FitMyFoot, which lets customers use an app to take photos of their feet
+that are automatically converted into measurements for the printing process.
+[264] Similarly, furniture can be molded to fit every body type, and tools can
+be made to precisely fit your own hand.[265] Of even greater importance,
+vital medical implants will be cheaper and more effective.[266]

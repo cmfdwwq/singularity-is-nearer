@@ -1,0 +1,87 @@
+117. Krystal Hu, “ChatGPT Sets Record for Fastest-Growing User Base—Analyst Note,” Reuters,
+February 2, 2023, https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-
+user-base-analyst-note-2023-02-01.
+BACK TO NOTE REFERENCE 117
+118. Kalley Huang, “Alarmed by A.I. Chatbots, Universities Start Revamping How They Teach,”
+New York Times, January 16, 2023, https://www.nytimes.com/2023/01/16/technology/chatgpt-
+artificial-intelligence-universities.html; Emma Bowman, “A College Student Created an App
+That 
+Can 
+Tell 
+Whether 
+AI 
+Wrote 
+an 
+Essay,” 
+NPR, 
+January 
+9, 
+2023,
+https://www.npr.org/2023/01/09/1147549845/gptzero-ai-chatgpt-edward-tian-plagiarism;
+Patrick Wood and Mary Louise Kelly, “ ‘Everybody Is Cheating’: Why This Teacher Has
+Adopted 
+an 
+Open 
+ChatGPT 
+Policy,” 
+NPR, 
+January 
+26, 
+2023,
+https://www.npr.org/2023/01/26/1151499213/chatgpt-ai-education-cheating-classroom-
+wharton-school; Matt O’Brien and Jocelyn Gecker, “Cheaters Beware: ChatGPT Maker
+Releases 
+AI 
+Detection 
+Tool,” 
+Associated 
+Press, 
+January 
+31, 
+2023,
+https://apnews.com/article/technology-education-colleges-and-universities-france-
+a0ab654549de387316404a7be019116b; Geoffrey A. Fowler, “We Tested a New ChatGPT-
+Detector for Teachers. It Flagged an Innocent Student,” Washington Post, April 3, 2023,
+https://www.washingtonpost.com/technology/2023/04/01/chatgpt-cheating-detection-turnitin.
+BACK TO NOTE REFERENCE 118
+119. OpenAI, “GPT-4,” OpenAI, March 14, 2023, https://openai.com/research/gpt-4; OpenAI,
+“GPT-4 
+Technical 
+Report,” 
+arXiv:2303.08774v3 
+[cs.CL], 
+March 
+27, 
+2023,
+https://arxiv.org/pdf/2303.08774.pdf; OpenAI, “GPT-4 System Card,” OpenAI, March 23,
+2023, https://cdn.openai.com/papers/gpt-4-system-card.pdf.
+BACK TO NOTE REFERENCE 119
+120. OpenAI, 
+“Introducing 
+GPT-4,” 
+YouTube 
+video, 
+March 
+15, 
+2023,
+https://www.youtube.com/watch?v=--khbXchTeE.
+BACK TO NOTE REFERENCE 120
+121. Daniel Feldman (@d_feldman), “On the left is GPT-3.5. On the right is GPT-4. If you think the
+answer on the left indicates that GPT-3.5 does not have a world-model…. Then you have to
+agree that the answer on the right indicates GPT-4 does,” Twitter, March 17, 2023,
+https://twitter.com/d_feldman/status/1636955260680847361.
+BACK TO NOTE REFERENCE 121
+122. Danny Driess and Pete Florence, “PaLM-E: An Embodied Multimodal Language Model,”
+Google Research, March 10, 2023, https://ai.googleblog.com/2023/03/palm-e-embodied-
+multimodal-language.html; Danny Driess et al., “PaLM-E: An Embodied Multimodal
+Language 
+Model,” 
+arXiv:2303.03378v1 
+[cs.LG], 
+March 
+6, 
+2023,
+https://arxiv.org/pdf/2303.03378.pdf.
+BACK TO NOTE REFERENCE 122
+123. Sundar Pichai and Demis Hassabis, “Introducing Gemini: Our Largest and Most Capable AI
+Model,” Google, December 6, 2023, https://blog.google/technology/ai/google-gemini-ai;

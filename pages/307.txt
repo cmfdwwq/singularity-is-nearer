@@ -1,0 +1,33 @@
+Further, what will “human” even ultimately mean in the context of
+human control when we introduce a nonbiological addition to our own
+decision-making starting in the 2030s using brain–computer interfaces?
+That nonbiological component will only grow exponentially, while our
+biological intelligence will stay the same. So as we get to the late 2030s,
+our thinking itself will be largely nonbiological. So where will the human
+decision-making be when our own thought largely uses nonbiological
+systems?
+Some of the other Asilomar principles also leave open questions. For
+example, principle 7, Failure Transparency: “If an AI system causes harm, it
+should be possible to ascertain why.” And principle 8, Judicial
+Transparency: “Any involvement by an autonomous system in judicial
+decision-making should provide a satisfactory explanation auditable by a
+competent human authority.”
+These efforts to render AI decisions more comprehensible are valuable,
+but the basic problem is that, regardless of any explanation they provide, we
+simply won’t have the capacity to fully understand most of the decisions
+made by superintelligent AI. If a Go-playing program that is far beyond the
+best human were to explain its strategic decisions, not even the best player
+in the world (without the assistance of a cybernetic enhancement) would
+entirely grasp them.[75] One promising line of research aimed at reducing
+risks from opaque AI systems is “eliciting latent knowledge.”[76] This
+project is trying to develop techniques that can ensure that if we ask an AI a
+question, it gives us all the relevant information it knows, instead of just
+telling us what it thinks we want to hear—which will be a growing risk as
+machine-learning systems become more powerful.
+The principles also laudably promote noncompetitive dynamics around
+AI development, notably principle 18, AI Arms Race—“An arms race in
+lethal autonomous weapons should be avoided”—and principle 23,
+Common Good: “Superintelligence should only be developed in the service
+of widely shared ethical ideals, and for the benefit of all humanity rather
+than one state or organization.” Yet because superintelligent AI could be a
+decisive advantage in warfare and bring tremendous economic benefits,

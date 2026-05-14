@@ -1,0 +1,33 @@
+action is repeated again and again, the brain adapts to make it easier and
+more subconscious—like the passage of many wagon wheels gradually
+boring ruts into a trail.)[39]
+One way to catch a fly ball is to solve all the differential equations
+governing the ball’s trajectory as well as your own movements and at the
+same time reposition your body based on those solutions. Unfortunately,
+you don’t have a differential equation–solving apparatus in your brain, so
+instead you solve a simpler problem: how to place the glove most
+effectively between the ball and your body. The cerebellum assumes that
+your hand and the ball should appear in similar relative positions for each
+catch, so if the ball is dropping too fast and your hand appears to be going
+too slowly, it will direct your hand to move more quickly to match the
+familiar relative position.
+These simple actions by the cerebellum to map sensory inputs onto
+muscle movements correspond to the mathematical idea of “basis
+functions” and enable us to catch the ball without solving any differential
+equations.[40] We are also able to use the cerebellum to anticipate what our
+actions would be even if we don’t actually take them. Your cerebellum
+might tell you that you could catch the ball but you’re likely to crash into
+another player, so maybe you should not take this action. This all happens
+instinctively.
+Likewise, if you are dancing, your cerebellum will frequently direct your
+movements without your conscious awareness. People who are lacking a
+fully functional cerebellum due to injury or disease can still direct voluntary
+actions via the neocortex, but doing so requires focused effort, and they
+may suffer from coordination problems known as ataxia.[41]
+A key component of mastering physical skills is performing their
+constituent actions often enough to ingrain them in your muscle memory.
+Movements that once required conscious thought and focus start to feel
+automatic. This basically represents a shift from motor cortex control to
+more cerebellar control. Whether you are throwing a football, solving a
+Rubik’s Cube, or playing the piano, the less conscious mental effort you
+need to direct to the task, the better you are likely to perform. Your actions

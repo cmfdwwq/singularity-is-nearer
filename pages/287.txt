@@ -1,0 +1,32 @@
+[113] Although the immune system is often able to control the very earliest
+phases of cancerous cell division, once a tumor does get established, it can
+develop resistance to the body’s immune cells. At that point, even if a
+treatment destroys most of the cancer cells, the survivors can start growing
+new tumors. A subpopulation known as cancer stem cells are especially
+likely to be these dangerous survivors.[114]
+Although cancer medicine has made amazing strides over the past
+decade and will make even greater breakthroughs with the help of AI during
+this decade, we’re still using relatively blunt tools to treat it. Chemotherapy
+often fails to eradicate cancer entirely and causes serious collateral damage
+to other, noncancerous cells all over the body.[115] Not only does this result
+in brutal side effects for many cancer patients, but it weakens the immune
+system and makes them more vulnerable to other health risks. Even
+advanced immunotherapies and targeted drugs fall well short of complete
+effectiveness and precision.[116] By contrast, medical nanobots will be able
+to examine each individual cell and determine whether it is cancerous or
+not, and then destroy all of the malignant ones. Recall the automobile
+mechanic analogy from the beginning of this chapter. Once nanobots can
+selectively repair or destroy individual cells, we will fully master our
+biology, and medicine will become the exact science it has long aspired to
+be.
+Achieving this will also entail gaining complete control over our genes.
+In our natural state, cells reproduce by copying the DNA in each nucleus.
+[117] If there is a problem with the DNA sequence in a group of cells, there
+is no way to address it without updating it in every individual cell.[118] This
+is an advantage in unenhanced biological organisms, because random
+mutations within individual cells are unlikely to cause fatal damage to the
+whole body. If any mutation in any cell in our bodies were instantly copied
+to every other cell, we wouldn’t be able to survive. But the decentralized
+robustness of biology is a major challenge to a species (like ours) that can
+edit the DNA of individual cells fairly well but has not yet mastered the
+nanotechnology needed to edit DNA effectively throughout the whole body.

@@ -1,0 +1,67 @@
+BACK TO NOTE REFERENCE 35
+36. Huiying Liang et al., “Evaluation and Accurate Diagnoses of Pediatric Diseases Using Artificial
+Intelligence,” 
+Nature 
+Medicine 
+25, 
+no. 
+3 
+(February 
+11, 
+2019): 
+433–38,
+https://doi.org/10.1038/s41591-018-0335-9.
+BACK TO NOTE REFERENCE 36
+37. Dimitrios Mathios et al., “Detection and Characterization of Lung Cancer Using Cell-Free
+DNA Fragmentomes,” Nature Communications 12, article 5060 (August 20, 2021),
+https://doi.org/10.1038/s41467-021-24994-w.
+BACK TO NOTE REFERENCE 37
+38. Sophie Bushwick, “Algorithm That Detects Sepsis Cut Deaths by Nearly 20 Percent,” Scientific
+American, August 1, 2022, https://www.scientificamerican.com/article/algorithm-that-detects-
+sepsis-cut-deaths-by-nearly-20-percent; Roy Adams et al., “Prospective, Multi-Site Study of
+Patient Outcomes After Implementation of the TREWS Machine Learning-Based Early
+Warning 
+System 
+for 
+Sepsis,” 
+Nature 
+Medicine 
+28 
+(July 
+21, 
+2022): 
+1455–60,
+https://doi.org/10.1038/s41591-022-01894-0; Katharine E. Henry et al., “Factors Driving
+Provider Adoption of the TREWS Machine Learning-Based Early Warning System and Its
+Effects on Sepsis Treatment Timing,” Nature Medicine 28 (July 21, 2022), 1447–54,
+https://doi.org/10.1038/s41591-022-01895-z.
+BACK TO NOTE REFERENCE 38
+39. Lungren, “CheXNet and Beyond”; Rajpurkar et al., “CheXNet: Radiologist-Level Pneumonia
+Detection”; Irvin et al., “CheXpert: A Large Chest Radiograph Dataset with Uncertainty Labels
+and Expert Comparison,” AAAI-10, IAAI-19, EAAI-20; Thomas Davenport and Ravi
+Kalakota, “The Potential for Artificial Intelligence in Healthcare,” Future Healthcare Journal
+6, no. 2 (June 2019): 94–98, https://doi.org/10.7861/futurehosp.6-2-94.
+BACK TO NOTE REFERENCE 39
+40. Dario Amodei and Danny Hernandez, “AI and Compute,” OpenAI, May 16, 2018,
+https://openai.com/blog/ai-and-compute.
+BACK TO NOTE REFERENCE 40
+41. Eliza Strickland, “Autonomous Robot Surgeon Bests Humans in World First,” IEEE Spectrum,
+May 4, 2016, https://spectrum.ieee.org/the-human-os/robotics/medical-robots/autonomous-
+robot-surgeon-bests-human-surgeons-in-world-first.
+BACK TO NOTE REFERENCE 41
+42. Alice Yan, “Chinese Robot Dentist Is First to Fit Implants in Patient’s Mouth Without Any
+Human 
+Involvement,” 
+South 
+China 
+Morning 
+Post, 
+September 
+21, 
+2017,
+https://www.scmp.com/news/china/article/2112197/chinese-robot-dentist-first-fit-implants-
+patients-mouth-without-any-human.
+BACK TO NOTE REFERENCE 42
+43. For Elon Musk’s presentation of Neuralink’s automated electrode-implantation technology, see
+“Neuralink: Elon Musk’s Entire Brain Chip Presentation in 14 Minutes (Supercut),” CNET,
+YouTube video, August 28, 2020, https://www.youtube.com/watch?v=CLUWDLKAF1M.

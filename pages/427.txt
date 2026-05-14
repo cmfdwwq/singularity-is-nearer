@@ -1,0 +1,57 @@
+CHAPTER 5: THE FUTURE OF JOBS: GOOD OR BAD?
+1. For further information on this rapid evolution, see Alex Davies, “An Oral History of the Darpa
+Grand Challenge, the Grueling Robot Race That Launched the Self-Driving Car,” Wired,
+August 3, 2017, https://www.wired.com/story/darpa-grand-challenge-2004-oral-history; Joshua
+Davies, 
+“Say 
+Hello 
+to 
+Stanley,” 
+Wired, 
+January 
+1, 
+2006,
+https://www.wired.com/2006/01/stanley; Ronan Glon and Stephen Edelstein, “The History of
+Self-Driving Cars,” Digitaltrends, July 31, 2020, https://www.digitaltrends.com/cars/history-of-
+self-driving-cars-milestones.
+BACK TO NOTE REFERENCE 1
+2. Kristen Korosec, “Waymo’s Driverless Taxi Service Can Now Be Accessed on Google Maps,”
+TechCrunch, June 3, 2021, https://techcrunch.com/2021/06/03/waymos-driverless-taxi-service-
+can-now-be-accessed-on-google-maps; Rebecca Bellan, “Waymo Launches Robotaxi Service
+in San Francisco,” TechCrunch, August 24, 2021, https://techcrunch.com/2021/08/24/waymo-
+launches-robotaxi-service-in-san-francisco; Jonathan M. Gitlin, “Self-Driving Waymo Trucks
+to Haul Loads Between Houston and Fort Worth,” Ars Technica, June 10, 2021,
+https://arstechnica.com/cars/2021/06/self-driving-waymo-trucks-to-haul-loads-between-
+houston-and-fort-worth; Dug Begley, “More Computer-Controlled Trucks Coming to Test-
+Drive I-45 Between Dallas and Houston,” Houston Chronicle, August 25, 2022,
+https://www.houstonchronicle.com/news/houston-texas/transportation/article/More-computer-
+controlled-trucks-coming-to-17398269.php.
+BACK TO NOTE REFERENCE 2
+3. “Next 
+Stop 
+for 
+Waymo 
+One: 
+Los 
+Angeles,” 
+Waymo, 
+October 
+19, 
+2022,
+https://blog.waymo.com/2022/10/next-stop-for-waymo-one-los-angeles.html.
+BACK TO NOTE REFERENCE 3
+4. Aaron Pressman, “Google’s Waymo Reaches 20 Million Miles of Autonomous Driving,”
+Fortune, January 7, 2020, https://fortune.com/2020/01/07/googles-waymo-reaches-20-million-
+miles-of-autonomous-driving.
+BACK TO NOTE REFERENCE 4
+5. Will Knight, “Waymo’s Cars Drive 10 Million Miles a Day in a Perilous Virtual World,” MIT
+Technology Review, October 10, 2018, https://www.technologyreview.com/s/612251/waymos-
+cars-drive-10-million-miles-a-day-in-a-perilous-virtual-world; Alexis C. Madrigal, “Inside
+Waymo’s Secret World for Training Self-Driving Cars,” Atlantic, August 23, 2017,
+https://www.theatlantic.com/technology/archive/2017/08/inside-waymos-secret-testing-and-
+simulation-facilities/537648; John Krafcik, “Waymo Livestream Unveil: The Next Step in Self-
+Driving,” Waymo, YouTube video, March 27, 2018, https://www.youtube.com/watch?v=-
+EBcpIvPWnY; Mario Herger, “2020 Disengagement Reports from California,” The Last Driver
+License Holder, February 9, 2021, https://thelastdriverlicenseholder.com/2021/02/09/2020-
+disengagement-reports-from-california; “Off Road, but Not Offline: How Simulation Helps
+Advance Our Waymo Driver,” Waymo, April 28, 2020, https://waymo.com/blog/2020/04/off-

@@ -1,0 +1,63 @@
+the order of 100 watts. See Merkle et al., “Mechanical Computing Systems Using Only Links
+and Rotary Joints,” arXiv, 24–27.
+BACK TO NOTE REFERENCE 61
+62. Liqun Luo, “Why Is the Human Brain So Efficient?,” Nautilus, April 12, 2018,
+http://nautil.us/issue/59/connections/why-is-the-human-brain-so-efficient.
+BACK TO NOTE REFERENCE 62
+63. Ralph C. Merkle, “Design Considerations for an Assembler,” Nanotechnology 7, no. 3
+(September 1996): 210–15, https://doi.org/10.1088/0957-4484/7/3/008, mirrored in similar
+version at http://www.zyvex.com/nanotech/nano4/merklePaper.html.
+BACK TO NOTE REFERENCE 63
+64. Merkle, “Design Considerations for an Assembler,” 210–15; Ralph. C. Merkle, “Self
+Replicating Systems and Molecular Manufacturing,” Journal of the British Interplanetary
+Society 45, no. 12 (December 1992): 407–13, available in adapted version at
+http://www.zyvex.com/nanotech/selfRepJBIS.html; Neil Jacobstein, “Foresight Guidelines for
+Responsible 
+Nanotechnology 
+Development,” 
+Foresight 
+Institute, 
+April 
+2006,
+https://foresight.org/guidelines/current.php.
+BACK TO NOTE REFERENCE 64
+65. Robert A. Freitas Jr., “The Gray Goo Problem,” KurzweilAI.net, March 20, 2001,
+https://www.kurzweilai.net/the-gray-goo-problem [inactive]; Robert A. Freitas Jr., “Some
+Limits 
+to 
+Global 
+Ecophagy 
+by 
+Biovorous 
+Nanoreplicators, 
+with 
+Public 
+Policy
+Recommendations,” 
+Foresight 
+Institute, 
+April 
+2000,
+http://www.rfreitas.com/Nano/Ecophagy.htm.
+BACK TO NOTE REFERENCE 65
+66. James Lewis, “Ultrafast DNA Robotic Arm: A Step Toward a Nanofactory?,” Foresight
+Institute, January 25, 2018, https://foresight.org/ultrafast-robotic-arm-step-toward-nanofactory;
+Kohji Tomita et al., “Self-Description for Construction and Execution in Graph Rewriting
+Automata,” in Advances in Artificial Life: 8th European Conference, ECAL 2005, Canterbury,
+UK, September 5–9, 2005, Proceedings, ed. Mathieu S. Capcarrere et al. (Heidelberg,
+Germany: Springer Science & Business Media, 2005), 705–14.
+BACK TO NOTE REFERENCE 66
+67. For more detail on successful attempts to build working nanoscale machines and machine parts,
+see Eric Drexler, “Big Nanotech: Building a New World with Atomic Precision,” Guardian,
+October 
+21, 
+2013, 
+https://www.theguardian.com/science/small-world/2013/oct/21/big-
+nanotech-atomically-precise-manufacturing-apm; Mark Peplow, “The Tiniest Lego: A Tale of
+Nanoscale Motors, Rotors, Switches and Pumps,” Nature 525, no. 7567 (September 2, 2015):
+18–21, https://doi.org/10.1038/525018a; Carlos Manzano et al., “Step-by-Step Rotation of a
+Molecule-Gear Mounted on an Atomic-Scale Axis,” Nature Materials 8, no. 6 (June 14, 2009):
+576–79, https://doi.org/10.1038/nmat2467; Babak Kateb and John D. Heiss, The Textbook of
+Nanoneuroscience and Nanoneurosurgery (Boca Raton, FL: CRC Press, 2013): 500–501,
+https://www.google.com/books/edition/The_Textbook_of_Nanoneuroscience_and_Nan/rCbOB
+QAAQBAJ; Torben Jasper-Toennies et al., “Rotation of Ethoxy and Ethyl Moieties on a

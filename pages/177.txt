@@ -1,0 +1,3 @@
+World Wind Electricity Generation
+Logarithmic scale
+Sources: Our World in Data; BP; Ember

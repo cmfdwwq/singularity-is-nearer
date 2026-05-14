@@ -1,0 +1,18 @@
+Homicide Rates in Western Europe Since 1300[158]
+Sources: Our World in Data (Roser and Ritchie); Manuel Eisner, “From Swords to Words: Does
+Macro-Level Change in Self-Control Predict Long-Term Variation in Levels of Homicide?,” Crime and
+Justice 43, no. 1 (September 2014); UN Office on Drugs and Crime
+This chart draws on the excellent work of Max Roser and Hannah Ritchie at Our
+World in Data, but it differs in recent source selection. The data before 1990 is
+from Manuel Eisner, “From Swords to Words: Does Macro-Level Change in
+Self-Control Predict Long-Term Variation in Levels of Homicide?,” but instead
+of using data from the World Health Organization for 1990–2018, this chart uses
+1990–2020 data from the UN Office on Drugs and Crime. This is because the
+UNODC data is better corroborated by other sources and more closely matches a
+wide range of official law enforcement estimates.
+In the United States, murder and other forms of violent crime have been
+in a long-term decline since about 1991. Although US homicides have risen
+from a low of 4.4 per 100,000 in 2014 to 6.8 in 2021 (the most recent data
+at the time of writing), this short-term spike nonetheless leaves homicides
+down by more than 30 percent—the figure was 9.8 in 1991.[159] During two
+periods of the twentieth century, though, homicide and violent crime in

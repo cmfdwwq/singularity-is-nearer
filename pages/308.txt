@@ -1,0 +1,33 @@
+military powers will have strong incentives to engage in an arms race for it.
+[77] Not only does this worsen risks of misuse, but it also increases the
+chances that safety precautions around AI alignment could be neglected.
+Recall the value alignment issue addressed in principle 10. The next
+principle, Human Value, fleshes out which values are intended: “AI systems
+should be designed and operated so as to be compatible with ideals of
+human dignity, rights, freedoms, and cultural diversity.”
+Yet having this goal does not guarantee achieving it—and this gets to the
+whole point of the peril from AI. An AI that had a harmful objective would
+not have difficulty explaining why it makes sense for some wider purpose,
+even justifying it in terms of values people widely share.
+It is very difficult to usefully restrict development of any fundamental
+AI capability, especially since the basic idea behind general intelligence is
+so broad. There are encouraging signs as this book goes to press that major
+governments are taking the challenge seriously—like the Bletchley
+Declaration following the 2023 AI Safety Summit in the UK—but much
+will depend on how such initiatives are actually implemented.[78] One
+optimistic argument, which is based on the principle of the free market, is
+that each step toward superintelligence is subject to market acceptance. In
+other words, artificial general intelligence will be created by humans to
+solve real human problems, and there are strong incentives to optimize it for
+beneficial purposes. Since AI is emerging from a deeply integrated
+economic infrastructure, it will reflect our values because in an important
+sense it will be us. We are already a human-machine civilization.
+Ultimately, the most important approach we can take to keep AI safe is to
+protect and improve on our human governance and social institutions. The
+best way to avoid destructive conflict in the future is to continue the
+advance of our ethical ideals, which has already profoundly reduced
+violence in recent centuries and decades.[79]
+I do think we also need to take seriously the misguided and increasingly
+strident Luddite voices that advocate broad relinquishment of technological
+progress to avoid the genuine dangers of genetics, nanotechnology, and
+robotics (GNR).[80] Delays in overcoming human suffering are still of great

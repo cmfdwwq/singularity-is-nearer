@@ -1,0 +1,62 @@
+BACK TO NOTE REFERENCE 78
+79. For a small sampling of advances in graphene, carbon nanotubes, and carbon nanothreads,
+including an impressive MIT project to create a 14,000-transistor computer chip made entirely
+from carbon nanotubes, see “The Graphene Times,” Nature Nanotechnology 14, no. 10, article
+903 
+(October 
+3, 
+2019), 
+https://doi.org/10.1038/s41565-019-0561-4; 
+“Nova: 
+Carbon
+Nanotubes,” Mangefox, YouTube video, January 28, 2011, https://www.youtube.com/watch?
+v=19nzPt62UPg; Elizabeth Gibney, “Biggest Carbon-Nanotube Chip Yet Says ‘Hello,
+World!,’ ” Nature, August 28, 2019, https://doi.org/10.1038/d41586-019-02576-7; Haifei Zhan
+et al., “The Best Features of Diamond Nanothread for Nanofibre Applications,” Nature
+Communications 8, article 14863 (March 17, 2017), https://doi.org/10.1038/ncomms14863;
+Haifei Zhan et al., “High Density Mechanical Energy Storage with Carbon Nanothread
+Bundle,” 
+Nature 
+Communications 
+11, 
+article 
+1905 
+(April 
+20, 
+2020),
+https://doi.org/10.1038/s41467-020-15807-7; Keigo Otsuka et al., “Deterministic Transfer of
+Optical-Quality 
+Carbon 
+Nanotubes 
+for 
+Atomically 
+Defined 
+Technology,” 
+Nature
+Communications 12, article 3138 (May 25, 2021), https://doi.org/10.1038/s41467-021-23413-4.
+BACK TO NOTE REFERENCE 79
+80. Probably the most detailed work so far on how to carry out diamondoid-based
+mechanosynthesis is Robert Freitas and Ralph Merkle’s 2008 study of the reaction pathways
+needed for versatile nanomanufacturing. See Robert A. Freitas Jr. and Ralph C. Merkle, “A
+Minimal Toolset for Positional Diamond Mechanosynthesis,” Journal of Computational and
+Theoretical Nanoscience 5, no. 5 (May 2008): 760–862, https://doi.org/10.1166/jctn.2008.2531,
+mirrored at http://www.molecularassembler.com/Papers/MinToolset.pdf.
+BACK TO NOTE REFERENCE 80
+81. Masayuki Endo and Hiroshi Sugiyama, “DNA Origami Nanomachines,” Molecules 23, no. 7
+(article 1766), July 18, 2018, https://doi.org/10.3390/molecules23071766; Fei Wang et al.,
+“Programming Motions of DNA Origami Nanomachines,” Small 15, no. 26, article 1900013
+(March 25, 2019), https://doi.org/10.1002/smll.201900013.
+BACK TO NOTE REFERENCE 81
+82. Suping Li et al., “A DNA Nanorobot Functions as a Cancer Therapeutic in Response to a
+Molecular Trigger In Vivo,” Nature Biotechnology 36, no. 3 (February 12, 2018): 258–64,
+https://doi.org/10.1038/nbt.4071; Stephanie Lauback et al., “Real-Time Magnetic Actuation of
+DNA Nanodevices via Modular Integration with Stiff Micro-Mevers,” Nature Communications
+9, no. 1, article 1446 (April 13, 2018), https://doi.org/10.1038/s41467-018-03601-5.
+BACK TO NOTE REFERENCE 82
+83. Liang Zhang, Vanesa Marcos, and David A. Leigh, “Molecular Machines with Bio-Inspired
+Mechanisms,” Proceedings of the National Academy of Sciences 115, no. 38 (February 26,
+2018), https://doi.org/10.1073/pnas.1712788115.
+BACK TO NOTE REFERENCE 83
+84. Christian E. Schafmeister, “Molecular Lego,” Scientific American, February 2007,
+https://www.scientificamerican.com/article/molecular-lego.
+BACK TO NOTE REFERENCE 84

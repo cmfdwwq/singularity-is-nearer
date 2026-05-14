@@ -1,0 +1,33 @@
+of passing a Turing test would be a compelling experience to people who
+observed it, and it would convince the public that this was a genuine
+intelligence rather than merely mimicry. As Turing said in 1950, “May not
+machines carry out something which ought to be described as thinking but
+which is very different from what a man does?…[I]f, nevertheless, a
+machine can be constructed to play the imitation game satisfactorily, we
+need not be troubled by this objection.”[163]
+It should be noted that once an AI does pass this strong version of the
+Turing test, it actually will have surpassed humans for every cognitive test
+that can be expressed through language.[164] AI deficiency in any of these
+areas could be exposed by the test. Of course, this assumes clever judges
+and sharp human foils. It won’t count to imitate a person who is drunk,
+sleepy, or unfamiliar with the language.[165] Likewise, an AI that fools
+judges unacquainted with how to probe its capabilities can’t be considered
+to have passed a valid test.
+Turing said that his test could be used to assess an AI’s abilities in
+“almost any one of the fields of human endeavor that we wish to include.”
+So a clever human examiner might ask the AI to explain a complex social
+situation, draw inferences from scientific data, and write a funny sitcom
+scene. Thus, the Turing test is about much more than merely understanding
+human language itself—it’s about the cognitive abilities that we express
+through language. Of course, a successful AI would also have to avoid
+seeming superhuman. If the examinee could provide instant answers to any
+trivia question, quickly determine whether huge numbers are prime, and
+speak a hundred languages fluently, it would be pretty clear that it’s not a
+real human.
+Further, an AI that reached this point would also already have many
+capabilities that vastly outstrip those of humans—from memory to speed of
+cognition. Imagine the cognitive abilities of a system with human-level
+reading comprehension but paired with perfect recall of every Wikipedia
+article and all the scientific research ever published. Today, AI’s still-limited
+ability to efficiently understand language acts as a bottleneck on its overall
+knowledge. By contrast, the main constraints on human knowledge are our

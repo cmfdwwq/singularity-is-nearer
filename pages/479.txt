@@ -1,0 +1,47 @@
+BACK TO NOTE REFERENCE 66
+67. Kelley M. Sayler, “Defense Primer: U.S. Policy on Lethal Autonomous Weapon Systems”
+(report IF11150, Congressional Research Service, updated November 14, 2022),
+https://crsreports.congress.gov/product/pdf/IF/IF11150.
+BACK TO NOTE REFERENCE 67
+68. Department of Defense Directive 3000.09—Autonomy in Weapon Systems, US Department of
+Defense, 
+November 
+21, 
+2012 
+(effective 
+January 
+25, 
+2023),
+https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf.
+BACK TO NOTE REFERENCE 68
+69. Erico Guizzo and Evan Ackerman, “Do We Want Robot Warriors to Decide Who Lives or
+Dies?,” IEEE Spectrum, May 31, 2016, https://spectrum.ieee.org/robotics/military-robots/do-
+we-want-robot-warriors-to-decide-who-lives-or-dies.
+BACK TO NOTE REFERENCE 69
+70. Guizzo and Ackerman, “Do We Want Robot Warriors to Decide Who Lives or Dies?”
+BACK TO NOTE REFERENCE 70
+71. Bureau of Arms Control, Verification and Compliance, “Political Declaration on Responsible
+Military Use of Artificial Intelligence and Autonomy,” US Department of State, February 16,
+2023, 
+https://www.state.gov/political-declaration-on-responsible-military-use-of-artificial-
+intelligence-and-autonomy.
+BACK TO NOTE REFERENCE 71
+72. Brian M. Carney, “Air Combat by Remote Control,” Wall Street Journal, May 12, 2008,
+https://www.wsj.com/articles/SB121055519404984109.
+BACK TO NOTE REFERENCE 72
+73. “Supporters of a Ban on Killer Robots,” Campaign to Stop Killer Robots, updated May 18,
+2021,
+https://web.archive.org/web/20210518133318/https://www.stopkillerrobots.org/endorsers.
+BACK TO NOTE REFERENCE 73
+74. Brian Stauffer, “Stopping Killer Robots: Country Positions on Banning Fully Autonomous
+Weapons and Retaining Human Control,” Human Rights Watch, August 10, 2020,
+https://www.hrw.org/report/2020/08/10/stopping-killer-robots/country-positions-banning-fully-
+autonomous-weapons-and.
+BACK TO NOTE REFERENCE 74
+75. To better understand the issue of transparency in AI, a helpful analogy is the difference in
+mathematics between finding a solution to a problem and verifying that a given solution is
+correct. In some cases, it’s easy for humans to verify a solution found by a computer. For
+example, if a program is instructed to find the greatest odd integer less than 1,000,000, it is
+trivially easy for a human to confirm that 999,999 indeed meets these criteria. On the other
+hand, if a program is instructed to find the greatest prime number less than 1,000,000, a human
+would have a very hard time checking on their own whether 999,983 is in fact prime. In a

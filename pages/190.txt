@@ -1,0 +1,33 @@
+In many ways, just as important as computation power is information.
+As a teenager I saved up for years from the earnings of my paper route to
+buy a set of the Encyclopedia Britannica for several thousand dollars, and
+that counted for thousands of dollars of GDP. By contrast, a teenager today
+with a smartphone has access to a vastly superior encyclopedia in
+Wikipedia—one that counts for nothing in economic activity because it’s
+free. While Wikipedia does not consistently display the same editorial
+quality as Encyclopedia Britannica, it has several striking advantages:
+comprehensiveness (the main English-language Wikipedia is about a
+hundred times the size of Britannica), timeliness (updates within minutes of
+breaking news, versus years for a print encyclopedia), multimedia
+(integration of audiovisual content for many articles), and hypertextuality
+(hyperlinks that richly connect articles to one another).[209] It also
+frequently links readers to Britannica-quality sources if additional academic
+rigor is needed. And that’s just one of thousands of free information
+products and services, all of which count for zero toward GDP.
+In response to this argument, Lagarde countered that, yes, digital
+technology does have many remarkable qualities and implications, but you
+can’t eat information technology, you can’t wear it, and you can’t live in it.
+My response: this will all change over the next decade. Certainly
+manufacturing and transporting these types of resources has grown more
+efficient thanks to ever-improving hardware and software, but we are about
+to enter an era in which goods like food and clothing are not simply being
+made more economical by information technology, but are themselves
+actually becoming information technologies—as resource and production
+costs fall as a result of automation and artificial intelligence taking on
+dominant roles in production.[210] Such goods will, therefore, be subject to
+the same high deflation rates that we see for other information technologies.
+During the late 2020s we will start to be able to print out clothing and
+other common goods with 3D printers, ultimately for pennies per pound.
+One of the key trends in 3D printing is miniaturization: designing machines
+that can create ever smaller details on objects. At some point, the traditional
+3D-printing paradigms, like extrusion (similar to an ink-jet), will be

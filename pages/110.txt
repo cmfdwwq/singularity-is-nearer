@@ -1,0 +1,33 @@
+departed humans. Having cognition as complex as a natural biological
+person, they will indeed be conscious, and they will think that they are that
+person. Will their belief that they are the same person mean they are the
+same person? Who could say otherwise?
+In the early 2040s, nanobots will be able to go into a living person’s
+brain and make a copy of all the data that forms the memories and
+personality of the original person: You 2. Such an entity would be able to
+pass a person-specific Turing test and convince someone who knew the
+individual that it really is that person. According to all detectable evidence,
+they will be as real as the original person, so if you believe that identity is
+fundamentally about information like memories and personality, this would
+indeed be the same person. You could have or continue a relationship with
+that person, even a physical one, including sex. There may be subtle
+dissimilarities, but is this so different from living biological people? We
+change also, usually gradually, but sometimes suddenly, from war, trauma,
+or changes in status or relationships.
+A Chalmers-style understanding of consciousness gives us good reason
+to suspect that this level of technology will also allow our subjective self to
+persist in After Life—but remember that this is impossible to prove or
+disprove scientifically, and each of us will have to make decisions about
+using this technology based on our own philosophical or spiritual values. At
+the stage of directly copying over the contents of living brains to
+nonbiological mediums, we transition from the merely simulated replicants
+I describe to actual mind uploading, also known as whole-brain emulation,
+or WBE.
+Simulating a mind on a nonbiological medium can mean vastly different
+things in computational terms. In 2008, John Fiala, Anders Sandberg, and
+Nick Bostrom identified eleven different levels of possible brain emulation.
+[89] But to simplify here, brain emulations fall into roughly five categories,
+proceeding from most abstract to most exhaustive: functional, connectomic,
+cellular, biomolecular, and quantum.
+Functional emulations are those that would act like a biologically based
+mind but need not actually replicate any of the specific computational

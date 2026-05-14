@@ -1,0 +1,37 @@
+approximation we can use 4,000 hours of working time as a functional equivalent to purchased
+hardware—based on plausibly representative usage and common product replacement cycles. (While
+it would be hard to confidently use such a speculative estimate for a same-year hardware comparison,
+the long time span and logarithmic scale of this graph result in an overall trend that is relatively
+insensitive to substantially different methodological assumptions for any given data point.) In
+practice, cloud rental contracts are subject to negotiation and may vary significantly based on the
+needs of a given customer and project. But as a plausibly representative figure, Google’s v4-4096
+TPU might rent for $5,120 an hour, corresponding to $20.48 million for the amount of computation
+time that a hardware owner might have put on a purchased processor. Price estimates are unofficial at
+time of writing, and were extrapolated from public information and conversations with a range of
+industry professionals. Google is likely to have released more extensive pricing information by press
+time, but this too is imprecise, as factors specific to each project may play a substantial role in
+pricing. See Google Cloud, “Cloud TPU,” Google, accessed December 10, 2021,
+https://cloud.google.com/tpu; Google project manager, telephone conversations with author,
+December 2021.
+Performance source: Tao Wang and Aarush Selvan, “Google Demonstrates Leading Performance in
+Latest MLPerf Benchmarks,” Google Cloud, June 30, 2021,
+https://cloud.google.com/blog/products/ai-machine-learning/google-wins-mlperf-benchmarks-with-
+tpu-v4; Samuel K. Moore, “Here’s How Google’s TPU v4 AI Chip Stacked Up in Training Tests,”
+IEEE Spectrum, May 19, 2021, https://spectrum.ieee.org/heres-how-googles-tpu-v4-ai-chip-stacked-
+up-in-training-tests.
+2023  GOOGLE CLOUD TPU V5E
+Real price: $3,016.46
+Computations per second: 393,000,000,000,000
+Computations/second/dollar: 130,285,276,114
+Price source: Google Cloud estimates that the TPU v5e achieves price-performance 2.7 times that of
+the TPU v4, measured on the MLPerf™ v3.1 Inference Closed benchmark, which is the gold
+standard for running large language models. To maximize commensurability with the TPU v4-4096
+estimate, which approximates plausible high-volume contract pricing, TPU v5e pricing is estimated
+here per chip based on the known price-performance improvement. If we instead use only the
+publicly available TPU v5e price of $1.20 per chip-hour, price-performance would be approximately
+82 billion computations per second per constant dollar—but because discounts are common for large
+cloud rental contracts, this would fall well short of reality. See Amin Vahdat and Mark Lohmeyer,
+“Helping You Deliver High-Performance, Cost-Efficient AI Inference at Scale with GPUs and
+TPUs,” Google Cloud, September 11, 2023,
+https://cloud.google.com/blog/products/compute/performance-per-dollar-of-gpus-and-tpus-for-ai-
+inference.

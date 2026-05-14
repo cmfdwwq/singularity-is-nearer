@@ -1,0 +1,30 @@
+Price source: “Intel Pentium 4 662 Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20150710050435/http://www.cpu-world.com:80/CPUs/Pentium_4/Intel-
+Pentium%204%20662%203.6%20GHz%20-%20HH80547PG1042MH.html.
+Performance source: “Export Compliance Metrics for Intel Microprocessors Intel Pentium
+Processors,” Intel, April 1, 2018, 4,
+http://web.archive.org/web/20180601044504/https://www.intel.com/content/dam/support/us/en/docu
+ments/processors/APP-for-Intel-Pentium-Processors.pdf.
+2006  CORE 2 DUO E6300
+Real price: $273.82
+Computations per second: 14,880,000,000
+Computations/second/dollar: 54,342,788
+Price source: “Intel Core 2 Duo E6300 Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20160605085626/http://www.cpu-world.com/CPUs/Core_2/Intel-
+Core%202%20Duo%20E6300%20HH80557PH0362M%20(BX80557E6300).html.
+Performance source: “Export Compliance Metrics for Intel Microprocessors Intel Pentium
+Processors,” Intel, April 1, 2018, 12,
+http://web.archive.org/web/20180601044310/https://www.intel.com/content/dam/support/us/en/docu
+ments/processors/APP-for-Intel-Core-Processors.pdf.
+2007  PENTIUM DUAL-CORE E2180
+Real price: $122.23
+Computations per second: 16,000,000,000
+Computations/second/dollar: 130,899,970
+Price source: “Intel Pentium E2180 Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20170610094616/http://www.cpu-world.com/CPUs/Pentium_Dual-
+Core/Intel-Pentium%20Dual-Core%20E2180%20HH80557PG0411M%20(BX80557E2180%20-
+%20BXC80557E2180).html.
+Performance source: “Export Compliance Metrics for Intel Microprocessors Intel Pentium
+Processors,” Intel, April 1, 2018, 7,
+http://web.archive.org/web/20180601044504/https://www.intel.com/content/dam/support/us/en/docu
+ments/processors/APP-for-Intel-Pentium-Processors.pdf.

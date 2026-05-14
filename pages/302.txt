@@ -1,0 +1,29 @@
+According to Freitas’s calculations, if dispersed optimally around the
+world, 88,000 metric tons of “blue goo”–type defensive nanobots could be
+sufficient to sweep the entire atmosphere in about twenty-four hours.[53] For
+perspective, this is less than the weight of the water displaced by a large
+aircraft carrier—huge, but very small in comparison with the mass of the
+entire planet. Still, these figures assume ideal efficiency and deployment
+conditions, which would likely not be achieved in practice. As of 2023, with
+so much nanotechnology development yet to be done, it is very difficult to
+judge how much the actual blue goo requirements would differ from this
+theoretical estimate.
+One requirement is clear, though: the blue goo would not be created
+using only abundant natural ingredients (which is what gray goo would be
+composed of). These nanobots would have to be made of special materials,
+so that the blue goo could not be converted to gray goo. There are a number
+of tricky issues to making this method work robustly, as well as theoretical
+issues to solve to ensure safe, failproof blue goo, but I do believe it will
+prove a workable approach. Ultimately there is no fundamental reason why
+harmful nanobots would have an asymmetric advantage over well-designed
+defensive systems. The key is to ensure that good nanobots are deployed
+around the world before bad ones so that self-replication chain reactions can
+be detected and neutralized before they have a chance to get out of control.
+My friend Bill Joy’s 2000 essay “Why the Future Doesn’t Need Us” has
+an excellent discussion of nanotechnology risks, including the gray goo
+scenario.[54] Most nanotechnology experts consider a gray goo catastrophe
+to be unlikely, and so do I. Yet because it would be an extinction-level
+event, it is very important to keep these risks in mind as nanotechnology
+develops in the coming decades. I am hopeful that with proper precautions
+—and AI assistance in designing secure systems—humanity can keep such
+scenarios in the realm of science fiction.

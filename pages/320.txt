@@ -1,0 +1,37 @@
+Computations/second/dollar: 0.0000091
+Price source: Jack Copeland and Giovanni Sommaruga, “The Stored-Program Universal Computer:
+Did Zuse Anticipate Turing and von Neumann?,” in Turing’s Revolution: The Impact of His Ideas
+About Computability, ed. Giovanni Sommaruga and Thomas Strahm (Cham, Switzerland: Springer
+International Publishing, 2016; corrected 2021 publication), 53,
+https://www.google.com/books/edition/Turing_s_Revolution/M8ZyCwAAQBAJ; “Purchasing Power
+Comparisons of Historical Monetary Amounts,” Deutsche Bundesbank, accessed December 20,
+2021, https://www.bundesbank.de/en/statistics/economic-activity-and-prices/producer-and-consumer-
+prices/purchasing-power-comparisons-of-historical-monetary-amounts-795290#tar-5; “Purchasing
+Power Equivalents of Historical Amounts in German Currencies,” Deutsche Bundesbank, 2021,
+https://www.bundesbank.de/resource/blob/622372/154f0fc435da99ee935666983a5146a2/mL/purchai
+sing-power-equivalents-data.pdf; Lawrence H. Officer, “Exchange Rates,” in Historical Statistics of
+the United States, Millennial Edition, ed. Susan B. Carter et al. (Cambridge, UK: Cambridge
+University Press, 2002), reproduced in Harold Marcuse, “Historical Dollar-to-Marks Currency
+Conversion Page,” University of California, Santa Barbara, updated October 7, 2018,
+https://marcuse.faculty.history.ucsb.edu/projects/currency.htm; “Euro to US Dollar Spot Exchange
+Rates for 2020,” Exchange Rates UK, accessed December 20, 2021,
+https://www.exchangerates.org.uk/EUR-USD-spot-exchange-rates-history-2020.html; “Consumer
+Price Index, 1913–,” Federal Reserve Bank of Minneapolis, accessed October 11, 2021,
+https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-
+index-1913-. In purchasing power, 20,000 reichsmarks was equivalent to about 82,000 euros in 2020.
+This averages $109,290 in early 2023 US dollars. This has the advantage of avoiding the
+commensurability problem posed by purchasing power differences between Nazi Germany and the
+United States. But it has the disadvantage of focusing on price levels, which were largely set by the
+totalitarian government, with rationing and black market transactions limiting the relevance of
+nominal prices. By exchange rates, 20,000 reichsmarks in 1941 averaged $8,000, which is the
+equivalent of $164,408 in early 2023. This has the advantage of avoiding distortions from Germany’s
+totalitarian war economy, but the disadvantage of introducing uncertainty due to differing purchasing
+power between the two currencies. Because the advantages and disadvantages of both figures are
+complementary, and because there is no clear principle by which to judge which is the most
+representative of relevant ground truth, this chart uses the average of the two: $136,849.
+Performance source: Horst Zuse, “Z3,” Horst-Zuse.Homepage.t-online.de, accessed December 20,
+2021, http://www.horst-zuse.homepage.t-online.de/z3-detail.html.
+1943  COLOSSUS MARK 1
+Real price: $33,811,510.61
+Computations per second: 5,000
+Computations/second/dollar: 0.00015

@@ -1,0 +1,33 @@
+anticipate these emerging approaches and be proactive to make sure that the
+incentives are balanced between appropriate caution and lifesaving
+innovation.
+Even before we have robust biosimulation, though, AI is already making
+an impact in genetic biology. The 98 percent of genes that do not code for
+proteins were once dismissed as “junk” DNA.[28] We now know that they
+are critical to gene expression (which genes are actively used and to what
+extent), but it is very hard to determine these relationships from the
+noncoding DNA itself. Yet because it can detect very subtle patterns, AI is
+starting to break this logjam, as it did with the 2019 discovery by New York
+scientists of links between noncoding DNA and autism.[29] Olga
+Troyanskaya, the project’s lead researcher, said that it is “the first clear
+demonstration of non-inherited, noncoding mutations causing any complex
+human disease or disorder.”[30]
+In the wake of the COVID-19 pandemic, there is also new urgency to
+the challenge of monitoring infectious diseases. In the past, epidemiologists
+had to choose from among several imperfect types of data when trying to
+predict viral outbreaks across the United States. A new AI system called
+ARGONet integrates disparate kinds of data in real time and weights them
+based on their predictive power.[31] ARGONet combines electronic medical
+records, historical data, live Google searches by worried members of the
+public, and spatial-temporal patterns of how flu spreads from place to place.
+[32] Lead researcher Mauricio Santillana of Harvard explained, “The system
+continuously evaluates the predictive power of each independent method,
+and recalibrates how this information should be used to produce improved
+flu estimates.”[33] Indeed, 2019 research showed that ARGONet
+outperformed all previous approaches. It bested Google Flu Trends in 75
+percent of states studied and was able to predict statewide flu activity a
+week ahead of the CDC’s normal methods.[34] More new AI-driven
+approaches are now being developed to help stop the next major outbreak.
+In addition to scientific applications, AI is gaining the ability to surpass
+human doctors in clinical medicine. In a 2018 speech I predicted that within
+a year or two a neural net would be able to analyze radiology images as

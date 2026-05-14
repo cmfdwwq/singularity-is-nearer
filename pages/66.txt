@@ -1,0 +1,33 @@
+data and machine learning, our ability to gather, store, classify, and analyze
+data about human skills has grown enormously in just the past year or two.
+[137] “Big data” has become a buzzword in Silicon Valley, but the
+fundamental advantage of this technology is very real: it has become
+practical to use machine-learning techniques that would simply not work
+with smaller amounts of data. This is going to happen during the 2020s for
+almost every human skill that exists.
+Thinking of AI progress in terms of discrete abilities highlights an
+important fact. We often speak of human-level intelligence as a monolithic,
+singular thing—something that an AI either has or doesn’t have. But it’s far
+more useful and accurate to view human intelligence as a thick bundle of
+different cognitive abilities. Some of these, like the ability to recognize
+ourselves in a mirror, we share with smart animals like elephants and
+chimpanzees. Others, like composing music, are limited to humans but vary
+wildly from person to person. Not only do cognitive abilities differ; they
+can also differ sharply within an individual. Someone may be a
+mathematical genius but a terrible chess player, or have a photographic
+memory but struggle with social interaction. Dustin Hoffman’s character in
+Rain Man illustrates this memorably.
+So when AI researchers talk about human-level intelligence, it generally
+means the ability of the most skilled humans in a particular domain. In
+some areas, the gap between the average human and the most skilled human
+is not very large (e.g., recognizing letters in their native language’s
+alphabet), while in others the gap yawns very wide indeed (e.g., theoretical
+physics). In the latter cases, there may be a substantial time lag between AI
+reaching average human ability and superhuman ability. It remains an open
+question which skills will ultimately prove hardest for AI to master. It might
+turn out, for example, that in 2034 AI can compose Grammy-winning songs
+but not write Oscar-winning screenplays, and can solve Millennium Prize
+Problems in math but not generate deep new philosophical insights. So
+there may well be a significant transitional period during which AI has
+passed the Turing test and is superhuman in most respects, but still has not
+surpassed the top humans in a few key skills.

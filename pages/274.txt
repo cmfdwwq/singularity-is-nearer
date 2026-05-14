@@ -1,0 +1,38 @@
+designed an abstract machine that used atoms and molecular fragments
+found in ordinary substances to provide the materials for his von Neumann–
+style constructor, which would feature a computer able to direct the
+placement of atoms.[56] Drexler’s “assembler” could essentially make
+anything in the world, so long as its structure is atomically stable. It is this
+flexibility 
+and 
+generalizability 
+that 
+distinguishes 
+the 
+molecular
+mechanosynthesis approach Drexler pioneered from biology-based
+approaches, which would assemble objects at nanoscales but be much more
+limited in the designs and materials available.
+Drexler outlined a very simple computer using molecular “interlocks”
+rather than transistor gates. (These were conceptual; he hasn’t actually built
+them yet.)[57] Each interlock would require only six cubic nanometers of
+space and could switch its state in one ten-billionth of a second—allowing a
+feasible computing speed around one billion operations per second.[58]
+Many variations of this computer have been proposed, with increasing
+refinement. In 2018 an all-mechanical computing system suitable for
+nanoscale implementations was devised by Ralph Merkle and several
+collaborators.[59] Their detailed design (again conceptual) provides for
+about 1020 logic gates per liter and would operate at 100 MHz resulting in
+up to 1028 computing operations per second per liter of computer volume
+(though heat dissipation would require that this volume have high surface
+area).[60] The amount of power expended by this design would be on the
+order of one hundred watts.[61] Since there are around eight billion people
+in the world, emulating the brain computation of all human beings together
+would thus take fewer than 1024 operations per second (1014 per person
+times 1010 people).[62]
+As discussed in chapter 2, my 1014 estimate is for a simulation of every
+neuron. Yet the brain employs massive parallelism. Because the wet
+biological environment inside our skulls is (at least at the molecular level) a
+very turbulent place, any single neuron may die or simply fail to fire at the
+correct instant. If human cognition depended heavily on the performance of
+any single neuron, it would be very unreliable. But when many neurons

@@ -1,0 +1,20 @@
+common sense,  9,  17,  55–56
+Compaq Deskpro 386,  166,  302–3
+Compaq Deskpro 386/25,  166,  303
+compatibilism,  88,  332n
+complexity ceiling,  17,  55
+computation
+cloud-connected neocortices,  9–10,  69–73,  222,  228–29,  290–91
+emulating human intelligence,  54,  61–62,  71–72,  246,  248,  264–65
+law of accelerating returns,  164–72
+Moore’s law,  40–41,  57,  113,  168
+parallel processing,  57–58,  61–62,  248
+price-performance of,  3,  3,  4,  15–16,  29,  40,  55,  56–58,  57,  61, 
+62,  63,  164–69,  165–66,  181–82,  293–312
+Turing test,  8–9,  12–13,  63–69,  71
+computational capacity of human brain, estimates,  54,  57,  61,  62,  71–
+72,  246,  248,  264–65
+computer-brain interface. See  brain-computer interface
+computer programming,  50,  60,  124,  160
+“Computing Machinery and Intelligence” (Turing),  12
+computronium,  8,  68

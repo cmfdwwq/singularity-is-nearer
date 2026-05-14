@@ -1,0 +1,5 @@
+This cartoon shows the remaining cognitive tasks that an AI still has to master.
+The signs on the floor show tasks that have already been achieved by AI. The
+ones on the wall with dotted lines around them are currently being addressed.
+Although some people object to using the Turing test as an indicator of
+human-level cognition in a machine, my belief is that a true demonstration

@@ -1,0 +1,33 @@
+things you told it earlier in the conversation, and why it can’t write a novel
+with a consistent and logical plot.
+The good news is twofold: researchers are making great progress in
+designing AI that can focus more efficiently on relevant context data, and
+exponential price-performance improvements mean that the cost of
+computation will probably fall by more than 99 percent within a decade.
+[127] Further, algorithmic improvements and AI-specific hardware
+specialization mean that price-performance for LLMs is likely to increase
+much faster than that.[128] For perspective, from August 2022 to March
+2023 alone, the price of input/output tokens via the GPT-3.5 application
+programming interface fell by 96.7 percent![129] This trend will likely
+accelerate as AI is used directly in optimizing chip design, which has
+already begun.[130]
+The next area of deficiency is common sense. This is the ability to
+imagine situations and anticipate their consequences in the real world. For
+example, even though you’ve never studied what would happen if gravity
+suddenly stopped working in your bedroom, you can readily picture that
+hypothetical and predict what might result. This kind of reasoning is also
+important for causal inference. If you have a dog and come home to find a
+broken vase, you can infer what happened. Despite ever-more-frequent
+flashes of insight, AI still struggles with this because it doesn’t yet have a
+robust model of how the real world works, and training data rarely includes
+such implicit knowledge.
+Finally, social nuances like an ironic tone of voice are not well
+represented in the text databases that AI still mostly trains on. Without such
+understanding, it’s hard to develop a “theory of mind”—an ability to
+recognize that others have beliefs and knowledge different from ours, put
+ourselves in their shoes, and infer their motivations. Yet AI is now making
+rapid strides in this area. In 2021, Google Fellow Blaise Agüera y Arcas
+reported presenting LaMDA with a classic scenario used to test theory of
+mind in child psychology.[131] In the scenario, Alice forgets her glasses in a
+drawer and leaves the room. While she’s away, Bob takes her glasses out of
+the drawer and hides them under a cushion. The question: Where will Alice

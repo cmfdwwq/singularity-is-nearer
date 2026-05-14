@@ -1,0 +1,33 @@
+usually a combination of parts of words, words, and strings of words. The
+model then uses a very large number of “parameters” (billions to trillions,
+as I write this) to classify each of the tokens. You can think of parameters as
+factors that can be used to make predictions about something.
+As a scaled-down example, if I can use only one parameter to predict “Is
+this animal an elephant?” I might choose “trunk.” So if the neural net’s
+node dedicated to judging whether the animal has a trunk fires (“Yes, it
+does”), the transformer would categorize it as an elephant. But even if that
+node learns to perfectly recognize trunks, there are some animals with
+trunks that aren’t elephants, so the one-parameter model will misclassify
+them. By adding parameters like “hairy body,” we can improve accuracy.
+Now if both nodes fire (“hairy body” and “trunk”), I can guess that it’s
+probably not an elephant but rather a woolly mammoth. The more
+parameters I have, and the more granular detail I can capture, the better
+predictions I can make.
+In a transformer, such parameters are stored as weights between nodes in
+the neural net. And in practice, while they sometimes correspond to human-
+understandable concepts like “hairy body” or “trunk,” they often represent
+highly abstract statistical relationships that the model has discovered in its
+training data. Using these relationships, transformer-based large language
+models (LLMs) can predict which tokens would be most likely to follow a
+certain input prompt by a human. They then convert those back into text (or
+images, audio, or video) that humans can understand. Invented by Google
+researchers in 2017, this mechanism has powered most of the enormous AI
+advances of the past few years.[95]
+The key fact to understand is that transformers depend for their accuracy
+on huge numbers of parameters. This requires vast amounts of computation
+both for training and for usage. OpenAI’s 2019 model GPT-2 had 1.5 billion
+parameters,[96] and despite flashes of promise, it did not work very well.
+But once transformers got over 100 billion parameters, they unlocked major
+breakthroughs in AI’s command of natural language—and could suddenly
+answer questions on their own with intelligence and subtlety. GPT-3 used
+175 billion in 2020,[97] and a year later DeepMind’s 280-billion-parameter

@@ -1,0 +1,75 @@
+105. For examples of DALL-E’s remarkably creative images, see Aditya Ramesh et al., “Dall-E:
+Creating Images from Text,” OpenAI, January 5, 2021, https://openai.com/research/dall-e.
+BACK TO NOTE REFERENCE 105
+106. “Dall-E 2,” OpenAI, accessed June 30, 2022, https://openai.com/dall-e-2.
+BACK TO NOTE REFERENCE 106
+107. Chitwan Saharia et al., “Imagen,” Google Research, Brain Team, Google, accessed June 30,
+2022, https://imagen.research.google.
+BACK TO NOTE REFERENCE 107
+108. Saharia et al., “Imagen.”
+BACK TO NOTE REFERENCE 108
+109. Scott 
+Reed 
+et 
+al., 
+“A 
+Generalist 
+Agent,” 
+DeepMind, 
+May 
+12, 
+2022,
+https://www.deepmind.com/publications/a-generalist-agent.
+BACK TO NOTE REFERENCE 109
+110. Wojciech 
+Zaremba 
+et 
+al., 
+“OpenAI 
+Codex,” 
+OpenAI, 
+August 
+10, 
+2021,
+https://openai.com/blog/openai-codex.
+BACK TO NOTE REFERENCE 110
+111. AlphaCode Team, “Competitive Programming with AlphaCode,” DeepMind, December 8,
+2022, https://www.deepmind.com/blog/competitive-programming-with-alphacode; Yujia Li et
+al., “Competition-Level Code Generation with AlphaCode,” arXiv:2203.07814v1 [cs.PL],
+February 8, 2022, https://arxiv.org/pdf/2203.07814.pdf.
+BACK TO NOTE REFERENCE 111
+112. Aakanksha 
+Chowdhery, 
+“PaLM: 
+Scaling 
+Language 
+Modeling 
+with 
+Pathways,”
+arXiv:2204.02311v3 [cs.CL], April 19, 2022, https://arxiv.org/pdf/2204.02311.pdf; Sharan
+Narang et al., “Pathways Language Model (PaLM): Scaling to 540 Billion Parameters for
+Breakthrough 
+Performance,” 
+Google 
+AI 
+Blog, 
+April 
+4, 
+2022,
+https://ai.googleblog.com/2022/04/pathways-language-model-palm-scaling-to.html.
+BACK TO NOTE REFERENCE 112
+113. Chowdhery, “PaLM: Scaling Language Modeling with Pathways.”
+BACK TO NOTE REFERENCE 113
+114. Chowdhery, “PaLM: Scaling Language Modeling with Pathways.”
+BACK TO NOTE REFERENCE 114
+115. Chowdhery, “PaLM: Scaling Language Modeling with Pathways.”
+BACK TO NOTE REFERENCE 115
+116. OpenAI, 
+“Introducing 
+ChatGPT,” 
+OpenAI, 
+November 
+30, 
+2022,
+https://openai.com/blog/chatgpt#OpenAI.
+BACK TO NOTE REFERENCE 116

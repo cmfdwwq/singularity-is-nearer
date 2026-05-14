@@ -1,0 +1,25 @@
+APPENDIX
+PRICE-PERFORMANCE OF
+COMPUTATION, 1939–2023 CHART
+SOURCES
+MACHINE SELECTION METHODOLOGY
+The machines in this chart are selected as major programmable computing machines whose
+computation price-performance surpassed all previous machines. If multiple machines achieved this
+in a given calendar year, only the machine with the best price-performance is included, irrespective
+of release date within that year. Machines not sold or rented commercially are assigned to the year of
+their first normal operation. Machines that were sold or rented commercially are assigned to their
+first calendar year of general public availability (as opposed to initial design or prototyping). For
+consumer-scale machines, only devices in mass production for retail sale were considered for
+inclusion—individually customized machines or chimeric “homebrew” computers made from
+disparate retail components would muddy the broader analysis. Machines that were designed but not
+built, such as Charles Babbage’s Analytical Engine, and machines that were built but were not
+reliably functional, such as Konrad Zuse’s Z1, are not included. Likewise, this chart ignores some
+highly specialized devices like digital signal processors, which are technically capable of performing
+a given number of digital operations per second but are not widely used as general-purpose CPUs.
+PRICE DATA METHODOLOGY
+Nominal prices are adjusted to real February 2023 prices according to CPI data from the US Bureau
+of Labor Statistics (chained CPI-U, 1982–1984 = 100). CPI for each year is presented as an annual
+average. Thus, although the underlying real-price calculations do not use rounded numbers, they
+should never be regarded as precise to within a dollar, and in general should be regarded as precise
+only to within several percentage points. For machines created with non-dollar currencies, the
+vagaries of exchange rates add an additional several percentage points of uncertainty.

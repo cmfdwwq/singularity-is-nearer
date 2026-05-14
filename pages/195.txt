@@ -1,0 +1,33 @@
+when and where they are needed. And unlike the big, clumsy, rigid panels
+used today, cells built with nanotech can take many convenient forms: rolls,
+films, coatings, and more. This will reduce installation costs and give more
+communities around the world access to cheap, abundant solar power.
+In 2000 renewables (mainly solar, wind, geothermal, tidal, and biomass,
+but not hydroelectric) accounted for about 1.4 percent of global electricity
+generation.[224] By 2021 it had risen to 12.85 percent, for an average
+doubling time of about 6.5 years during that span.[225] Doubling is faster in
+absolute terms, since the total amount of power generation is itself growing
+—from the equivalent of about 218 terawatt-hours in 2000 to 3,657
+terawatt-hours in 2021, with a doubling time of around 5.2 years.[226]
+This progress will continue exponentially as further cost reductions are
+driven by AI applied to material discovery and device design. At this rate,
+renewables could theoretically achieve complete coverage of world
+electricity needs by 2041. But when projecting into the future, it’s not all
+that useful to think of renewables in the aggregate, as they aren’t all getting
+cheaper at the same rate.
+Costs of solar electricity generation are falling quite a bit faster than
+those of any other major renewable, and solar has the most headroom to
+grow. The closest competition to solar in price declines is wind, but solar
+has been falling roughly twice as fast as wind over the past five years.[227]
+Further, solar has a lower potential floor because materials science advances
+directly translate to cheaper and more efficient panels, and current
+technology captures only a fraction of the theoretical maximum—typically
+somewhere around 20 percent of incoming energy out of a theoretical limit
+around 86 percent.[228] Although this ceiling won’t ever be reached in
+practice, there is nonetheless a lot of potential for improvement. By
+contrast, typical wind power systems reach about 50 percent efficiency,
+which is much closer to the theoretical maximum limit of 59 percent.[229]
+So no matter how we innovate, these systems just can’t get all that much
+better.
+Solar made up about 3.6 percent of worldwide electricity in 2021.[230]
+We need to use only roughly 1 part in 10,000 of the free sunlight that hits

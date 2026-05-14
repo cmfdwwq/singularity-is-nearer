@@ -1,0 +1,29 @@
+So connectionist approaches to AI were largely ignored until the mid-
+2010s, when hardware advances finally unlocked their latent potential.
+Finally it was cheap enough to marshal sufficient computational power and
+training examples for this method to excel. Between the publication of
+Perceptrons in 1969 and Minsky’s death in 2016, computational price-
+performance (adjusting for inflation) increased by a factor of about 2.8
+billion.[28] This changed the landscape for what approaches were possible in
+AI. When I spoke to Minsky near the end of his life, he expressed regret
+that Perceptrons had been so influential, as by then connectionism had
+recently become widely successful within the field.
+Connectionism is thus a bit like the flying-machine inventions of
+Leonardo da Vinci—they were prescient ideas, but not workable until
+lighter and stronger materials could be developed.[29] Once the hardware
+caught up, vast connectionism, such as one-hundred-layer networks,
+became feasible. As a result, such systems were able to solve problems that
+had never been tackled before. This is the paradigm driving all the most
+spectacular advances of the past several years.
+THE CEREBELLUM: A MODULAR STRUCTURE
+To understand neural networks in the context of human intelligence, I
+propose a small detour: let’s go back to the beginning of the universe. The
+initial movement of matter toward greater organization progressed very
+slowly, with no brains to guide it. (See the section “The Incredible
+Unlikeliness of Being,” in chapter 3, regarding the likelihood of the
+universe to have the ability to encode useful information at all.) The amount
+of time needed to create a new level of detail was hundreds of millions to
+billions of years.[30]
+Indeed, it took billions of years before a molecule could begin to
+formulate coded instructions to create a living being. There is some
+disagreement over the currently available evidence, but most scientists

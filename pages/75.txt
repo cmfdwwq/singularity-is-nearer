@@ -1,0 +1,44 @@
+relatively slow reading ability, our limited memory, and ultimately our short
+life spans. Computers can already process data stunningly faster than
+humans—if it takes a human an average of six hours to read a book,
+Google’s Talk to Books was about five billion times faster[166]—and can
+have effectively unlimited data storage capacity.
+ACCELERATING PARADIGMS FOR EVOLUTION OF
+INFORMATION PROCESSING
+EPOCH MEDIUM
+TIMESCALE
+First
+Nonliving matter
+Billions of years
+(nonbiological atomic and chemical synthesis)
+Second
+RNA and DNA
+Millions of years
+(until natural selection introduces a new behavior)
+Third
+Cerebellum
+Thousands to millions of years
+(to add complex skills via evolution)
+Hours to years
+(for very basic learning)
+Fourth
+Neocortex
+Hours to weeks
+(to master complex new skills)
+Digital neural nets
+Hours to days
+(to master complex new skills at superhuman levels)
+Fifth
+Brain–computer
+interfaces
+Seconds to minutes
+(to explore ideas unimaginable to present-day humans)
+Sixth
+Computronium
+< Seconds
+(to continually reconfigure cognition toward the limits of
+what the laws of physics allow)
+When AI language understanding catches up to the human level, it won’t
+just be an incremental increase in knowledge, but a sudden explosion of
+knowledge. This means that an AI going out to pass a traditional Turing test
+is actually going to have to dumb itself down! Thus, for tasks that don’t

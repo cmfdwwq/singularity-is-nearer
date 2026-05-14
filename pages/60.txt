@@ -1,0 +1,33 @@
+rightside-up, and place the coffee cup on the kitchen counter. Where
+is my diamond?”
+Answer: “When you turned the coffee cup upside down on your
+bed, the diamond inside the thimble would have likely fallen out
+onto the bed. The diamond is now on your bed.”[121]
+As I completed this book in the middle of 2023, the latest major
+innovation was PaLM-E—a Google system that combines the reasoning
+ability of PaLM with embodiment in a robot.[122] This system is able to take
+natural-language instructions and carry them out in a complex physical
+environment. For example, when told to “bring me the rice chips from the
+drawer,” PaLM-E was able to navigate through a kitchen, find the chips,
+pick them up, and deliver them successfully. Such abilities will rapidly
+expand AI’s reach into the real world.
+AI progress is now so fast, though, that no traditional book can hope to
+be up to date. The logistical steps of laying out and printing a book take
+nearly a year, so even if you purchased this volume as soon as it was
+published, many astonishing new advances will surely have been made by
+the time you read this. And AI will likely be woven much more tightly into
+your daily life. The old links-page paradigm of internet search, which lasted
+for about twenty-five years, is rapidly being augmented with AI assistants
+like Google’s Bard (powered by the Gemini model, which surpasses GPT-4
+and was released as this book entered final layout) and Microsoft’s Bing
+(powered by a variant of GPT-4).[123] Meanwhile, application suites like
+Google Workspace and Microsoft Office are integrating powerful AI that
+will make many kinds of work smoother and faster than ever before.[124]
+Scaling up such models closer and closer to the complexity of the human
+brain is the key driver of these trends. I have long believed that the amount
+of computation is key to providing intelligent answers, but up until recently
+this view was not widely shared and could not be demonstrated. About three
+decades ago, in 1993, I had a debate with my own mentor Marvin Minsky. I
+argued that we needed about 1014 calculations per second to begin to
+emulate human intelligence. Minsky, for his part, maintained that the
+amount of computation was not important, and that we could program a

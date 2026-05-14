@@ -1,0 +1,33 @@
+for mental health disorders, which are expected to affect more than half the
+US population at some point in their lives.[23] So far doctors have relied on
+blunt-approach psychiatric drugs like SSRIs and SNRIs, which temporarily
+adjust chemical imbalances but often have modest benefits, don’t work at
+all for some patients, and carry long lists of side effects.[24] Once AI gives
+us a full functional understanding of the human brain—the most complex
+structure in the known universe!—we’ll be able to target many mental
+health problems at their source.
+In addition to the promise of AI for discovering new therapies, we are
+also moving toward a revolution in the trials we use to validate them. The
+FDA is now incorporating simulation results in its regulatory approval
+process.[25] In the coming years this will be especially important in cases
+similar to the COVID-19 pandemic—where a new viral threat emerges
+suddenly and millions of lives can be saved through accelerated vaccine
+development.[26]
+But suppose we could digitize the trials process altogether—using AI to
+assess how a drug would work for tens of thousands of (simulated) patients
+for a (simulated) period of years, and do all of this in a matter of hours or
+days. This would enable much richer, faster, and more accurate trial results
+than the relatively slow, underpowered human trials we use today. A major
+drawback of human trials is that (depending on the type of drug and the
+stage of the trial) they involve only about a dozen to a few thousand
+subjects.[27] This means that in any given group of subjects, few of them—
+if any—are statistically likely to react to the drug in exactly the way your
+body would. Many factors can affect how well a pharmaceutical works for
+you, such as genetics, diet, lifestyle, hormone balance, microbiome, disease
+subtype, other drugs you’re taking, and other diseases you may have. If no
+one in the clinical trials matches you along all those dimensions, it might be
+the case that even though a drug is good for the average person, it’s bad for
+you.
+Today a trial might result in an average 15 percent improvement in a
+certain condition for 3,000 people. But simulated trials could reveal hidden
+details. For example, a certain subset of 250 people from that group (e.g.,

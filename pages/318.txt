@@ -1,0 +1,38 @@
+and applications. For example, Nordhaus’s MSOPS (million standard operations per second) metric
+prescribes a fixed ratio of additions and multiplications that is not realistically applicable when
+comparing 1960s computers calculating rocket ballistics with modern GPUs and TPUs using low-
+precision computations for machine learning.
+For this reason, the methodology used here favors using the metrics that machines were
+originally assessed by. This means that the more lenient instructions-per-second paradigm is favored
+from 1939 (where it refers to basic additions in Konrad Zuse’s Z2 computer) until the introduction of
+the Pentium 4 in 2001, when the floating-point-operations-per-second paradigm became dominant in
+measuring modern computing performance. This reflects the fact that the applications of computing
+power have changed over time, and for some uses, high floating-point performance is at a premium
+over integer performance or other metrics. Specialization has also increased in some areas. For
+example, GPUs and specialized AI/deep-learning chips excel at their roles with high FLOPS ratings,
+but measuring their ability to perform general CPU tasks in an attempt at commensurability with
+older general computing chips would be misleading.
+This chart favors best-achieved performance statistics or, for earlier machines, derives best
+performance from performance at operations comparable to addition. While this will be above what
+these machines achieved on average in practice in daily operation, this is a more broadly
+commensurable form of assessment than average-performance statistics, which depend on many
+factors outside raw computing speed that vary irregularly between machines.
+ADDITIONAL RESOURCES
+Anders Sandberg and Nick Bostrom, Whole Brain Emulation: A Roadmap, technical report 2008-3,
+Future of Humanity Institute, Oxford University (2008), https://www.fhi.ox.ac.uk/brain-emulation-
+roadmap-report.pdf.
+William D. Nordhaus, “The Progress of Computing,” discussion paper 1324, Cowles Foundation
+(September 2001), https://ssrn.com/abstract=285168.
+Hans Moravec, “MIPS Equivalents,” Field Robotics Center, Carnegie Mellon Robotics Institute,
+accessed 
+December 
+2, 
+2021,
+https://web.archive.org/web/20210609052024/https://frc.ri.cmu.edu/~hpm/book97/ch3/processor.list.
+Hans Moravec, Mind Children: The Future of Robot and Human Intelligence (Cambridge, MA:
+Harvard University Press, 1988).
+LISTED MACHINES, DATA, AND SOURCES
+CPI DATA SOURCES
+“Consumer Price Index, 1913–,” Federal Reserve Bank of Minneapolis, accessed April 20, 2023,
+https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-
+index-1913-; US Bureau of Labor Statistics, “Consumer Price Index for All Urban Consumers: All

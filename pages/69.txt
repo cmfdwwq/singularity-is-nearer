@@ -1,0 +1,29 @@
+molecules that may influence the metabolism of a given brain cell. Anders
+Sandberg and Nick Bostrom of Oxford’s Future of Humanity Institute
+estimated that these higher levels of resolution would require 1022 or 1025
+operations per second, respectively.[150] Even in the latter case, they
+projected that a $1 billion (in 2008 dollars) supercomputer could achieve
+this by 2030, and be able to simulate every protein in every neuron by 2034.
+[151] In time, of course, exponential price-performance gains would
+drastically reduce those costs.
+What you should take away from all this is that even wildly altering our
+assumptions does not change the essential message of the forecast:
+computers will be able to simulate human brains in all the ways we might
+care about within the next two decades or so. This isn’t something a century
+away that our great-grandchildren will have to figure out. We are going to
+accelerate the extension of our life spans starting in the 2020s, so if you are
+in good health and younger than eighty, this will likely happen during your
+lifetime. As another point of perspective, children born today will likely see
+the Turing test passed while they are in elementary school and see even
+richer brain emulation achieved when they are of college age. One final
+comparison is that I am completing this book in 2023, which, even under
+pessimistic assumptions, is probably closer to full brain emulation being
+feasible than it is to 1999, when I first made many of these predictions in
+The Age of Spiritual Machines.
+PASSING THE TURING TEST
+With AI gaining major new capabilities every month and price-performance
+for the computation that powers it soaring, the trajectory is clear. But how
+will we judge when AI has finally reached human-level intelligence? The
+Turing test procedure described at the beginning of this chapter allows us to
+treat this as a rigorous scientific question. Turing did not specify various
+details of the test, such as how long the human judges would have to

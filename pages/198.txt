@@ -1,0 +1,15 @@
+Cost of Energy Storage[239]
+Best levelized cost of utility-scale energy storage, new US projects
+Source: Lazard
+Because energy storage technologies are used at many different stages of the
+electricity generation and consumption process, and in many different economic
+contexts, it is very difficult to compare the costs of storage from one project to
+another. Perhaps the most rigorous analysis to date comes from the financial
+advisory firm Lazard, which uses the levelized cost of storage (LCOS) metric.
+This is designed to encompass all costs (including capital costs), divided over
+total stored energy (in megawatt-hours or equivalent) expected to be discharged
+over a project’s lifetime. In order to best reflect the cutting edge of technological
+progress, this chart shows the best LCOS available among new US utility-scale
+energy storage projects opened each year. Keep in mind that average LCOS
+figures are higher for a given year but follow similar trends—so the best LCOS
+in one year may be the average LCOS several years later.

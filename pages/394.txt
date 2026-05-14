@@ -1,0 +1,55 @@
+103. Dan Usher, Political Economy (Malden, MA: Wiley, 2003), 5, https://books.google.com/books?
+id=-2210y5aPZgC; Max Roser, Hannah Ritchie, and Bernadeta Dadonaite, “Child and Infant
+Mortality,” Our World in Data, November 2019, https://ourworldindata.org/child-mortality;
+Anthony A. Volk and Jeremy A. Atkinson, “Infant and Child Death in the Human Environment
+of Evolutionary Adaptation,” Evolution and Human Behavior 34, no. 3 (May 2013): 182–92,
+https://doi.org/10.1016/j.evolhumbehav.2012.11.007.
+BACK TO NOTE REFERENCE 103
+104. Mattias Lindgren, “Life Expectancy at Birth,” Gapminder, accessed April 28, 2023,
+https://www.gapminder.org/data/documentation/gd004.
+BACK TO NOTE REFERENCE 104
+105. Toshiko Kaneda, Charlotte Greenbaum, and Carl Haub, 2021 World Population Data Sheet,
+Population 
+Reference 
+Bureau, 
+August 
+2021, 
+https://www.prb.org/wp-
+content/uploads/2021/08/letter-booklet-2021-world-population.pdf; 
+Lindgren, 
+“Life
+Expectancy at Birth.”
+BACK TO NOTE REFERENCE 105
+106. Terry Grossman and I describe the first, second, and third bridges to life extension in more
+detail in our 2009 book Transcend. That was a book about health and wellness, so I describe
+the fourth bridge—extending our consciousness into digital mediums where it can be backed up
+and expanded—in more detail throughout this book. See Ray Kurzweil and Terry Grossman,
+Transcend: Nine Steps to Living Well Forever (Emmaus, PA: Rodale, 2009).
+BACK TO NOTE REFERENCE 106
+107. Lindgren, “Life Expectancy at Birth.”
+BACK TO NOTE REFERENCE 107
+108. “Products,” 
+Sequencing.com, 
+accessed 
+March 
+25, 
+2023,
+https://web.archive.org/web/20230315065708/https://sequencing.com/products/purchase-kit;
+Elizabeth Pennisi, “A $100 Genome? New DNA Sequencers Could Be a ‘Game Changer’ for
+Biology, Medicine,” Science, June 15, 2022, https://www.science.org/content/article/100-
+genome-new-dna-sequencers-could-be-game-changer-biology-medicine; Kris A. Wetterstrand,
+“The Cost of Sequencing a Human Genome,” National Human Genome Research Institute,
+accessed April 28, 2023, https://www.genome.gov/about-genomics/fact-sheets/Sequencing-
+Human-Genome-cost; Kris A. Wetterstrand, “DNA Sequencing Costs: Data,” National Human
+Genome Research Institute, November 1, 2021, https://www.genome.gov/about-genomics/fact-
+sheets/DNA-Sequencing-Costs-Data; Andrew Carroll and Pi-Chuan Chang, “Improving the
+Accuracy of Genomic Analysis with DeepVariant 1.0,” Google AI Blog, Google Research,
+September 
+18, 
+2020, 
+https://ai.googleblog.com/2020/09/improving-accuracy-of-genomic-
+analysis.html.
+BACK TO NOTE REFERENCE 108
+109. For more details on current clinical applications of artificial intelligence, see Bernard Marr,
+“How Is AI Used in Healthcare—5 Powerful Real-World Examples that Show the Latest
+Advances,” Forbes, July 27, 2018, https://www.forbes.com/sites/bernardmarr/2018/07/27/how-

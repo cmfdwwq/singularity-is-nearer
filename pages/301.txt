@@ -1,0 +1,32 @@
+nanobots would just reproduce rapidly in place. Each nanobot multiplying
+itself a thousand trillionfold would require fifty binary replications—less
+than ninety minutes.[49] The movement speed of a destructive wave front
+would no longer be a limiting factor.
+Sometimes this scenario is imagined as the result of malicious action by
+humans—perhaps as a terrorist weapon intended to destroy life on earth.
+Yet this need not happen out of malice. We can imagine cases where
+nanobots accidentally enter a runaway self-replication process, perhaps due
+to an error in their programming. For example, if carelessly designed,
+nanobots intended to consume only a certain type of matter or operate
+within a limited area could malfunction and cause a global disaster. So
+instead of trying to add security features to inherently dangerous systems,
+we must only build nanobots that are naturally fail-safe.
+One strong protection against unintended replication would be to design
+any self-replicating nanobots with a “broadcast architecture.”[50] This
+means that instead of carrying their own programming, they would rely on a
+signal (perhaps carried by radio waves) to give them all their instructions.
+This way, the signal could be turned off or modified in an emergency,
+stopping the self-replication chain reaction.
+Yet even if responsible people design safe nanobots, bad actors could
+still design dangerous ones. Therefore, we will need a nanotechnology
+“immune system” already in place before these scenarios can even become
+a possibility. This immune system would have to be capable of contending
+not just with scenarios that cause obvious destruction but with any
+potentially dangerous stealthy replication, even at very low concentrations.
+It is encouraging that the field is already taking safety seriously.
+Nanotechnology safety guidelines have been in existence for about two
+decades, having emerged from the 1999 Workshop on Molecular
+Nanotechnology Research Policy Guidelines (which I attended), and have
+been revised and updated since.[51] It appears that the main immune system
+defense against gray goo would be “blue goo”—nanobots that would
+neutralize their gray counterparts.[52]

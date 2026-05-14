@@ -1,0 +1,28 @@
+of consciousness. Panprotopsychism strikes a helpful balance between these
+opposite points of view.
+DETERMINISM, EMERGENCE, AND THE FREE WILL
+DILEMMA
+A concept closely related to consciousness is our sense of free will.[15] If
+you ask the average person on the street how they understand that term,
+their answer will probably include the idea that they must be able to control
+their own actions. Our political and judicial systems are based on the
+principle that everyone has free will in roughly this sense.
+But when philosophers seek a more precise definition, there’s little
+agreement on what that term actually means. Many philosophers believe
+that the existence of free will requires that the future not be predetermined.
+[16] After all, if it’s already certain what will happen in the future, how could
+our will be free in any meaningful sense? Yet if “free will” just means that
+your actions can be boiled down to totally random processes at the quantum
+level, this leaves no room for what most of us would recognize as truly free
+will. As English philosopher Simon Blackburn put it, “chance is as
+relentless as necessity” in seemingly precluding free will.[17] Rather, a
+meaningful concept of free will must somehow synthesize both
+deterministic and indeterministic philosophical ideas—avoiding rigid
+predictability without devolving into randomness.
+An insightful path between these extremes emerges from the work of
+physicist and computer scientist Stephen Wolfram (born 1959). His research
+has long been influential to my own thinking about the intersection of
+physics and computation. In his 2002 book A New Kind of Science,
+Wolfram sheds light on phenomena that have both deterministic and
+nondeterministic properties—mathematical objects called cellular automata.
+[18]

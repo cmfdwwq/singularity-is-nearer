@@ -1,0 +1,14 @@
+If we start with a single central black cell and compute the progression
+of the cells with one row after another by applying rule 222, we obtain this
+result:[22]
+So we can see that rule 222 generates a very predictable pattern. If I
+were to ask what is the millionth cell—or the million to the millionth cell—
+from rule 222, you can just answer “black.” This is how most science is
+“supposed to” work: by applying deterministic rules to discern predictable
+outcomes.
+But rule class 1 is just one type of rule. In Wolfram’s theory, most of the
+natural world can be explained by four different classes, distinguished by
+the kinds of results they produce. Class 2 and class 3 are somewhat
+interesting in that they yield increasingly complex arrangements of the
+“black” and “white” cells, but the most fascinating is class 4, exemplified
+by rule 110:[23]

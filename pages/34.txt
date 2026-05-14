@@ -1,0 +1,32 @@
+This preserves most of the useful information in the dataset about what 8s
+look like, and still trains the neural net to a high standard.
+Despite these strengths, early connectionist systems had a fundamental
+limitation. One-layer neural networks were mathematically incapable of
+solving some kinds of problems.[27] When I visited Professor Frank
+Rosenblatt at Cornell in 1964, he showed me a one-layer neural network
+called the Perceptron, which could recognize printed letters. I tried simple
+modifications to the input. The system did a fairly good job of auto-
+association (that is, it could recognize the letters even if I covered parts of
+them) but fared less well with invariance (that is, it failed to recognize
+letters after size and font changes).
+In 1969 Minsky criticized the surge in interest in this area, even though
+he had done pioneering work on neural nets in 1953. He and Seymour
+Papert, the two cofounders of the MIT Artificial Intelligence Laboratory,
+wrote a book called Perceptrons, which formally demonstrated why a
+Perceptron was inherently incapable of determining whether or not a
+printed image was connected. The two images on this page are from the
+cover of Perceptrons. The top image is not connected (the black lines do not
+form a single contiguous shape), whereas the bottom image is connected
+(the black lines form a single contiguous shape). A human can determine
+this, as can a simple software program. A feed-forward (in which
+connections between the nodes do not form any loops) Perceptron such as
+Rosenblatt’s Mark 1 Perceptron cannot make this determination.
+In short, the reason feed-forward Perceptrons can’t solve this problem is
+that doing so entails applying the XOR (exclusive or) computing function,
+which classifies whether a line segment is part of one contiguous shape in
+the image but not part of another. Yet a single layer of nodes without
+feedback is mathematically incapable of implementing XOR because it
+essentially has to classify all the data in one go with a linear rule (e.g., “If
+both of these nodes fire, the function output is true”), and XOR requires a
+feedback step (“If either of these nodes fires, but they don’t both fire, the
+function output is true”).

@@ -1,0 +1,86 @@
+11. “Moderna’s Work on a Potential Vaccine Against COVID-19,” Moderna, 2020,
+https://www.sec.gov/Archives/edgar/data/1682852/000119312520074867/d884510dex991.htm.
+BACK TO NOTE REFERENCE 11
+12. For more detail on Moderna’s use of AI in developing vaccines, see “AI and the COVID-19
+Vaccine: Moderna’s Dave Johnson,” Me, Myself, and AI podcast, ep. 209 (July 13, 2021),
+https://sloanreview.mit.edu/audio/ai-and-the-covid-19-vaccine-modernas-dave-johnson;
+“Moderna 
+on 
+AWS,” 
+Amazon 
+Web 
+Services, 
+accessed 
+October 
+20, 
+2022,
+https://aws.amazon.com/solutions/case-studies/innovators/moderna; Bryce Elder, “Will Big
+Tobacco 
+Save 
+Us 
+from 
+the 
+Coronavirus?,” 
+Financial 
+Times, 
+April 
+1, 
+2020,
+https://www.ft.com/content/f909fb16-f514-47da-97dc-c03e752dd2e1.
+BACK TO NOTE REFERENCE 12
+13. Gary Polakovic, “Artificial Intelligence Aims to Outsmart the Mutating Coronavirus,” USC
+News, February 5, 2021, https://news.usc.edu/181226/artificial-intelligence-ai-coronavirus-
+vaccines-mutations-usc-research; Zikun Yang et al., “An In Silico Deep Learning Approach to
+Multi-Epitope Vaccine Design: A SARS-CoV-2 Case Study,” Scientific Reports 11, article 3238
+(February 5, 2021), https://doi.org/10.1038/s41598-021-81749-9.
+BACK TO NOTE REFERENCE 13
+14. For a deeper look at the protein-folding problem, including videos with helpful visualizations,
+see “The Protein Folding Revolution,” Science Magazine, YouTube video, July 21, 2016,
+https://www.youtube.com/watch?v=cAJQbSLlonI; 
+“Protein 
+Structure,” 
+Professor 
+Dave
+Explains, YouTube video, August 27, 2016, https://www.youtube.com/watch?v=EweuU2fEgjw;
+Ken Dill, “The Protein Folding Problem: A Major Conundrum of Science: Ken Dill at
+TEDxSBU,” TEDx Talks, YouTube video, October 22, 2013, https://www.youtube.com/watch?
+v=zm-3kovWpNQ; Ken A. Dill et al., “The Protein Folding Problem,” Annual Review of
+Biophysics 
+37 
+(June 
+9, 
+2008): 
+289–316,
+https://doi.org/10.1146/annurev.biophys.37.092707.153558; 
+Andrew 
+W. 
+Senior 
+et 
+al.,
+“Improved Protein Structure Prediction Using Potentials from Deep Learning,” Nature 577, no.
+7792 (January 15, 2020), https://doi.org/10.1038/s41586-019-1923-7.
+BACK TO NOTE REFERENCE 14
+15. For more detail on how the original AlphaFold achieved great progress on protein folding, see
+Andrew W. Senior et al., “AlphaFold: Using AI for Scientific Discovery,” DeepMind, January
+15, 
+2020, 
+https://deepmind.com/blog/article/AlphaFold-Using-AI-for-scientific-discovery;
+Andrew Senior, “AlphaFold: Improved Protein Structure Prediction Using Potentials from
+Deep Learning,” Institute for Protein Design, YouTube video, August 23, 2019,
+https://www.youtube.com/watch?v=uQ1uVbrIv-Q; Greg Williams, “Inside DeepMind’s Epic
+Mission 
+to 
+Solve 
+Science’s 
+Trickiest 
+Problem,” 
+Wired, 
+August 
+6, 
+2019,
+https://www.wired.co.uk/article/deepmind-protein-folding; Senior et al., “Improved Protein
+Structure Prediction Using Potentials from Deep Learning,” 706–10.
+BACK TO NOTE REFERENCE 15
+16. Ian Sample, “Google’s DeepMind Predicts 3D Shapes of Proteins,” Guardian, December 2,
+2018, 
+https://www.theguardian.com/science/2018/dec/02/google-deepminds-ai-program-

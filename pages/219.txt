@@ -1,0 +1,33 @@
+These two modes have their own strengths and weaknesses, but together
+they serve to mutually reinforce each other. Real-world driving can be fully
+realistic and involves unexpected situations that engineers might never
+anticipate on their own and put into a simulated environment. But when the
+AI struggles with a real-world situation, engineers can’t stop traffic and tell
+all the drivers around them, “Try that again, but this time five miles an hour
+faster.”
+By contrast, virtual-world driving allows high-volume testing that
+scientifically adjusts exactly the parameters needed to master a situation.
+Also, it’s possible to simulate risky scenarios that it wouldn’t be safe
+enough to train AI on in real-world driving. By having the AI tackle
+millions of different circumstances this way, engineers can identify the most
+important issues to address in real-world driving.
+For perspective on the amount of data that simulation makes possible
+relative to reality, in 2018 Waymo started simulating as many driving miles
+every single day as it had accumulated up to then on real roads in the entire
+history of the project, going back to 2009. As of 2021, the most recent year
+for which data is available as I write this, that stunning ratio still holds—
+around 20 million simulated miles a day, versus more than 20 million real
+miles since its founding.[5]
+As discussed in chapter 2, such simulation can generate sufficient
+examples to train deep (e.g., one-hundred-layer) neural nets. This is how
+Alphabet subsidiary DeepMind generated enough training examples to soar
+past the best humans in the board game Go.[6] Simulating the world of
+driving is far more complicated than simulating the world of Go, but
+Waymo uses the same fundamental strategy—and has now honed its
+algorithms with more than 20 billion miles of simulated driving[7] and
+generated enough data to apply deep learning to improve its algorithms.
+If your job is driving a car, bus, or truck, this news is likely to give you
+pause. Across the United States, more than 2.7 percent of employed persons
+work as some kind of driver—whether driving trucks, buses, taxis, delivery
+vans, or some other vehicle.[8] According to the most recent data available,
+this figure accounts for over 4.6 million jobs.[9] While there is room for

@@ -1,0 +1,16 @@
+US GDP per Capita[139]
+Logarithmic scale
+Sources: Maddison Project Database; Bureau of Economic Analysis; Federal Reserve
+GDP reflects overall economic activity, including big businesses, but the
+same trend also holds when we focus only on personal income. Personal
+income per capita measures earnings by real people, as opposed to those of
+corporations. Thus, it includes salaries and wages but also the dividends and
+profits that shareholders and business owners make from their companies.
+Since the statistic was first recorded in 1929, personal income in the United
+States in constant dollars per capita has risen enormously, with only brief
+downturns during the Great Depression and major recessions. Over the past
+nine decades, the average American’s real earnings have increased more
+than fivefold. This is the case despite substantial reductions in the number
+of hours worked.[140] Median personal income, which reflects a person in
+the exact middle of the national income distribution, has not grown as
+quickly. But real median incomes continue to rise steadily in absolute terms,

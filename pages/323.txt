@@ -1,0 +1,29 @@
+Price source: Digital Equipment Corporation, Nineteen Fifty-Seven to the Present (Maynard, MA:
+Digital Equipment Corporation, 1978), 3, http://s3data.computerhistory.org/pdp-
+1/dec.digital_1957_to_the_present_(1978).1957-1978.102630349.pdf.
+Performance source: Digital Equipment Corporation, PDP-4 Manual (Maynard, MA: Digital
+Equipment Corporation, 1962), 18, 57,
+http://gordonbell.azurewebsites.net/digital/pdp%204%20manual%201962.pdf.
+1965  DEC PDP-8
+Real price: $172,370.29
+Computations per second: 312,500
+Computations/second/dollar: 1.81
+Price source: Tony Hey and Gyuri Pápay, The Computing Universe: A Journey Through a Revolution
+(New York: Cambridge University Press, 2015), 165, https://books.google.com/books?
+id=q4FIBQAAQBAJ.
+Performance source: Digital Equipment Corporation, PDP-8 (Maynard, MA: Digital Equipment
+Corporation, 1965), 10,
+http://archive.computerhistory.org/resources/access/text/2009/11/102683307.05.01.acc.pdf.
+1969  DATA GENERAL NOVA
+Real price: $65,754.33
+Computations per second: 169,492
+Computations/second/dollar: 2.58
+Price source: “Timeline of Computer History—Data General Corporation Introduces the Nova
+Minicomputer,” Computer History Museum, accessed November 10, 2021,
+https://www.computerhistory.org/timeline/1968.
+Performance source: NOVA brochure, Data General Corporation, 1968, 12,
+http://s3data.computerhistory.org/brochures/dgc.nova.1968.102646102.pdf.
+1973  INTELLEC 8
+Real price: $16,291.71
+Computations per second: 80,000
+Computations/second/dollar: 4.91

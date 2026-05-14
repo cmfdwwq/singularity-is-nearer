@@ -1,0 +1,74 @@
+9. There was a 26.7 percent decrease in corporate investment from 2021 to 2022, but this is likely
+attributable to cyclical macroeconomic trends rather than a change in the long-term trajectory
+of corporate commitment to AI. See Maslej et al., AI Index 2023 Annual Report, 171, 184.
+BACK TO NOTE REFERENCE 9
+10. Ray Kurzweil, The Age of Spiritual Machines: When Computers Exceed Human Intelligence
+(New York: Penguin, 2000; first published by Viking, 1999), 313; Dale Jacquette, “Who’s
+Afraid 
+of 
+the 
+Turing 
+Test?,” 
+Behavior 
+and 
+Philosophy 
+20/21 
+(1993): 
+72,
+https://www.jstor.org/stable/27759284.
+BACK TO NOTE REFERENCE 10
+11. Katja Grace et al., “Viewpoint: When Will AI Exceed Human Performance? Evidence from AI
+Experts,” 
+Journal 
+of 
+Artificial 
+Intelligence 
+Research 
+62 
+(July 
+2018): 
+729–54,
+https://doi.org/10.1613/jair.1.11222.
+BACK TO NOTE REFERENCE 11
+12. For more on the reasoning behind my prediction and how it compares with a wide range of
+opinions by AI experts, see Ray Kurzweil, “A Wager on the Turing Test: Why I Think I Will
+Win,” KurzweilAI.net, April 9, 2002, https://www.kurzweilai.net/a-wager-on-the-turing-test-
+why-i-think-i-will-win; Vincent C. Müller and Nick Bostrom, “Future Progress in Artificial
+Intelligence: A Survey of Expert Opinion,” in Fundamental Issues of Artificial Intelligence, ed.
+Vincent 
+C. 
+Müller 
+(Cham, 
+Switzerland: 
+Springer, 
+2016), 
+553–71,
+https://philpapers.org/archive/MLLFPI.pdf; Anthony Aguirre, “Date Weakly General AI Is
+Publicly 
+Known,” 
+Metaculus, 
+accessed 
+April 
+26, 
+2023,
+https://www.metaculus.com/questions/3479/date-weakly-general-ai-system-is-devised.
+BACK TO NOTE REFERENCE 12
+13. Aguirre, “Date Weakly General AI Is Publicly Known.”
+BACK TO NOTE REFERENCE 13
+14. Raffi Khatchadourian, “The Doomsday Invention,” New Yorker, November 23, 2015,
+https://www.newyorker.com/magazine/2015/11/23/doomsday-invention-artificial-intelligence-
+nick-bostrom.
+BACK TO NOTE REFERENCE 14
+15. A. Newell, J. C. Shaw, and H. A. Simon, “Report on a General Problem-Solving Program,”
+RAND P-1584, RAND Corporation, February 9, 1959, http://bitsavers.informatik.uni-
+stuttgart.de/pdf/rand/ipl/P-1584_Report_On_A_General_Problem-
+Solving_Program_Feb59.pdf. See the appendix for the sources used for all the cost-of-
+computation calculations in this book.
+BACK TO NOTE REFERENCE 15
+16. Digital Equipment Corporation, PDP-1 Handbook (Maynard, MA: Digital Equipment
+Corporation, 
+1963), 
+10, 
+http://s3data.computerhistory.org/pdp-
+1/DEC.pdp_1.1963.102636240.pdf.
+BACK TO NOTE REFERENCE 16

@@ -1,0 +1,55 @@
+BACK TO NOTE REFERENCE 97
+98. Jack Ray et al., “Language Modelling at Scale: Gopher, Ethical Considerations, and Retrieval,”
+DeepMind, December 8, 2021, https://www.deepmind.com/blog/language-modelling-at-scale-
+gopher-ethical-considerations-and-retrieval.
+BACK TO NOTE REFERENCE 98
+99. Pandu Nayak, “Understanding Searches Better Than Ever Before,” Google, October 25, 2019,
+https://blog.google/products/search/search-language-understanding-bert; William Fedus et al.,
+“Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient
+Sparsity,” arXiv:2101.03961 [cs.LG], January 11, 2021, https://arxiv.org/abs/2101.03961.
+BACK TO NOTE REFERENCE 99
+100. For more in-depth information on GPT-3, see Greg Brockman et al., “OpenAI API,” OpenAI,
+June 11, 2020, https://openai.com/blog/openai-api; Brown et al., “Language Models Are Few-
+Shot Learners”; Kelsey Piper, “GPT-3, Explained: This New Language AI Is Uncanny, Funny
+—and a Big Deal,” Vox, August 13, 2020, https://www.vox.com/future-perfect/21355768/gpt-3-
+ai-openai-turing-test-language; “GPT-3 Demo: New AI Algorithm Changes How We Interact
+with 
+Technology,” 
+Disruption 
+Theory, 
+YouTube 
+video, 
+August 
+28, 
+2020,
+https://www.youtube.com/watch?v=8V20HkoiNtc.
+BACK TO NOTE REFERENCE 100
+101. David Cole, “The Chinese Room Argument,” in The Stanford Encyclopedia of Philosophy, ed.
+Edward N. Zalta (Winter 2020), https://plato.stanford.edu/archives/win2020/entries/chinese-
+room; Amanda Askell (@amandaaskell), “GPT-3’s completion of the Chinese room argument
+from Searle’s ‘Minds, Brains, and Programs’ (original text is in bold),” Twitter, July 17, 2020,
+https://twitter.com/AmandaAskell/status/1284186919606251521; David J. Chalmers, The
+Conscious Mind: In Search of a Fundamental Theory (New York: Oxford University Press,
+1996), 327.
+BACK TO NOTE REFERENCE 101
+102. Cade Metz, “Meet GPT-3. It Has Learned to Code (and Blog and Argue),” New York Times,
+November 24, 2020, https://www.nytimes.com/2020/11/24/science/artificial-intelligence-ai-
+gpt3.html.
+BACK TO NOTE REFERENCE 102
+103. For more information on LaMDA and a demo of it holding a conversation pretending to be the
+(dwarf) planet Pluto and then a paper plane, see Eli Collins and Zoubin Ghahramani, “LaMDA:
+Our 
+Breakthrough 
+Conversation 
+Technology,” 
+Google, 
+May 
+18, 
+2021,
+https://blog.google/technology/ai/lamda; “Watch Google’s AI LaMDA Program Talk to Itself at
+Length (Full Conversation),” CNET Highlights, YouTube video, May 18, 2021,
+https://www.youtube.com/watch?v=aUSSfo5nCdM.
+BACK TO NOTE REFERENCE 103
+104. Jeff Dean, “Google Research: Themes from 2021 and Beyond,” Google Research, January 11,
+2022, https://ai.googleblog.com/2022/01/google-research-themes-from-2021-and.html.
+BACK TO NOTE REFERENCE 104

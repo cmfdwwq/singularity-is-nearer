@@ -1,0 +1,4 @@
+Percentage of World Electricity from
+Photovoltaics[179]
+Logarithmic scale
+Sources: Our World in Data; BP; IEA

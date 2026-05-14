@@ -1,0 +1,68 @@
+Anthropic Principle,” jlcamelo, July 9, 2010, https://youtu.be/lm9ZtYkdkEQ?t=102; Joe Rogan
+and Nick Bostrom, “Joe Rogan Experience #1350—Nick Bostrom,” PowerfulJRE, September
+11, 
+2019, 
+https://web.archive.org/web/20190918171740/https://www.youtube.com/watch?
+v=5c4cv7rVlE8; Christopher Smeenk and George Ellis, “Philosophy of Cosmology,” in
+Stanford 
+Encyclopedia 
+of 
+Philosophy, 
+ed. 
+Edward 
+N. 
+Zalta 
+(Winter 
+2017),
+https://plato.stanford.edu/entries/cosmology.
+BACK TO NOTE REFERENCE 76
+77. Lemley, “Why Is There Life?”
+BACK TO NOTE REFERENCE 77
+78. For an accessible explainer on GANs and some fascinating pieces on emerging technologies
+that will enable AI re-creations of the dead, see Robert Miles, “Generative Adversarial
+Networks 
+(GANs),” 
+Computerphile, 
+YouTube 
+video, 
+October 
+25, 
+2017,
+https://www.youtube.com/watch?v=Sw9r8CL98N0; Michael Kammerer, “I Trained an AI to
+Imitate My Own Art Style. This Is What Happened,” Towards Data Science, March 28, 2019,
+https://towardsdatascience.com/i-trained-an-ai-to-imitate-my-own-art-style-this-is-what-
+happened-461785b9a15b; Ana Santos Rutschman, “Artificial Intelligence Can Now Emulate
+Human Behaviors—Soon It Will Be Dangerously Good,” The Conversation, April 5, 2019,
+https://theconversation.com/artificial-intelligence-can-now-emulate-human-behaviors-soon-it-
+will-be-dangerously-good-114136; Catherine Stupp, “Fraudsters Used AI to Mimic CEO’s
+Voice 
+in 
+Unusual 
+Cybercrime 
+Case,” 
+Wall 
+Street 
+Journal, August 
+30, 
+2019,
+https://www.wsj.com/articles/fraudsters-use-ai-to-mimic-ceos-voice-in-unusual-cybercrime-
+case-11567157402; David Nield, “New AI Generates Freakishly Realistic People Who Don’t
+Actually Exist,” Science Alert, February 19, 2019, https://www.sciencealert.com/ai-is-getting-
+creepily-good-at-generating-faces-for-people-who-don-t-actually-exist; Alec Radford et al.,
+“Better Language Models and Their Implications,” OpenAI, February 14, 2019,
+https://openai.com/blog/better-language-models; Richard Socher, “Introducing a Conditional
+Transformer Language Model for Controllable Generation,” Salesforce Einstein, accessed
+March 10, 2023, https://blog.salesforceairesearch.com/introducing-a-conditional-transformer-
+language-model-for-controllable-generation.
+BACK TO NOTE REFERENCE 78
+79. Jeffrey Grubb, “Google Duplex; A.I. Assistant Calls Local Businesses to Make Appointments,”
+Jeff Grubb’s Game Mess, YouTube video, May 8, 2018, https://www.youtube.com/watch?
+v=D5VN56jQMWM.
+BACK TO NOTE REFERENCE 79
+80. Monkeypaw Productions and BuzzFeed, “You Won’t Believe What Obama Says in This
+Video,” BuzzFeedVideo, YouTube video, April 17, 2018, https://www.youtube.com/watch?
+v=cQ54GDm1eL0; “Could Deepfakes Weaken Democracy?,” Economist, YouTube video,
+October 22, 2019, https://www.youtube.com/watch?v=_m2dRDQEC1A; Kristin Houser, “This
+‘RoboTrump’ AI Mimics the President’s Writing Style,” Futurism, October 23, 2019,
+https://futurism.com/robotrump-ai-text-generator-trump.
+BACK TO NOTE REFERENCE 80

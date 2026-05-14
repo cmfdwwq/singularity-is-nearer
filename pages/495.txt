@@ -1,0 +1,20 @@
+CBS TV,  220
+cell phones. See  smartphones
+cell therapies,  190,  239
+cellular automata,  82–88,  83,  84,  85
+cellular emulations,  104
+Centers for Disease Control (CDC),  242–43
+cerebellum,  11,  29–33
+fixed action patterns,  32–33
+functions,  30–32
+hierarchies,  37–38
+muscle memory,  30–32
+cerebral cortex,  35,  264
+chain-of-thought reasoning,  51
+Chalmers, David,  48,  79–81,  92,  93,  104
+Charles River,  93–94
+ChatGPT,  52–53,  198. See also  OpenAI
+chemical vapor deposition,  251
+chemistry,  7–8,  97,  251
+chemotherapy,  260
+chess,  51–52,  58,  63–64

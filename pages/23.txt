@@ -1,0 +1,33 @@
+expected, but that they seem to occur suddenly, and without much warning
+that a leap forward is imminent. For example, in October 2014 Tomaso
+Poggio, an MIT expert on AI and cognitive science, said, “The ability to
+describe the content of an image would be one of the most intellectually
+challenging things of all for a machine to do. We will need another cycle of
+basic research to solve this kind of question.”[14] Poggio estimated that this
+breakthrough was at least two decades away. The very next month, Google
+debuted object recognition AI that could do just that. When The New
+Yorker’s Raffi Khatchadourian asked him about this, Poggio retreated to a
+more philosophical skepticism about whether this ability represented true
+intelligence. I point this out not as a criticism of Poggio but rather as an
+observation of a tendency we all share. Namely, before AI achieves some
+goal, that goal seems extremely difficult and singularly human. But after AI
+reaches it, the accomplishment diminishes in our human eyes. In other
+words, our true progress is actually more significant than it seems in
+hindsight. This is one reason why I remain optimistic about my 2029
+prediction.
+So why have these sudden breakthroughs occurred? The answer lies in a
+theoretical problem dating back to the dawn of the field. In 1964, when I
+was in high school, I met with two artificial intelligence pioneers: Marvin
+Minsky (1927–2016), who co-organized the Dartmouth College workshop
+on AI, and Frank Rosenblatt (1928–1971). In 1965 I enrolled at MIT and
+began studying with Minsky, who was doing foundational work that
+underlies the dramatic AI breakthroughs we are seeing today. Minsky taught
+me that there are two techniques for creating automated solutions to
+problems: the symbolic approach and the connectionist approach.
+The symbolic approach describes in rule-based terms how a human
+expert would solve a problem. In some cases the systems based on it could
+be successful. For example, in 1959 the RAND Corporation introduced the
+“General Problem Solver” (GPS)—a computer program that could combine
+simple mathematical axioms to solve logic problems.[15] Herbert A. Simon,
+J. C. Shaw, and Allen Newell developed the General Problem Solver to
+have the theoretical ability to solve any problem that could be expressed as

@@ -1,0 +1,15 @@
+The point here is that there is no way to determine what the thousandth
+row will be, or the millionth to the millionth row, other than to compute
+them one by one.[25] This means that systems based on class 4 properties—
+like our own universe, Wolfram argues—possess an irreducible complexity
+that defies the old, reductive versions of determinism. While this
+complexity arises out of deterministic programming, in a crucial sense the
+programming does not fully explain its richness.
+A statistical sampling of individual cells would make their states seem
+essentially random, but we can see that each cell’s state results
+deterministically from the previous step—and the resulting macro image
+shows a mix of regular and irregular behavior. This demonstrates a property
+called emergence.[26] In essence, emergence is very simple things,
+collectively, giving rise to much more complex things. The fractal structures
+in nature, such as the gnarled path of each growing tree limb, the striped
+coats of zebras and tigers, the shells of mollusks, and countless other

@@ -1,0 +1,32 @@
+able to start the process of augmenting and ultimately replacing slow,
+underpowered human trials with digital simulations. In effect we are in the
+process of turning medicine into an information technology, harnessing the
+exponential progress that characterizes these technologies to master the
+software of biology.
+One of the earliest and most important examples of this is found in the
+field of genetics. Since the completion of the Human Genome Project in
+2003, the cost of genome sequencing has followed a sustained exponential
+trend, falling on average by around half each year. Despite a brief plateau in
+sequencing costs from 2016 to 2018 and slowed progress amid the
+disruptions of the COVID-19 pandemic, costs continue to fall—and this
+will likely accelerate again as sophisticated AI plays a greater role in
+sequencing. Costs have plunged from about $50 million per genome in
+2003 to as low as $399 in early 2023, with one company promising to have
+$100 tests available by the time you read this.[108]
+As AI transforms more and more areas of medicine, it will give rise to
+many similar trends. It is already starting to have a clinical impact,[109] but
+we are still in the early part of this particular exponential curve. The current
+trickle of applications will become a flood by the end of the 2020s. We will
+then be able to start directly addressing the biological factors that now limit
+maximum life span to about 120 years, including mitochondrial genetic
+mutations, reduced telomere length, and the uncontrolled cell division that
+causes cancer.[110]
+In the 2030s we will reach the third bridge of radical life extension:
+medical nanorobots with the ability to intelligently conduct cellular-level
+maintenance and repair throughout our bodies. By some definitions, certain
+biomolecules are already considered nanobots. But what will set the
+nanobots of Bridge Three apart is their ability to be actively controlled by
+AI to perform varying tasks. At this stage, we will gain a similar level of
+control over our biology as we presently have over automobile
+maintenance. That is, unless your car gets destroyed outright in a major
+wreck, you can continue to repair or replace its parts indefinitely. Likewise,

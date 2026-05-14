@@ -1,0 +1,33 @@
+meaning of the words in a sentence. This meta-knowledge makes for fuller
+understanding.
+We have been creating a variety of applications at Google that use and
+produce conversational language based on these principles. A prominent
+one is Gmail Smart Reply.[94] If you have Gmail, you will notice that it
+provides you with three suggestions to respond to each email. The
+responses take into consideration not just the email you are responding to
+but all of the other emails in that chain, the subject line, and other
+indications of whom you are writing to. All these elements of your email
+require precisely this type of multidimensional representation of each point
+in the conversation. This is a combination of a multilayered feed-forward
+neural network with a hierarchical representation of language content that
+represents the back-and-forth of the dialogue. Gmail Smart Reply felt
+awkward to some at first but quickly gained acceptance by users for its
+naturalness and convenience, and now it accounts for a significant minority
+of all Gmail traffic.
+Another Google capability based on this approach was called Talk to
+Books. (It was available as an experimental standalone service from 2018 to
+2023.) Once you had Talk to Books loaded, you could simply ask it a
+question. The software reviewed every sentence (all 500 million of them) in
+more than 100,000 books in half a second. It then provided you with the
+best answers to your question. This was not an application of normal
+Google Search, which finds you relevant links using a combination of
+keyword matching, frequency of user clicks, and other measurements, but
+instead worked via the actual meaning of your question and the meaning of
+each of the 500 million sentences in the 100,000-plus books.
+One of the most promising applications of hyperdimensional language
+processing is a class of AI systems called transformers. These are deep-
+learning models that use a mechanism called “attention” to focus their
+computational power on the most relevant parts of their input data—in
+much the same way that the human neocortex lets us direct our own
+attention toward the information most vital to our thinking. Transformers
+are trained on massive amounts of text, which they encode as “tokens”—

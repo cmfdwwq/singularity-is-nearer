@@ -1,0 +1,55 @@
+Sundar Pichai, “An Important Next Step on Our AI Journey,” Google, February 6, 2023,
+https://blog.google/technology/ai/bard-google-ai-search-updates; Sarah Fielding, “Google Bard
+Is Switching to a More ‘Capable’ Language Model, CEO Confirms,” Engadget, March 31,
+2023, https://www.engadget.com/google-bard-is-switching-to-a-more-capable-language-model-
+ceo-confirms-133028933.html; Yusuf Mehdi, “Confirmed: The New Bing Runs on OpenAI’s
+GPT-4,” 
+Microsoft 
+Bing 
+Blogs, 
+March 
+14, 
+2023,
+https://blogs.bing.com/search/march_2023/Confirmed-the-new-Bing-runs-on-
+OpenAI%E2%80%99s-GPT-4; Tom Warren, “Hands-on with the New Bing: Microsoft’s Step
+Beyond 
+ChatGPT,” 
+The 
+Verge, 
+February 
+8, 
+2023,
+https://www.theverge.com/2023/2/8/23590873/microsoft-new-bing-chatgpt-ai-hands-on.
+BACK TO NOTE REFERENCE 123
+124. Johanna Voolich Wright, “A New Era for AI and Google Workspace,” Google, March 14, 2023,
+https://workspace.google.com/blog/product-announcements/generative-ai; 
+Jared 
+Spataro,
+“Introducing Microsoft 365 Copilot—Your Copilot for Work,” Official Microsoft Blog, March
+16, 2023, https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-
+copilot-for-work.
+BACK TO NOTE REFERENCE 124
+125. Markus Anderljung et al., “Compute Funds and Pre-Trained Models,” Centre for the
+Governance of AI, April 11, 2022, https://www.governance.ai/post/compute-funds-and-pre-
+trained-models; Jaime Sevilla et al., “Compute Trends Across Three Eras of Machine
+Learning,” arXiv:2202.05924v2 [cs.LG], March 9, 2022, https://arxiv.org/pdf/2202.05924.pdf;
+Dario Amodei and Danny Hernandez, “AI and Compute,” OpenAI, May 16, 2018,
+https://openai.com/blog/ai-and-compute.
+BACK TO NOTE REFERENCE 125
+126. Jacob Stern, “GPT-4 Has the Memory of a Goldfish,” Atlantic, March 17, 2023,
+https://www.theatlantic.com/technology/archive/2023/03/gpt-4-has-memory-context-
+window/673426.
+BACK TO NOTE REFERENCE 126
+127. Extrapolating forward the long-term trend, which has shown a doubling time of just over 1.34
+years since 1983. See the appendix for the sources used for all the cost-of-computation
+calculations in this book.
+BACK TO NOTE REFERENCE 127
+128. At time of writing, progress on the MLPerf benchmark for AI training has been nearly five
+times as fast as would have been enabled by increasing transistor density alone. The balance is
+a combination of algorithmic improvements to software and architectural improvements that
+make chips more efficient. See Samuel K. Moore, “AI Training Is Outpacing Moore’s Law,”
+IEEE Spectrum, December 2, 2021, https://spectrum.ieee.org/ai-training-mlperf.
+BACK TO NOTE REFERENCE 128
+129. As I write this, prices for the GPT-3.5 API are down to $1.00 per 500,000 tokens, or roughly
+370,000 words. Prices will likely be even lower by the time you read this. See Ben Dickson,
+“OpenAI Is Reducing the Price of the GPT-3 API—Here’s Why It Matters,” VentureBeat,

@@ -1,0 +1,30 @@
+Pentium%20III%20450%20-%2080525PY450512%20(BX80525U450512%20-
+%20BX80525U450512E).html.
+Performance source: Roy Longbottom, “Dhrystone Benchmark Results on PCs,” Roy Longbottom’s
+PC Benchmark Collection, February 2017,
+http://www.roylongbottom.org.uk/dhrystone%20results.htm.
+2000  PENTIUM III (1.0 GHZ)
+Real price: $1,734.21
+Computations per second: 1,595,000,000
+Computations/second/dollar: 919,725
+Price source: “Intel Pentium III 1BGHz (Socket 370) Specifications,” CPU-World, accessed
+November 10, 2021, https://web.archive.org/web/20160529005115/http://www.cpu-
+world.com/CPUs/Pentium-III/Intel-Pentium%20III%201000%20-
+%20RB80526PZ001256%20(BX80526C1000256).html.
+Performance source: Roy Longbottom, “Dhrystone Benchmark Results on PCs,” Roy Longbottom’s
+PC Benchmark Collection, February 2017,
+http://www.roylongbottom.org.uk/dhrystone%20results.htm.
+2001  PENTIUM 4 (1700 MHZ)
+Real price: $599.55
+Computations per second: 1,843,000,000
+Computations/second/dollar: 3,073,978
+Price source: “Intel Pentium 4 1.7 GHz Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20150429131339/http://www.cpu-world.com/CPUs/Pentium_4/Intel-
+Pentium%204%201.7%20GHz%20-%20RN80528PC029G0K%20(BX80528JK170G).html.
+Performance source: Roy Longbottom, “Dhrystone Benchmark Results on PCs,” Roy Longbottom’s
+PC Benchmark Collection, February 2017,
+http://www.roylongbottom.org.uk/dhrystone%20results.htm.
+2002  XEON (2.4 GHZ)
+Real price: $392.36
+Computations per second: 2,480,000,000
+Computations/second/dollar: 6,323,014

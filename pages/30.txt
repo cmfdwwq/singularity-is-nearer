@@ -1,0 +1,28 @@
+For layeri:
+Create Ni neurons in layeri. For each of these neurons, “connect” each of the multiple
+inputs of the neuron to the outputs of the neurons in layeri–1 (see variations below).
+Assign an initial “synaptic strength” to each connection created. These weights can
+start out all the same, can be assigned randomly, or can be determined in another way
+(see below).
+The outputs of the neurons in layerM are the outputs of the neural net (see variations
+below).
+THE RECOGNITION TRIALS
+HOW EACH NEURON WORKS
+Once the neuron is set up, it does the following for each recognition
+trial:
+Each weighted input to the neuron is computed by multiplying the output of the other
+neuron (or initial input) that the input to this neuron is connected to by the synaptic
+strength of that connection.
+All of these weighted inputs to the neuron are summed.
+If this sum is greater than the firing threshold of this neuron, then this neuron is
+considered to fire and its output is 1. Otherwise, its output is 0 (see variations below).
+DO THE FOLLOWING FOR EACH RECOGNITION TRIAL
+For each layer, from layer0 to layerM, and
+for each neuron in the layer:
+Sum its weighted inputs. (Each weighted input = the output of the other neuron [or
+initial input] that the input to this neuron is connected to multiplied by the synaptic
+strength of that connection.)
+If this sum of weighted inputs is greater than the firing threshold for this neuron, set
+the output of this neuron to 1, otherwise set it to 0.
+TO TRAIN THE NEURAL NET
+Run repeated recognition trials on sample problems.

@@ -1,0 +1,33 @@
+concepts. The neocortex consists of a relatively simple repeating structure,
+each of which consists of about one hundred neurons. These modules can
+learn, recognize, and remember a pattern. The modules also learn to
+organize themselves into hierarchies, with each higher level mastering ever
+more sophisticated concepts. These repeating subunits are known as cortical
+minicolumns.[53]
+According to current estimates, there are 21 to 26 billion neurons in the
+whole cerebral cortex, and 90 percent of those—or an average of around 21
+billion—are in the neocortex itself.[54] At approximately a hundred neurons
+each, this suggests that we have something roughly on the order of 200
+million minicolumns.[55] Emerging research shows that, unlike digital
+computers, which do most of their operations sequentially, the modules of
+the neocortex employ massive parallelism.[56] In essence, many things are
+happening simultaneously. This makes the brain a very dynamic system,
+and a big challenge to model computationally.
+Neuroscience still has a lot to learn about the details, but the basics of
+how the minicolumns are organized and connected shed light on their
+function. Much like artificial neural networks running on silicon hardware,
+neural networks in the brain use hierarchical layers that separate raw data
+inputs (sensory signals, in the human case) and outputs (for humans,
+behavior). This structure allows progressive levels of abstraction,
+culminating in the subtle forms of cognition that we recognize as human.
+At the bottom level (connected directly to sensory inputs), a module
+might serve to recognize a given visual stimulus as a curved shape. The
+other levels process the outputs of lower neocortical modules and add
+context and abstraction. Thus, progressively higher levels (farther from
+those connected to the senses) may recognize that curved shape as part of a
+letter, recognize that letter as part of a word, and connect that word to rich
+semantic meanings. At the top level are concepts that are far more abstract,
+such as the recognition that a statement is funny or ironic or sarcastic.
+Although the “height” of a neocortical level sets its level of abstraction
+with respect to a single set of signals propagating up from sensory inputs,
+this process is not one directional. The six main layers of the neocortex

@@ -1,0 +1,33 @@
+When medicine relied solely on painstaking laboratory experimentation
+and human doctors passing their expertise down to the next generation,
+innovation made plodding, linear progress. But AI can learn from more data
+than a human doctor ever could and can amass experience from billions of
+procedures instead of the thousands a human doctor can perform in a career.
+And since artificial intelligence benefits from exponential improvements to
+its underlying hardware, as AI plays an ever greater role in medicine, health
+care will reap the exponential benefits as well. With these tools we’ve
+already begun finding answers to biochemical problems by digitally
+searching through every possible option and identifying solutions in hours
+rather than years.[2]
+Perhaps the most important class of problems at present is designing
+treatments for emerging viral threats. This challenge is like finding which
+key will open a given virus’s chemical lock—from a pile of keys that could
+fill a swimming pool. A human researcher using her own knowledge and
+cognitive skills might be able to identify a few dozen molecules with
+potential to treat the disease, but the actual number of possibly relevant
+molecules is generally in the trillions.[3] When these are sifted through,
+most will obviously be inappropriate and won’t warrant full simulation, but
+billions of possibilities may warrant a more robust computational
+examination. At the other extreme, the space of physically possible
+potential drug molecules has been estimated to contain some one million
+billion billion billion billion billion billion possibilities![4] However one
+frames the exact number, AI now lets scientists sort through that gigantic
+pile to focus on those keys most likely to fit for a given virus.
+Think of the advantages of this kind of exhaustive search. In our current
+paradigm, once we have a potentially feasible disease-fighting agent, we
+can organize a few dozen or a few hundred human subjects and then test
+them in clinical trials over the course of months or years at a cost of tens or
+hundreds of millions of dollars. Very often this first option is not an ideal
+treatment: it requires exploration of alternatives, which will also take a few
+years to test. Not much further progress can be made until those results are
+available. The US regulatory process involves three main phases of clinical

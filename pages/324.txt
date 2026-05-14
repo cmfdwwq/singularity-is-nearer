@@ -1,0 +1,30 @@
+Price source: “Intellec 8,” Centre for Computing History, accessed November 10, 2021,
+http://www.computinghistory.org.uk/det/3366/intellec-8.
+Performance source: Intel, Intellec 8 Reference Manual, rev. 1 (Santa Clara, CA: Intel, 1974),
+xxxxiii, https://archive.org/details/bitsavers_intelMCS8InceManualRev1Jun74_14022374.
+1975  ALTAIR 8800
+Real price: $3,481.85
+Computations per second: 500,000
+Computations/second/dollar: 144
+Price source: “MITS Altair 8800: Price List,” CTI Data Systems, July 1, 1975,
+http://vtda.org/docs/computing/DataSystems/MITS_Altair8800_PriceList01Jul75.pdf.
+Performance source: MITS, Altair 8800 Operator’s Manual (Albuquerque, NM: MITS, 1975), 21,
+90, http://www.classiccmp.org/dunfield/altair/d/88opman.pdf.
+1984  APPLE MACINTOSH
+Real price: $7,243.62
+Computations per second: 1,600,000
+Computations/second/dollar: 221
+Price source: Regis McKenna Public Relations, “Apple Introduces Macintosh Advanced Personal
+Computer,” press release, January 24, 1984,
+https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html.
+Performance source: Motorola, Motorola Semiconductor Master Selection Guide, rev. 10 (Chicago:
+Motorola, 1996), 2.2-2,
+http://www.bitsavers.org/components/motorola/_catalogs/1996_Motorola_Master_Selection_Guide.p
+df.
+1986  COMPAQ DESKPRO 386 (16 MHZ)
+Real price: $17,886.96
+Computations per second: 4,000,000
+Computations/second/dollar: 224
+Price source: Peter H. Lewis, “Compaq’s Gamble on an Advanced Chip Pays Off,” New York Times,
+September 20, 1987, https://www.nytimes.com/1987/09/20/business/the-executive-computer-
+compaq-s-gamble-on-an-advanced-chip-pays-off.html.

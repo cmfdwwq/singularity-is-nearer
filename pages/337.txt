@@ -1,0 +1,75 @@
+CHAPTER 2: REINVENTING INTELLIGENCE
+1. Alan M. Turing, “Computing Machinery and Intelligence,” Mind 59, no. 236 (October 1,
+1950): 435, https://doi.org/10.1093/mind/LIX.236.433.
+BACK TO NOTE REFERENCE 1
+2. Alex Shashkevich, “Stanford Researcher Examines Earliest Concepts of Artificial Intelligence,
+Robots 
+in 
+Ancient 
+Myths,” 
+Stanford 
+News, 
+February 
+28, 
+2019,
+https://news.stanford.edu/2019/02/28/ancient-myths-reveal-early-fantasies-artificial-life.
+BACK TO NOTE REFERENCE 2
+3. John McCarthy et al., “A Proposal for the Dartmouth Summer Research Project on Artificial
+Intelligence,” 
+conference 
+proposal, 
+August 
+31, 
+1955, 
+http://www-
+formal.stanford.edu/jmc/history/dartmouth/dartmouth.html.
+BACK TO NOTE REFERENCE 3
+4. McCarthy et al., “Proposal for the Dartmouth Summer Research Project.”
+BACK TO NOTE REFERENCE 4
+5. Martin Childs, “John McCarthy: Computer Scientist Known as the Father of AI,” The
+Independent, 
+November 
+1, 
+2011, 
+https://www.independent.co.uk/news/obituaries/john-
+mccarthy-computer-scientist-known-as-the-father-of-ai-6255307.html; Nello Christianini, “The
+Road to Artificial Intelligence: A Case of Data Over Theory,” New Scientist, October 26, 2016,
+https://institutions.newscientist.com/article/mg23230971-200-the-irresistible-rise-of-artificial-
+intelligence.
+BACK TO NOTE REFERENCE 5
+6. James Vincent, “Tencent Says There Are Only 300,000 AI Engineers Worldwide, but Millions
+Are 
+Needed,” 
+The 
+Verge, 
+December 
+5, 
+2017,
+https://www.theverge.com/2017/12/5/16737224/global-ai-talent-shortfall-tencent-report.
+BACK TO NOTE REFERENCE 6
+7. Jean-Francois Gagne, Grace Kiser, and Yoan Mantha, Global AI Talent Report 2019, Element
+AI, April 2019, https://jfgagne.ai/talent-2019 [inactive].
+BACK TO NOTE REFERENCE 7
+8. Daniel Zhang et al., The AI Index 2022 Annual Report, AI Index Steering Committee, Stanford
+Institute 
+for 
+Human-Centered 
+AI, 
+Stanford 
+University, 
+March 
+2022, 
+36,
+https://aiindex.stanford.edu/wp-content/uploads/2022/03/2022-AI-Index-Report_Master.pdf;
+Nestor Maslej et al., The AI Index 2023 Annual Report, AI Index Steering Committee, Stanford
+Institute 
+for 
+Human-Centered 
+AI, 
+Stanford 
+University, 
+April 
+2023, 
+24,
+https://aiindex.stanford.edu/wp-content/uploads/2023/04/HAI_AI-Index-Report_2023.pdf.
+BACK TO NOTE REFERENCE 8

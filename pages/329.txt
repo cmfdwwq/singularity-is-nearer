@@ -1,0 +1,33 @@
+Price source: “Intel Xeon 2.4 GHz Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20150502024039/http://www.cpu-world.com:80/CPUs/Xeon/Intel-
+Xeon%202.4%20GHz%20-%20RK80532KE056512%20(BX80532KE2400D%20-
+%20BX80532KE2400DU).html.
+Performance source: Jack J. Dongarra, “Performance of Various Computers Using Standard Linear
+Equations Software,” technical report CS-89-85, University of Tennessee, Knoxville, February 5,
+2013, 7–29, http://www.icl.utk.edu/files/publications/2013/icl-utk-625-2013.pdf. The Dongarra
+(2013) data is used here instead of the Longbottom (2017) data because by very roughly 2002,
+MFLOPS ratings had become the dominant performance standard and that data is more consistent
+and commensurable with subsequent machines’ ratings. Most data drawn from Dongarra uses the
+“TPP Best Effort” metric, which is most commensurable with performance data from early
+computers. Because TPP Best Effort data is not available for this CPU, it is approximated here using
+the average ratio of TPP Best Effort MFLOPS to “LINPACK Benchmark” MFLOPS in the dataset.
+For the fifteen other single-core, non-EM64T Xeon-powered computers tested by Dongarra, TPP
+Best Effort value is on average 2.559 times that of the LINPACK Benchmark value. Additionally, the
+data is averaged across results for this CPU from two different OS/compiler combinations.
+2004  PENTIUM 4 (3.0 GHZ)
+Real price: $348.12
+Computations per second: 3,181,000,000
+Computations/second/dollar: 9,137,738
+Price source: “Intel Pentium 4 3 GHz Specifications,” CPU-World, accessed November 10, 2021,
+https://web.archive.org/web/20171005171131/http://www.cpu-world.com/CPUs/Pentium_4/Intel-
+Pentium%204%203.0%20GHz%20-%20RK80546PG0801M%20(BX80546PG3000E).html.
+Performance source: Jack J. Dongarra, “Performance of Various Computers Using Standard Linear
+Equations Software,” technical report CS-89-85, University of Tennessee, Knoxville, February 5,
+2013, 10, http://www.icl.utk.edu/files/publications/2013/icl-utk-625-2013.pdf. The Dongarra (2013)
+data is used here instead of the Longbottom (2017) data because starting with the Pentium 4,
+MFLOPS ratings became the dominant performance standard and that data is more consistent and
+commensurable with subsequent machines’ ratings.
+2005  PENTIUM 4 662 (3.6 GHZ)
+Real price: $619.36
+Computations per second: 7,200,000,000
+Computations/second/dollar: 11,624,919

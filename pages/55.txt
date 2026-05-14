@@ -1,0 +1,33 @@
+the translation program is a formal system that “does not explain
+understanding any more than a cookbook explains a meal.” This metaphor
+had never appeared anywhere before but rather appears to be a new
+adaptation of philosopher David Chalmers’s metaphor that a recipe does not
+fully explain the properties of a cake. This is precisely the sort of
+analogizing that helped Darwin discover evolution.
+Another capability unlocked by GPT-3 was stylistic creativity. Because
+the model had enough parameters to deeply digest a staggeringly large
+dataset, it was familiar with virtually every kind of human writing. Users
+could prompt it to answer questions about any given subject in a huge
+variety of styles—from scientific writing to children’s books, poetry, or
+sitcom scripts. It could even imitate specific writers, living or dead. When
+computer programmer Mckay Wrigley asked GPT-3 to answer “How do we
+become more creative?” in the style of pop psychologist Scott Barry
+Kaufman, it gave a novel answer that the real Kaufman acknowledged
+“definitely sounds like something I would say.”[102]
+In 2021 Google introduced LaMDA, which was optimized to focus on
+lifelike open-ended conversation.[103] If you told LaMDA to answer
+questions in character as a Weddell seal, for example, it would give
+coherent, playful answers from a seal’s perspective—telling a would-be
+hunter, “Haha good luck. Hope you don’t freeze before you take a shot at
+one of us!”[104] This demonstrated the kind of contextual knowledge that
+had long eluded AI.
+Another startling advance in 2021 was multimodality. Previous AI
+systems had generally been limited to inputting and outputting one kind of
+data—some AI focused on recognizing images, other systems analyzed
+audio, and LLMs conversed in natural language. The next step was
+connecting multiple forms of data in a single model. So OpenAI introduced
+DALL-E (a pun on surrealist painter Salvador Dalí and the Pixar movie
+WALL-E),[105] a transformer trained to understand the relationship between
+words and images. From this it could create illustrations of totally novel
+concepts (e.g., “an armchair in the shape of an avocado”) based on text
+descriptions alone. In 2022 came its successor, DALL-E 2,[106] along with

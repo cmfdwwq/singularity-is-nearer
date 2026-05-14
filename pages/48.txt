@@ -1,0 +1,33 @@
+The first of these breakthroughs to signal the radically transformative
+potential of deep learning was AI’s mastery of the board game Go. Because
+Go has a vastly larger number of possible moves than chess, and it is harder
+to judge whether any given move is a good one, the AI approaches that had
+worked to beat human chess grandmasters were making almost no progress
+on Go. Even optimistic experts judged that the problem wouldn’t be
+cracked until the 2020s at best. (As of 2012, for example, leading AI
+futurist Nick Bostrom speculated that Go would not be mastered by
+artificial intelligence until about 2022.)[77] But then, in 2015–16, Alphabet
+subsidiary DeepMind created AlphaGo, which used a “deep reinforcement
+learning” method in which a large neural net processed its own games and
+learned from its successes and failures.[78] It started with a huge number of
+recorded human Go moves and then played itself many times until the
+version AlphaGo Master was able to beat the world human Go champion,
+Ke Jie.[79]
+A more significant development occurred a few months later with
+AlphaGo Zero. When IBM beat world chess champion Garry Kasparov
+with Deep Blue in 1997, the supercomputer was filled with all the know-
+how its programmers could gather from human chess experts.[80] It was not
+useful for anything else; it was a chess-playing machine. By contrast,
+AlphaGo Zero was not given any human information about Go except for
+the rules of the game, and after about three days of playing against itself, it
+evolved from making random moves to easily defeating its previous
+human-trained incarnation, AlphaGo, by 100 games to 0.[81] (In 2016,
+AlphaGo had beaten Lee Sedol, who at the time ranked second in
+international Go titles, in four out of five games.) AlphaGo Zero used a new
+form of reinforcement learning in which the program became its own
+instructor. It took AlphaGo Zero just twenty-one days to reach the level of
+AlphaGo Master, the version that defeated sixty top professionals online
+and the world champion Ke Jie in three out of three games in 2017.[82] After
+forty days, AlphaGo Zero surpassed all other versions of AlphaGo and
+became the best Go player in human or computer form.[83] It achieved this
+with no encoded knowledge of human play and no human intervention.

@@ -1,0 +1,60 @@
+August 25, 2022, https://venturebeat.com/ai/openai-is-reducing-the-price-of-the-gpt-3-api-
+heres-why-it-matters; OpenAI, “Introducing ChatGPT and Whisper APIs,” OpenAI, March 1,
+2023, https://openai.com/blog/introducing-chatgpt-and-whisper-apis; OpenAI, “What Are
+Tokens 
+and 
+How 
+to 
+Count 
+Them?,” 
+OpenAI, 
+accessed 
+April 
+30, 
+2023,
+https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them.
+BACK TO NOTE REFERENCE 129
+130. Stephen Nellis, “Nvidia Shows New Research on Using AI to Improve Chip Designs,” Reuters,
+March 27, 2023, https://www.reuters.com/technology/nvidia-shows-new-research-using-ai-
+improve-chip-designs-2023-03-28.
+BACK TO NOTE REFERENCE 130
+131. Blaise Aguera y Arcas, “Do Large Language Models Understand Us?,” Medium, December 16,
+2021, https://medium.com/@blaisea/do-large-language-models-understand-us-6f881d6d8e75.
+BACK TO NOTE REFERENCE 131
+132. With better algorithms, the amount of training compute needed to achieve a given level of
+performance decreases. A growing body of research suggests that for many applications,
+algorithmic progress is roughly as important as hardware progress. According to a 2022 study,
+better algorithms halved compute requirements for a given level of performance every nine
+months from 2012–2021. See Ege Erdil and Tamay Besiroglu, “Algorithmic Progress in
+Computer 
+Vision,” 
+arXiv:2212.05153v4 
+[cs.CV] 
+August 
+24, 
+2023,
+https://arxiv.org/pdf/2212.05153.pdf; Katja Grace, Algorithmic Progress in Six Domains,
+Machine Intelligence Research Institute technical report 2013-3, December 9, 2013,
+https://intelligence.org/files/AlgorithmicProgress.pdf.
+BACK TO NOTE REFERENCE 132
+133. Anderljung et al., “Compute Funds and Pre-Trained Models.”
+BACK TO NOTE REFERENCE 133
+134. Sevilla et al., “Compute Trends Across Three Eras of Machine Learning”; see the appendix for
+the sources used for all the cost-of-computation calculations in this book.
+BACK TO NOTE REFERENCE 134
+135. Anderljung et al., “Compute Funds and Pre-Trained Models”; Sevilla et al., “Compute Trends
+Across Three Eras of Machine Learning”; Amodei and Hernandez, “AI and Compute.”
+BACK TO NOTE REFERENCE 135
+136. “Dallas Fed Energy Survey,” Federal Reserve Bank of Dallas, March 27, 2019,
+https://www.dallasfed.org/research/surveys/des/2019/1901.aspx#tab-questions.
+BACK TO NOTE REFERENCE 136
+137. For a clear and accessible overview of big data, see Rebecca Tickle, “What Is Big Data?,”
+Computerphile, 
+YouTube 
+video, 
+May 
+15, 
+2019, 
+https://www.youtube.com/watch?
+v=H4bf_uuMC-g.
+BACK TO NOTE REFERENCE 137

@@ -1,0 +1,60 @@
+road-but-not-offline--simulation27; Kris Holt, “Waymo’s Autonomous Vehicles Have Clocked
+20 
+Million 
+Miles 
+on 
+Public 
+Roads,” 
+Engadget, 
+August 
+19, 
+2021,
+https://www.engadget.com/waymo-autonomous-vehicles-update-san-francisco-
+193934150.html.
+BACK TO NOTE REFERENCE 5
+6. Technically, “deep” neural networks may have as few as three layers, but advances in
+computing power over the past decade have made much deeper networks practical. A key
+element of AlphaGo was a thirteen-layer neural network, which it used in 2015–16 to surpass
+the best human Go players. In order for this network to be useful, it needed massive amounts of
+data, so researchers trained it by simulating up to 1,000 games per second per computer
+processing unit. In 2017, AlphaGo Zero simulated about 29 million games with a 79-layer
+network, and beat the original AlphaGo 100 games to 0. Some AI projects now use neural
+networks with more than 100 layers. More layers doesn’t necessarily translate to more
+intelligence, but it’s useful to think of layers as adding subtlety and abstraction. If a subject is
+complex enough and you have enough data, a network with more layers can often discover
+hidden patterns that a shallower network would miss. This is a very important idea in AI more
+broadly, and a central reason why so many fields like health care and materials science are
+starting to turn into information technologies. Namely, as computation becomes cheaper, it
+becomes practical to use deeper neural networks. As data collection and storage becomes
+cheaper, it becomes practical to feed those deep networks enough data to harness their potential
+in more areas. And as deep learning is applied more broadly, those fields benefit from
+exponentially increasing intelligence. See “AlphaGo,” Google DeepMind, accessed January 30,
+2023, https://deepmind.com/research/case-studies/alphago-the-story-so-far; “AlphaGo Zero:
+Starting 
+from 
+Scratch,” 
+Google 
+DeepMind, 
+October 
+18, 
+2017,
+https://deepmind.com/blog/article/alphago-zero-starting-scratch; Tom Simonite, “This More
+Powerful Version of AlphaGo Learns On Its Own,” Wired, October 18, 2017,
+https://www.wired.com/story/this-more-powerful-version-of-alphago-learns-on-its-own; David
+Silver et al., “Mastering the Game of Go with Deep Neural Networks and Tree Search,” Nature
+529, no. 7587 (January 27, 2016): 484–89, https://doi.org/10.1038/nature16961; Christof Koch,
+“How the Computer Beat the Go Master,” Scientific American, March 19, 2016,
+https://www.scientificamerican.com/article/how-the-computer-beat-the-go-master; 
+Josh
+Patterson and Adam Gibson, Deep Learning: A Practitioner’s Approach (Sebastopol, CA:
+O’Reilly, 2017), 6–8, https://books.google.com/books?id=qrcuDwAAQBAJ; Thomas Anthony,
+Zheng Tian, and David Barber, “Thinking Fast and Slow with Deep Learning and Tree Search,”
+31st Conference on Neural Information Processing Systems (NIPS 2017), revised December 3,
+2017, https://arxiv.org/pdf/1705.08439.pdf; Kaiming He et al., “Deep Residual Learning for
+Image Recognition,” 2016 IEEE Conference on Computer Vision and Pattern Recognition,
+December 10, 2015, https://arxiv.org/pdf/1512.03385.pdf.
+BACK TO NOTE REFERENCE 6
+7. Holt, “Waymo’s Autonomous Vehicles Have Clocked 20 Million Miles on Public Roads.”
+BACK TO NOTE REFERENCE 7
+8. In 2021, the employed labor force in the US was around 155 million people. Of these, an
+estimated 3.49 million were truck drivers of all types, and another 832,600 were passenger

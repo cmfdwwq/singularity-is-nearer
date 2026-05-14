@@ -1,0 +1,13 @@
+DIAGRAM OF SIMPLE NEURAL NET
+Here is the basic schema for a neural net algorithm. Many
+variations are possible, and the designer of the system needs to
+provide certain critical parameters and methods (detailed below).
+Creating a neural net solution to a problem involves the following
+steps:
+Define the input.
+Define the topology of the neural net (i.e., the layers of neurons and the connections
+between the neurons).
+Train the neural net on examples of the problem.
+Run the trained neural net to solve new examples of the problem.
+Take your neural net company public.
+These steps (except for the last one) are detailed below:

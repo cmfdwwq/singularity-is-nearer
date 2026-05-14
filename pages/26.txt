@@ -1,0 +1,33 @@
+would rear their heads in other situations. There seemed to be a limit on
+intricacy that made the overall range of real-world problems that could be
+addressed very narrow.
+One way of looking at the complexity of rule-based systems is as a set of
+possible failure points. Mathematically, a group of n things has 2n–1 subsets
+(not counting the empty set). Thus, if an AI uses a rule set with only one
+rule, there is only one failure point: Does that rule work correctly on its own
+or not? If there are two rules, there are three failure points: each rule on its
+own, and interactions in which those two rules are combined. This grows
+exponentially. Five rules means 31 potential failure points, 10 rules means
+1,023, 100 rules means more than one thousand billion billion billion, and
+1,000 rules means over a googol googol googols! Thus, the more rules you
+have already, the more each new rule adds to the number of possible
+subsets. Even if only an extremely minuscule fraction of possible rule
+combinations introduce a new problem, there comes a point (where exactly
+this point lies varies from one situation to another) where adding one new
+rule to fix a problem is likely to cause more than one additional problem.
+This is the complexity ceiling.
+Probably the longest-running expert system project is Cyc (from the
+word “encyclopedic”), created by Douglas Lenat and his colleagues at
+Cycorp.[23] Initiated in 1984, Cyc has the goal of encoding all of
+“commonsense knowledge”—broadly known facts like A dropped egg will
+break or A child running through the kitchen with muddy shoes will annoy
+his parents. These millions of small ideas are not clearly written down in
+any one place. They are unspoken assumptions underlying human behavior
+and reasoning that are necessary for understanding what the average person
+knows in a variety of domains. Yet because the Cyc system also represents
+this knowledge with symbolic rules, it, too, has to face the complexity
+ceiling.
+Back in the 1960s, as Minsky advised me on the pros and cons of the
+symbolic approach, I began to see the added value of the connectionist one.
+This entails networks of nodes that create intelligence through their
+structure rather than through their content. Instead of using smart rules, they

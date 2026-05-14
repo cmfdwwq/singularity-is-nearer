@@ -1,0 +1,15 @@
+Chart by Anderljung et al., based on 2022 data from Sevilla et al., building on
+previous 2018 research on AI and compute by Amodei and Hernandez of
+OpenAI.[135]
+The resulting growth in total spending on training reflects the ballooning
+scope of useful data. It has only been in the past few years that we can
+affirmatively state the following: any kind of skill that generates clear
+enough performance feedback data can be turned into a deep-learning
+model that propels AI beyond all humans’ abilities.
+Human skills vary widely in the accessibility of their training data.
+Some skills are both easy to assess in quantitative terms and easy to gather
+all the relevant data on. For example, in playing chess, there are clear
+outcomes of win, loss, or draw, and Elo ratings that provide a quantitative
+measure of an opponent’s strength. And chess data is easy to gather because
+games involve no ambiguity and can be represented as a mathematical
+sequence of moves. Other skills are easy to quantify in principle, but data

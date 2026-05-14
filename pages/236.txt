@@ -1,0 +1,33 @@
+of expensive metal parts and many hours of skilled labor. This is the
+concept of marginal cost.[93] Classical economic theory says that prices will
+tend toward goods’ average marginal cost—because businesses can’t afford
+to sell at a loss, but competitive pressure forces them to sell as cheaply as
+they can. Further, since more useful and powerful products have
+traditionally cost more to produce, there was historically a strong
+relationship between a product’s quality and its price reflected in GDP.
+Yet many information technologies have become vastly more useful
+while prices have stayed more or less constant. A roughly $900 (2023
+inflation-adjusted) computer chip in 1999 could perform more than 800,000
+computations per second per dollar.[94] By early 2023 a $900 chip could do
+nearly 58 billion computations per second per dollar.[95]
+So the problem is that GDP naturally counts today’s $900 chip as
+equivalent to one produced over two decades ago, even though the current
+one is more than 72,000 times more powerful for the same price. Thus,
+nominal wealth and income increases over the past few decades do not
+properly reflect the massive lifestyle advantages enabled by new
+technology. This distorts the interpretation of economic data and creates
+misleading perceptions, such as apparently slow or even stagnant wage
+growth. Even if your nominal wages stayed flat over the past two decades,
+you can now buy many thousands of times more computing power with
+them.[96] Government agencies have made some efforts to take improving
+performance into account for some economic statistics,[97] but these still
+massively underestimate the true price-performance gains.
+This dynamic is even stronger for digital goods, which can be produced
+almost for free. Once Amazon has formatted an e-book for sale, selling new
+copies of it doesn’t take any additional paper, ink, or labor—so it sells for a
+nearly infinite multiple of its marginal cost. As a result, the close
+relationship between marginal cost, price, and consumers’ willingness to
+pay has been weakened. In the case of services whose marginal cost is low
+enough that they can be free to consumers altogether, that relationship
+breaks down completely. Once Google has designed its search algorithms
+and built its server farms, providing a user with one additional search costs

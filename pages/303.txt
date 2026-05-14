@@ -1,0 +1,32 @@
+ARTIFICIAL INTELLIGENCE
+With biotechnology risks, we can still be subject to a pandemic such as
+COVID-19, which caused nearly seven million deaths in the world through
+2023,[55] but we are quickly developing the means to rapidly sequence a
+new virus and develop medicines to avert civilization-threatening
+catastrophe. With nanotechnology, while gray goo isn’t yet a threat, we do
+already have an overall strategy that should provide defense against even
+the ultimate two-phase attack. But superintelligent AI entails a
+fundamentally different kind of peril—in fact, the primary peril. If AI is
+smarter than its human creators, it could potentially find a way around any
+precautionary measures that have been put in place. There is no general
+strategy that can definitively overcome that.
+There are three broad categories of peril from superintelligent AI, and
+with focused research on each, we can at least mitigate the risk. Misuse
+encompasses cases where the AI functions as its human operators intend,
+but those operators deploy it to deliberately cause harm to others.[56] For
+example, terrorists might use an AI’s biochemistry abilities to design a new
+virus that causes a deadly pandemic.
+Next is outer misalignment, which refers to cases where there’s a
+mismatch between the programmers’ actual intentions and the goals they
+teach the AI in hopes of achieving them.[57] This is the classic problem
+depicted in stories about genies—it’s hard to specify exactly what you want
+to someone who takes your commands literally. Imagine programmers
+intending to cure cancer, so they instruct the AI to design a virus that kills
+all cells with a certain oncogenic DNA mutation. The AI does this
+successfully, but the programmers didn’t realize that this mutation is also
+present in many healthy cells, so the virus kills the patients who receive it.
+Finally, inner misalignment occurs when the methods the AI learns to
+achieve its goal produce undesirable behavior, at least in some cases.[58] For
+example, training an AI to identify genetic changes unique to cancerous
+cells might reveal a spurious pattern that works on the sample data but not
+when deployed in the real world. Perhaps cancerous cells in the training

@@ -1,0 +1,41 @@
+Where multiple retail prices for a given machine are attested in a certain year, the lowest open-
+market prices are preferred here, in order to reflect the best price-performance available in that year.
+One point of moderate incommensurability is that prior to the mid-1990s, almost all computing was
+done through discrete computers with limited upgradability. As such, unit prices inevitably included
+components other than the processor itself, such as the hard drive and display. By contrast, it is now
+common for chips to be sold separately, and it is feasible for retail users to connect several or many
+CPUs/GPUs together for more performance-intensive tasks. As a result, assessing chip prices is now
+a better guide to overall computing price-performance than including components that are not
+integral to computation—even though this modestly exaggerates the price-performance improvement
+during the 1990s.
+Pricing for Google Cloud TPU v4-4096 is very loosely approximated on the basis of 4,000 rental
+hours, in order to be roughly commensurable with the rest of the dataset, which since the 1950s has
+exclusively consisted of equipment available for purchase. This dramatically underestimates price-
+performance for small machine-learning projects, where brief access to enormous amounts of
+computing power is useful but the capital costs of purchasing that computing power would be totally
+prohibitive. This is a major and underappreciated effect of the cloud computing revolution.
+Prices cited here are construction price, retail purchase price, or rental price, as applicable. Other
+separate costs, such as delivery and installation, electricity, maintenance, operator labor, taxes, and
+depreciation, are excluded. That is because those costs are highly variable among users and cannot be
+effectively averaged for a given machine. Based on available evidence, though, these factors would
+not greatly change the overall analysis—and, to the extent that they would, would likely serve to
+drive down price-performance of older, more logistics-intensive machines and therefore increase the
+apparent rate of progress across the graph (see this page, “Price-Performance of Computation, 1939–
+2023”). Thus, omitting these costs is the more analytically conservative choice.
+PERFORMANCE DATA METHODOLOGY
+“Computations per second” is a synthetic metric derived from splicing together several datasets
+across eighty-four years. Because the computational capabilities of these machines have not only
+improved quantitatively but also qualitatively changed over time, it is impossible to devise a
+rigorously commensurable metric for comparing their performance across the entire period in
+question. Put another way, even given unlimited time, the 1939 Z2 computer could not do everything
+a 2023 Tensor Processing Unit does in a fraction of a second—they are simply not commensurable.
+As such, any attempts to convert all performance statistics in this dataset into a fully
+commensurable metric would be misleading. For example, while Anders Sandberg and Nick Bostrom
+(2008) estimated the equivalence between millions of instructions per second (MIPS) and millions of
+floating-point operations per second (MFLOPS), they do not scale linearly, making this an
+inappropriate method to use in a dataset with a performance range as large as this one. Artificially
+converting recent computers’ FLOPS ratings to IPS would exaggerate the actual performance
+capabilities of newer machines, while rating old computers in FLOPS would misleadingly underrate
+them.
+Likewise, the information-theoretic approaches favored by Hans Moravec (1988) and William
+Nordhaus (2001)—while useful—do not capture the qualitative evolution of computing performance

@@ -1,0 +1,58 @@
+25. For an excellent overview of mechanistic interpretability by researcher Neel Nanda, see Future
+of Life Institute, “Neel Nanda on What Is Going On Inside Neural Networks.”
+BACK TO NOTE REFERENCE 25
+26. For more on techniques for machine learning with imperfect training data, see Xander
+Steenbrugge, “An Introduction to Reinforcement Learning,” Arxiv Insights, YouTube video,
+April 2, 2018, https://www.youtube.com/watch?v=JgvyzIkgxF0; Alan Joseph Bekker and Jacob
+Goldberger, “Training Deep Neural-Networks Based on Unreliable Labels,” 2016 IEEE
+International Conference on Acoustics, Speech and Signal Processing (Shanghai, 2016), 2682–
+86, https://doi.org/10.1109/ICASSP.2016.7472164; Nagarajan Natarajan et al., “Learning with
+Noisy Labels,” Advances in Neural Information Processing Systems 26 (2013),
+https://papers.nips.cc/paper/5073-learning-with-noisy-labels; David Rolnick et al., “Deep
+Learning Is Robust to Massive Label Noise,” arXiv:1705.10694v3 [cs.LG], February 26, 2018,
+https://arxiv.org/pdf/1705.10694.pdf.
+BACK TO NOTE REFERENCE 26
+27. For further information on the Perceptron, its limitations, and a more detailed explanation of
+how certain neural networks can overcome them, see Marvin L. Minsky and Seymour A.
+Papert, Perceptrons: An Introduction to Computational Geometry (Cambridge, MA: MIT Press,
+1990; reissue of 1988 expanded edition); Melanie Lefkowitz, “Professor’s Perceptron Paved
+the Way for AI—60 Years Too Soon,” Cornell Chronicle, September 25, 2019,
+https://news.cornell.edu/stories/2019/09/professors-perceptron-paved-way-ai-60-years-too-
+soon; John Durkin, “Tools and Applications,” in Expert Systems: The Technology of Knowledge
+Management and Decision Making for the 21st Century, ed. Cornelius T. Leondes (San Diego:
+Academic Press, 2002), 45, https://books.google.co.uk/books?id=5kSamKhS560C; “Marvin
+Minsky: The Problem with Perceptrons (121/151),” Web of Stories—Life Stories of
+Remarkable People, YouTube video, October 17, 2016, https://www.youtube.com/watch?
+v=QW_srPO-LrI; Heinz Mühlenbein, “Limitations of Multi-Layer Perceptron Networks: Steps
+Towards Genetic Neural Networks,” Parallel Computing 14, no. 3 (August 1990): 249–60,
+https://doi.org/10.1016/0167-8191(90)90079-O; Aniruddha Karajgi, “How Neural Networks
+Solve 
+the 
+XOR 
+Problem,” 
+Towards 
+Data 
+Science, 
+November 
+4, 
+2020,
+https://towardsdatascience.com/how-neural-networks-solve-the-xor-problem-59763136bdd7.
+BACK TO NOTE REFERENCE 27
+28. See the appendix for the sources used for all the cost-of-computation calculations in this book.
+BACK TO NOTE REFERENCE 28
+29. Tim Fryer, “Da Vinci Drawings Brought to Life,” Engineering & Technology 14, no. 5 (May
+21, 2019): 18, https://eandt.theiet.org/content/articles/2019/05/da-vinci-drawings-brought-to-
+life.
+BACK TO NOTE REFERENCE 29
+30. For a more detailed timeline of life on earth and a further look at the underlying science, see
+Michael Marshall, “Timeline: The Evolution of Life,” New Scientist, July 14, 2009,
+https://www.newscientist.com/article/dn17453; Dyani Lewis, “Where Did We Come From? A
+Primer 
+on 
+Early 
+Human 
+Evolution,” 
+Cosmos, 
+June 
+9, 
+2016,

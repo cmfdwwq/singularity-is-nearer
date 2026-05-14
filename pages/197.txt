@@ -1,0 +1,33 @@
+or months later, depending on the circumstances) when people need to use
+that power.
+Fortunately, we are starting to make exponential gains in the price
+efficiency and quantity of energy storage as well. Note that these are not
+fundamental, persistent exponential trends like the law of accelerating
+returns, as improvement and expansion of energy storage is not dominated
+by the creation of feedback loops. But energy storage price efficiency and
+total use are sharply increasing as a consequence of soaring renewables
+usage—which, in the case of photovoltaics especially, does benefit
+indirectly from the LOAR via the role of information technology in
+unlocking new advances in materials science. As investment pours into
+renewables and the cost of renewables falls, this is pulling resources and
+innovation efforts into storage, because energy storage is so important to the
+ability of renewables to compete with fossil fuels for the lion’s share of
+electricity generation. Continuing exponential gains will also be enabled by
+convergent advances in materials science, robotic manufacturing, efficient
+shipping, and energy transmission. The implication is that solar will
+dominate sometime during the 2030s.
+Many approaches now being developed appear promising, but it is not
+yet clear which will prove most effective at the huge scale we’ll need. Since
+electricity itself cannot be effectively stored, it needs to be converted into
+other kinds of energy until it’s needed. Options include transforming it into
+heat energy with molten salts, into gravitational potential energy in water
+pumped into an elevated reservoir, into rotational energy in a fast-spinning
+flywheel, or into chemical energy in hydrogen that is produced with
+electricity and then burned cleanly on demand.[236]
+And while most batteries aren’t suitable for utility-scale storage,
+advanced batteries using lithium ions and several other chemistries are now
+rapidly increasing in cost-effectiveness. For example, between 2012 and
+2020, lithium-ion storage costs fell roughly 80 percent per megawatt-hour
+and are projected to continue declining.[237] As these costs continue to
+decline with new innovations, renewables can supplant fossil fuels as the
+backbone of the grid.[238]

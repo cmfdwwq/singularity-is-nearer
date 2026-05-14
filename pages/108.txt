@@ -1,0 +1,33 @@
+technological progress faces a challenge my friend Hans Moravec identified
+several decades ago, now called Moravec’s paradox.[84] In short, mental
+tasks that seem hard to humans—like square-rooting large numbers and
+remembering large amounts of information—are comparatively easy for
+computers. Conversely, mental tasks that are effortless to humans—like
+recognizing a face or keeping one’s balance while walking—are much more
+difficult for AI. The likely reason is that these latter functions have evolved
+over tens or hundreds of millions of years and run in the backgrounds of our
+brains, whereas “higher” cognition is powered by the neocortex, which is
+the center of our consciousness and which didn’t reach its roughly modern
+form until several hundred thousand years ago.[85]
+As AI has grown exponentially more powerful in the past several years,
+though, it has made amazing progress against Moravec’s paradox. In 2000,
+Honda’s ASIMO humanoid robot wowed experts by gingerly walking
+across a flat surface without falling over.[86] By 2020, Boston Dynamics’
+Atlas robot could run, jump, and tumble across an obstacle course with
+greater agility than most humans.[87] Social robots like Sophia and Little
+Sophia, by Hanson Robotics, and Ameca, by Engineered Arts, can
+demonstrate emotion on human-looking faces.[88] Their capabilities have
+sometimes been exaggerated in headlines, but they nonetheless show the
+trajectory of progress.
+As technology advances, a replicant (as well as those of us who have not
+died) will have a variety of bodies and types of bodies to choose from.
+Eventually replicants may even be housed in cybernetically augmented
+biological bodies grown from the DNA of the original person (assuming it
+can be found). And once nanotechnology allows molecular-scale
+engineering, we’ll be able to create vastly more advanced artificial bodies
+than what biology allows. By that point reanimated people will likely
+transcend the uncanny valley, at least for many of those who interact with
+them.
+Yet such replicants will raise very deep philosophical questions for
+society. How you answer them may depend on your metaphysical beliefs
+about ideas like souls, consciousness, and identity. If a person reanimated

@@ -1,0 +1,28 @@
+THE PROBLEM INPUT
+The problem input to the neural net consists of a series of numbers.
+This input can be:
+in a visual pattern recognition system, a two-dimensional array of numbers
+representing the pixels of an image; or
+in an auditory (e.g., speech) recognition system, a two-dimensional array of numbers
+representing a sound, in which the first dimension represents parameters of the sound
+(e.g., frequency components) and the second dimension represents different points in
+time; or
+in an arbitrary pattern recognition system, an n-dimensional array of numbers
+representing the input pattern.
+DEFINING THE TOPOLOGY
+To set up the neural net, the architecture of each neuron consists of:
+multiple inputs in which each input is “connected” to either the output of another
+neuron or one of the input numbers; and
+generally, a single output, which is connected either to the input of another neuron
+(which is usually in a higher layer) or to the final output.
+SET UP THE FIRST LAYER OF NEURONS
+Create N0 neurons in the first layer. For each of these neurons, “connect” each of the
+multiple inputs of the neuron to “points” (i.e., numbers) in the problem input. These
+connections can be determined randomly or using an evolutionary algorithm (see
+below).
+Assign an initial “synaptic strength” to each connection created. These weights can
+start out all the same, can be assigned randomly, or can be determined in another way
+(see below).
+SET UP THE ADDITIONAL LAYERS OF NEURONS
+Set up a total of M layers of neurons. For each layer, set up the
+neurons in that layer.

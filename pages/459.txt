@@ -1,0 +1,40 @@
+52. Feynman, “There’s Plenty of Room at the Bottom,” 22–26, 30–36.
+BACK TO NOTE REFERENCE 52
+53. John von Neumann, Theory of Self-reproducing Automata (Urbana, IL: University of Illinois
+Press, 1966), https://archive.org/details/theoryofselfrepr00vonn_0/mode/2up; John G. Kemeny,
+“Man Viewed as a Machine,” Scientific American 192, no. 4 (April 1955): 58–67, in nearly
+complete 
+form 
+at
+https://dijkstrascry.com/sites/default/files/papers/JohnKemenyManViewedasaMachine.pdf
+[inactive].
+BACK TO NOTE REFERENCE 53
+54. Von Neumann, Theory of Self-reproducing Automata, 251–96, 377.
+BACK TO NOTE REFERENCE 54
+55. For Drexler’s original books, see K. Eric Drexler, Engines of Creation: The Coming Era of
+Nanotechnology (New York: Anchor Press/Doubleday, 1986); K. Eric Drexler, Nanosystems:
+Molecular Machinery, Manufacturing, and Computation (Hoboken, NJ: Wiley, 1992).
+BACK TO NOTE REFERENCE 55
+56. Drexler, Engines of Creation, 18–19, 105–8, 247.
+BACK TO NOTE REFERENCE 56
+57. Drexler, Nanosystems, 343–66.
+BACK TO NOTE REFERENCE 57
+58. Drexler, Nanosystems, 354–55.
+BACK TO NOTE REFERENCE 58
+59. Ralph C. Merkle, et al., “Mechanical Computing Systems Using Only Links and Rotary
+Joints,” Journal of Mechanisms and Robotics, Vol. 10, no. 6, article 061006, September 17,
+2018, arXiv:1801.03534v2 [cs.ET], March 25, 2019, https://arxiv.org/pdf/1801.03534.pdf.
+BACK TO NOTE REFERENCE 59
+60. The design by Merkle et al. for a “molecular mechanical logic gate” consists of 87,595 carbon
+atoms and 33,100 hydrogen atoms. It occupies a volume of about 27 nm x 32 nm x 7 nm, or
+6,048 cubic nanometers. This corresponds to about 1.65 x 1020 (165 quintillion) logic gates per
+liter of volume. At a designed operating frequency of 100 MHz, this suggests a maximum of
+1028 gate operations per second per liter of computing volume. Keep in mind that these are
+highly theoretical maximums excluding engineering limitations—it remains to be seen how
+close to these maximums nanoscale computers are actually able to get. See Merkle et al.,
+“Mechanical Computing Systems Using Only Links and Rotary Joints,” arXiv, 24–27; Drexler,
+Nanosystems, 370–71.
+BACK TO NOTE REFERENCE 60
+61. According to Merkle et al., each operation of the logic gate described above would expend on
+the order of 10-26 joules (an order of magnitude more than the 10-27 per single rotary joint).
+Thus, the 1028 operations per second in this hypothetical one-liter computer would expend on

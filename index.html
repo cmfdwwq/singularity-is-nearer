@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Singularity Is Nearer - 雷·库兹韦尔</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: "Georgia", "Times New Roman", "Noto Serif SC", serif;
+    background: #f5f0e8;
+    color: #2c2c2c;
+    line-height: 1.8;
+    font-size: 16px;
+}
+.header {
+    background: #2c1810;
+    color: #e8d5b7;
+    padding: 16px 0 14px;
+    text-align: center;
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+.header h1 { font-size: 22px; font-weight: normal; letter-spacing: 1px; }
+.header .sub { font-size: 13px; color: #c4a87c; margin-top: 2px; }
+.controls {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: #2c1810;
+    padding: 10px;
+    text-align: center;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.controls button {
+    background: #c4a87c;
+    border: none;
+    color: #2c1810;
+    padding: 6px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 3px;
+    min-width: 36px;
+}
+.controls button:hover { background: #d4b88c; }
+.controls button:disabled { opacity: 0.35; cursor: not-allowed; }
+.controls .info { color: #e8d5b7; font-size: 13px; }
+.controls input {
+    width: 50px; padding: 4px 6px;
+    border: 1px solid #c4a87c; border-radius: 3px;
+    background: #3d2a1a; color: #e8d5b7; font-size: 13px; text-align: center;
+}
+.content {
+    max-width: 760px;
+    margin: 72px auto 70px;
+    padding: 28px 36px;
+    background: #fffcf5;
+    min-height: 75vh;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.content p { margin-bottom: 10px; text-indent: 2em; }
+.content .no-indent { text-indent: 0; }
+.content h2 {
+    margin: 20px 0 10px; color: #2c1810;
+    font-size: 18px; text-align: center;
+    text-indent: 0;
+}
+.loading { text-align: center; padding: 80px 20px; color: #999; font-size: 16px; }
+.page-mark {
+    text-align: center; color: #aaa; font-size: 12px;
+    padding: 12px 0; margin-top: 20px;
+    border-top: 1px solid #eee;
+}
+.progress {
+    background: #3d2a1a; height: 3px;
+    position: fixed; top: 56px; left: 0; right: 0; z-index: 99;
+}
+.progress-bar {
+    height: 100%; background: #c4a87c; width: 0%;
+    transition: width 0.3s;
+}
+.toc-panel {
+    display: none;
+    position: fixed;
+    top: 56px; left: 0; right: 0; bottom: 50px;
+    background: #fffcf5;
+    z-index: 90;
+    overflow-y: auto;
+    padding: 20px;
+}
+.toc-panel.show { display: block; }
+.toc-panel h3 { text-align: center; margin-bottom: 12px; color: #2c1810; }
+.toc-item {
+    padding: 4px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 14px;
+    color: #555;
+}
+.toc-item:hover { background: #f0e8d8; color: #2c1810; }
+.toc-item .page-num { color: #c4a87c; margin-right: 8px; font-size: 12px; }
+@media (max-width: 600px) {
+    .content { padding: 16px 18px; margin: 62px auto 60px; font-size: 15px; }
+    .header h1 { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+    <h1>The Singularity Is Nearer</h1>
+    <div class="sub">Ray Kurzweil &middot; 2024 &middot; 共565页</div>
+</div>
+<div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+<div class="content" id="content"><div class="loading">📖 正在加载...</div></div>
+<div class="toc-panel" id="tocPanel"><h3>📋 目录</h3><div id="tocList"></div></div>
+
+<div class="controls">
+    <button onclick="goPage(1)" id="firstBtn" disabled>&#171;</button>
+    <button onclick="goPage(C-1)" id="prevBtn" disabled>&#8249;</button>
+    <span class="info">
+        <input type="number" id="pageInput" min="1" max="565" value="1" onchange="jumpPage()">
+        / 565
+    </span>
+    <button onclick="goPage(C+1)" id="nextBtn">&#8250;</button>
+    <button onclick="goPage(565)" id="lastBtn">&#187;</button>
+    <button onclick="toggleTOC()" style="background:#3d2a1a;color:#e8d5b7">☰ 目录</button>
+</div>
+
+<script>
+var C = 1;
+var T = 565;
+var loading = false;
+
+function loadPage(n) {
+    if (n < 1 || n > T || loading) return;
+    loading = true;
+    document.getElementById('content').innerHTML = '<div class="loading">📖 加载第 ' + n + ' 页...</div>';
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', 'pages/' + n + '.txt', true);
+    xhr.onload = function() {
+        if (xhr.status === 200) {
+            renderPage(n, xhr.responseText);
+        } else {
+            document.getElementById('content').innerHTML = '<div class="loading">❌ 加载失败</div>';
+        }
+        loading = false;
+    };
+    xhr.onerror = function() { loading = false; };
+    xhr.send();
+}
+
+function renderPage(n, text) {
+    var el = document.getElementById('content');
+    var h = '';
+    var lines = text.split('\n');
+    for (var i = 0; i < lines.length; i++) {
+        var line = lines[i].trim();
+        if (line === '') { h += '<p>&nbsp;</p>'; continue; }
+        var upper = line.toUpperCase();
+        if (line.length < 70 && (line === upper || line.match(/^[A-Z \-:,;!?0-9\.'\"]+$/)) && !line.match(/[a-z]/)) {
+            h += '<h2>' + esc(line) + '</h2>';
+        } else {
+            h += '<p>' + esc(line) + '</p>';
+        }
+    }
+    h += '<div class="page-mark">— Page ' + n + ' of 565 —</div>';
+    el.innerHTML = h;
+    document.getElementById('pageInput').value = n;
+    document.getElementById('prevBtn').disabled = n <= 1;
+    document.getElementById('firstBtn').disabled = n <= 1;
+    document.getElementById('nextBtn').disabled = n >= T;
+    document.getElementById('lastBtn').disabled = n >= T;
+    document.getElementById('progressBar').style.width = (n / T * 100) + '%';
+    C = n;
+    window.scrollTo(0, 0);
+}
+
+function goPage(n) {
+    if (n < 1) n = 1;
+    if (n > T) n = T;
+    loadPage(n);
+}
+
+function jumpPage() {
+    var v = parseInt(document.getElementById('pageInput').value);
+    if (isNaN(v)) v = 1;
+    goPage(v);
+}
+
+function toggleTOC() {
+    var p = document.getElementById('tocPanel');
+    p.classList.toggle('show');
+    if (p.classList.contains('show') && document.getElementById('tocList').children.length === 0) {
+        loadTOC();
+    } else {
+        document.getElementById('content').style.display = p.classList.contains('show') ? 'none' : 'block';
+    }
+}
+
+function loadTOC() {
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', 'pages/toc.json', true);
+    xhr.onload = function() {
+        if (xhr.status === 200) {
+            var data = JSON.parse(xhr.responseText);
+            var h = '';
+            // 提取重要章节 (页面1-20的目录)
+            for (var key in data) {
+                if (data.hasOwnProperty(key)) {
+                    var preview = data[key];
+                    h += '<div class="toc-item" onclick="goPage(' + key + ');toggleTOC()">';
+                    h += '<span class="page-num">' + key + '</span> ';
+                    h += esc(preview.substring(0, 80));
+                    h += '</div>';
+                }
+            }
+            document.getElementById('tocList').innerHTML = h;
+        }
+    };
+    xhr.send();
+}
+
+function esc(s) {
+    return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// 键盘
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); goPage(C + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); goPage(C - 1); }
+});
+
+goPage(1);
+</script>
+</body>
+</html>

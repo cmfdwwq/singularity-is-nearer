@@ -1,0 +1,20 @@
+pattern recognition,  20,  21–22,  238
+PC’s Limited 386,  166,  303
+PDP-8,  164
+penicillin,  134
+Penrose, Roger,  98,  330n
+Pentium,  54,  166,  304
+Pentium 4,  164,  165,  166,  306–7,  307–8
+Pentium Dual-Core E2180,  166,  309
+Pentium II,  166,  305–6
+Pentium III,  164,  165,  166,  306
+Pentium Pro,  166,  304–5
+Perceptrons,  27–28,  29,  57. See also  neural nets
+Perceptrons (Minsky and Papert),  27–28,  29
+perils,  267–85
+artificial intelligence,  278–85
+biotechnology,  271–73
+nanotechnology,  273–79
+nuclear weapons,  268–70
+personal appearance,  109,  263
+personal computers (PCs),  131–33,  133,  139,  160

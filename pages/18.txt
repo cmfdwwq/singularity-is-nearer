@@ -1,0 +1,33 @@
+from a human—would be passed by 2029. I repeated that in 2005’s The
+Singularity Is Near. Passing a valid Turing test means that an AI has
+mastered language and commonsense reasoning as possessed by humans.
+Turing described his concept in 1950,[1] but he did not specify how the test
+should be administered. In a bet that I have with Mitch Kapor, we defined
+our own rules that are much more difficult than other interpretations.
+My expectation was that in order to pass a valid Turing test by 2029, we
+would need to be able to attain a great variety of intellectual achievements
+with AI by 2020. And indeed, since that prediction, AI has mastered many
+of humanity’s toughest intellectual challenges—from games like Jeopardy!
+and Go to serious applications like radiology and drug discovery. As I write
+this, top AI systems like Gemini and GPT-4 are broadening their abilities to
+many different domains of performance—encouraging steps on the road to
+general intelligence.
+Ultimately, when a program passes the Turing test, it will actually need
+to make itself appear far less intelligent in many areas because otherwise it
+would be clear that it is an AI. For example, if it could correctly solve any
+math problem instantly, it would fail the test. Thus, at the Turing test level,
+AIs will have capabilities that in fact go far beyond the best humans in most
+fields.
+Humans are now in the Fourth Epoch, with our technology already
+producing results that exceed what we can understand for some tasks. For
+the aspects of the Turing test that AI has not yet mastered, we are making
+rapid and accelerating progress. Passing the Turing test, which I have been
+anticipating for 2029, will bring us to the Fifth Epoch.
+A key capability in the 2030s will be to connect the upper ranges of our
+neocortices to the cloud, which will directly extend our thinking. In this
+way, rather than AI being a competitor, it will become an extension of
+ourselves. By the time this happens, the nonbiological portions of our minds
+will provide thousands of times more cognitive capacity than the biological
+parts.
+As this progresses exponentially, we will extend our minds many
+millions-fold by 2045. It is this incomprehensible speed and magnitude of

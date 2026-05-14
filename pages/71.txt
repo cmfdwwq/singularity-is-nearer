@@ -1,0 +1,33 @@
+number one guess was almost always correct, the number two and three
+guesses weren’t just wrong, they were often laughably wrong—silly errors
+that even a very weak human player would never make. For example, in the
+category “EU, the European Union,” the clue was “Elected every 5 years, it
+has 736 members from 7 parties.”[158] Watson correctly guessed that the
+correct response was the European Parliament, with 66 percent confidence.
+But Watson’s second guess was “MEPs,” at 14 percent, and his third was
+“universal suffrage,” at 10 percent.[159] A human who’d never even heard of
+the European Union would know that neither of those could be correct,
+simply judging from the syntax of the clue. What this demonstrates is that
+even though Watson’s gameplay seemed human, if you dig down just
+beneath the surface, it’s clear that the “cognition” Watson was doing was
+quite alien to our own.
+More recent advances have made AI understand and use natural
+language much more fluently. In 2018 Google debuted Duplex, an AI
+assistant that spoke so naturally over the phone that unsuspecting parties
+thought it was a real human, and IBM’s Project Debater, introduced the
+same year, realistically engaged in competitive debate.[160] And as of 2023,
+LLMs can write whole essays to human standards. Yet despite this progress,
+even GPT-4 is prone to accidental “hallucinations,” wherein the model
+confidently gives answers that are not based on reality.[161] For example, if
+you ask it to summarize a nonexistent news article, it may confabulate
+information that sounds perfectly plausible. Or if you ask it to cite sources
+for a true scientific fact, it may cite academic papers that don’t exist. As I
+write this, despite the great engineering effort going into curbing
+hallucinations,[162] it remains an open question how difficult this problem
+will be to overcome. But these lapses highlight the fact that, like Watson,
+even these powerful AIs are generating their responses via arcane
+mathematical and statistical processes very different from what we would
+recognize as our own thought processes.
+Intuitively, this feels like a problem. It’s tempting to think that Watson
+“ought” to reason like humans do. But I would propose that this is
+superstition. In the real world, what matters is how an intelligent being acts.

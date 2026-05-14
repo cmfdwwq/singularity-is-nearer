@@ -1,0 +1,32 @@
+The most commonly discussed worst-case scenario is the potential
+creation of “gray goo”—self-replicating machines that consume carbon-
+based matter and turn it into more self-replicating machines.[44] Such a
+process could lead to a runaway chain reaction, potentially converting the
+entire biomass of the earth to such machines.
+Let’s consider how long it might take for the earth’s entire biomass to be
+destroyed. The available biomass has on the order of 1040 carbon atoms.[45]
+The carbon atoms within a single replicating nanobot might be on the order
+of 107.[46] The nanobot therefore would need to create 1033 copies of itself
+—not all directly, I should stress, but via iterated replication. The nanobots
+in each “generation” might just create two copies of themselves, or another
+small number. The astoundingly large numbers come from this process
+being repeated again and again with the copies and the copies of the copies.
+So that’s about 110 generations of the nanobots (since 2110 = 1033), or 109 if
+the nanobots in previous generations stay active.[47] Nanotechnology expert
+Robert Freitas estimates a replication time of about one hundred seconds, so
+under ideal conditions the gray goo wipeout time for that much carbon
+would be around three hours.[48]
+However, the actual rate of destruction would be much slower, because
+the world’s biomass is not laid out in a continuous block. The limiting
+factor would be the actual movement of the front of destruction. Nanobots
+cannot travel very quickly because of their small size, so it would likely
+take weeks for such a destructive process to circle the globe.
+Yet a two-phase attack could circumvent this restriction. Over some
+period of time an insidious process could convert a tiny portion of carbon
+atoms throughout the world so that one out of every thousand trillion (1015)
+becomes part of a “sleeping” force of gray goo nanobots. These nanobots
+would not be noticeable, as they would be in such a small concentration.
+However, because they would be everywhere, they would not have to travel
+far once the attack started. Then, at some kind of predetermined signal
+(perhaps relayed from a small number of nanobots self-assembled into
+antennas long enough to pick up long-range radio waves), the prepositioned

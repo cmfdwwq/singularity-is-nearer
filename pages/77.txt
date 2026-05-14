@@ -1,0 +1,33 @@
+and improved sensor technology, they probably won’t be sufficient to allow
+a sophisticated brain–computer interface.
+Going inside the brain with electrodes avoids the spatial-temporal trade-
+off and allows us to not just directly record individual neurons’ activity but
+to stimulate them—two-way communication. But putting electrodes inside
+the brain with current technology involves making holes in the skull and
+potentially damaging neural structures. For this reason, these approaches
+have thus far been focused on helping those with disabilities like hearing
+loss or paralysis, for whom the benefit would outweigh the risk. The
+BrainGate system, for example, enables people with ALS or spinal cord
+injuries to operate a computer cursor or a robotic arm with their mind alone.
+[172] Yet because such assistive technology can connect to only fairly small
+numbers of neurons at once, it can’t process highly complex signals like
+language.
+Having a thought-to-text technology would be transformative, which has
+prompted research aiming to perfect a brain wave–language translator. In
+2020 Facebook-sponsored researchers fitted test subjects with 250 external
+electrodes and used powerful AI to correlate their cortical activity with
+words in spoken sample sentences.[173] From this, with a 250-word sample
+vocabulary, they could predict what words the subjects were thinking of
+with an error rate as low as 3 percent. This is exciting progress, but
+Facebook halted the project in 2021.[174] And it remains to be seen to what
+degree this approach will be able to scale up to larger vocabularies (and
+therefore more complex signals) as it bumps up against the spatial-temporal
+resolution trade-off. At any rate, in order to expand the neocortex itself, we
+will still need to master two-way communication with huge numbers of
+neurons.
+One of the most ambitious efforts to scale up to more neurons is Elon
+Musk’s Neuralink, which implants a large set of threadlike electrodes
+simultaneously.[175] A test in lab rats demonstrated a readout of 1,500
+electrodes, as opposed to the hundreds that have been employed in other
+projects.[176] Later, a monkey implanted with the device was able to use it
+to play the video game Pong.[177] Following a period of regulatory

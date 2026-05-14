@@ -1,0 +1,39 @@
+After each trial, adjust the synaptic strengths of all the interneuronal connections to
+improve the performance of the neural net on this trial. (See the discussion below on
+how to do this.)
+Continue this training until the accuracy rate of the neural net is no longer improving
+(i.e., reaches an asymptote).
+KEY DESIGN DECISIONS
+In the simple schema above, the designer of this neural net algorithm
+needs to determine at the outset:
+What the input numbers represent.
+The number of layers of neurons.
+The number of neurons in each layer. (Each layer does not necessarily need to have
+the same number of neurons.)
+The number of inputs to each neuron in each layer. The number of inputs (i.e.,
+interneuronal connections) can also vary from neuron to neuron and from layer to
+layer.
+The actual “wiring” (i.e., the connections). For each neuron in each layer, this consists
+of a list of other neurons, the outputs of which constitute the inputs to this neuron.
+This represents a key design area. There are a number of possible ways to do this:
+i. Wire the neural net randomly; or
+ii. Use an evolutionary algorithm (see below) to determine an optimal wiring; or
+iii. Use the system designer’s best judgment in determining the wiring.
+The initial synaptic strengths (i.e., weights) of each connection. There are a number of
+possible ways to do this:
+i. Set the synaptic strengths to the same value; or
+ii. Set the synaptic strengths to different random values; or
+iii. Use an evolutionary algorithm to determine an optimal set of initial values; or
+iv. Use the system designer’s best judgment in determining the initial values.
+The firing threshold of each neuron.
+The output, which can be:
+i. the outputs of layerM of neurons; or
+ii. the output of a single output neuron, the inputs of which are the outputs of the
+neurons in layerM; or
+iii. a function of (e.g., a sum of) the outputs of the neurons in layerM; or
+iv. another function of neuron outputs in multiple layers.
+The synaptic strengths of all the connections, which must be adjusted during the
+training of this neural net. This is a key design decision and is the subject of a great
+deal of research and discussion. There are a number of possible ways to do this:
+i. For each recognition trial, increment or decrement each synaptic strength by a
+(generally small) fixed amount so that the neural net’s output more closely

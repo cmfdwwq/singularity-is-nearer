@@ -1,0 +1,6 @@
+131. Herculano-Houzel, “The Human Brain in Numbers”; Drachman, “Do We Have Brain to
+Spare?”; “Firing Behavior and Network Activity of Single Neurons in Human Epileptic
+Hypothalamic Hamartoma”; Abel, Behavioral Teratogenesis and Behavioral Mutagenesis;
+Sandberg and Bostrom, Whole Brain Emulation, 80; see the appendix for the sources used for
+all the cost-of-computation calculations in this book.
+BACK TO NOTE REFERENCE 131

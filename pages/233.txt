@@ -1,0 +1,33 @@
+that required no formal education to operate, today companies like
+FitMyFoot use 3D printing to create custom footwear that fits each
+customer perfectly.[82] So instead of a large number of low-skill jobs,
+FitMyFoot’s production depends on a smaller number of people with skills
+in computer science and operating 3D printers. Trends like this tend to
+replace low-paying jobs with fewer but higher-paying jobs.
+The oncoming wave, however, could be called “nonskilling.” Driverless-
+vehicle AI, for example, will replace human drivers altogether. As more and
+more tasks fall within the capabilities of AI and robotics, there will be a
+series of nonskilling transitions. What makes AI-driven innovation different
+from previous technologies is that it opens more opportunities for taking
+humans out of the equation altogether. Instead of reducing or increasing the
+amount of skill required to perform a certain task, artificial intelligence can
+often take over the task entirely. This is desirable not just for cost reasons
+but also because in many areas AI can actually do a better job than the
+humans it is replacing. Self-driving cars will be much safer than those
+operated by human drivers, and the AI will never get drunk, drowsy, or
+distracted.
+Yet it is important to distinguish between tasks and professions. In some
+cases (but not all), tasks that are wholly automated allow a certain type of
+job to pivot to a different set of tasks—in effect, upskilling. For example,
+ATMs can now replace human bank tellers for many routine cash
+transactions, but tellers have taken on a greater role in marketing and
+building personal relationships with customers.[83] Similarly, while software
+for legal research and document analysis has replaced certain functions of
+paralegals, the profession has changed in response and now entails a
+significantly different bundle of tasks than it did decades ago.[84] This sort
+of effect may soon happen in the art world. Starting in 2022, publicly
+available systems like DALL-E 2, Midjourney, and Stable Diffusion used
+AI to create high-quality graphic art based on text-based prompts from
+humans.[85] As this technology advances, human graphic designers may
+spend less time physically sketching art and more time brainstorming ideas
+with clients and curating or modifying samples that AI produces.

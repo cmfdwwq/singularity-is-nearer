@@ -1,0 +1,46 @@
+Human 
+Trial,” 
+The 
+Verge, 
+November 
+30, 
+2022,
+https://www.theverge.com/2022/11/30/23487307/neuralink-elon-musk-show-and-tell-2022.
+BACK TO NOTE REFERENCE 178
+179. Andrew Tarantola, “DARPA Is Helping Six Groups Create Neural Interfaces for Our Brains,”
+Engadget, July 10, 2017, https://www.engadget.com/2017-07-10-darpa-taps-five-organizations-
+to-develop-neural-interface-tech.html.
+BACK TO NOTE REFERENCE 179
+180. “Brown to Receive up to $19M to Engineer Next-Generation Brain-Computer Interface,”
+Brown University, July 10, 2017, https://www.brown.edu/news/2017-07-10/neurograins; Jihun
+Lee et al., “Wireless Ensembles of Sub-mm Microimplants Communicating as a Network near
+1 GHz in a Neural Application,” bioRxiv 2020.09.11.293829 (preprint), September 13, 2020,
+https://www.biorxiv.org/content/10.1101/2020.09.11.293829v1.
+BACK TO NOTE REFERENCE 180
+181. For more on the hierarchical structure of the neocortex, see Stewart Shipp, “Structure and
+Function of the Cerebral Cortex,” Current Biology 17, no. 12 (June 19, 2007): R443–R449,
+https://www.cell.com/current-biology/pdf/S0960-9822(07)01148-7.pdf; Claus C. Hilgetag and
+Alexandros Goulas, “ ‘Hierarchy’ in the Organization of Brain Networks,” Philosophical
+Transactions of the Royal Society B, February 24, 2020, https://doi.org/10.1098/rstb.2019.0319;
+Jeff Hawkins et al., “A Theory of How Columns in the Neocortex Enable Learning the
+Structure 
+of 
+the 
+World,” 
+Frontiers 
+in 
+Neural 
+Circuits, 
+October 
+25, 
+2017,
+https://doi.org/10.3389/fncir.2017.00081.
+BACK TO NOTE REFERENCE 181
+182. By “directly” I mean here that the biological and digital neurons would be in direct functional
+communication in a logical and computational sense. But the physical signals would likely be
+relayed to and from the cloud by a smaller number of transmission units implanted in and/or
+worn on the body.
+BACK TO NOTE REFERENCE 182
+183. For a short explainer on the gap between animal and human language ability, see Ben-Yami,
+“Can Animals Acquire Language?”
+BACK TO NOTE REFERENCE 183

@@ -1,0 +1,30 @@
+idea that a computerized solution could ultimately solve any rigorously
+defined problem.
+Another example was a system called MYCIN, which was developed
+during the 1970s to diagnose and recommend remedial treatments for
+infectious diseases. In 1979 a team of expert evaluators compared its
+performance with that of human doctors and found that MYCIN did as well
+as or better than any of the physicians.[19]
+A typical MYCIN “rule” reads:
+IF:
+1. The infection that requires therapy is meningitis, and
+2. The type of the infection is fungal, and
+3. Organisms were not seen on the stain of the culture, and
+4. The patient is not a compromised host, and
+5. The patient has been to an area that is endemic for
+coccidiomycoses, and
+6. The race of the patient is one of: [B]lack [A]sian [I]ndian,
+and
+7. The cryptococcal antigen in the csf was not positive
+THEN: There is suggestive evidence (.5) that cryptococcus is
+not one of the organisms (other than those seen on cultures or
+smears) which might be causing the infection.[20]
+By the late 1980s these “expert systems” were utilizing probability
+models and could combine many sources of evidence to make a decision.
+[21] While a single if-then rule would not be sufficient by itself, by
+combining many thousands of such rules, the overall system could make
+reliable decisions for a constrained problem.
+Although the symbolic approach has been used for over half a century,
+its primary limitation has been the “complexity ceiling.”[22] When MYCIN
+and other such systems made a mistake, correcting it might fix that
+particular issue but would in turn give rise to three other mistakes that

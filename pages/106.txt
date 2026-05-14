@@ -1,0 +1,33 @@
+through our digital activities enormously rich records of how we think and
+what we feel, and during this decade our technologies for recording,
+storing, and organizing this information will advance rapidly. As we
+approach the end of the 2020s, we will animate this data as nonbiological
+simulations that are highly realistic re-creations of humans with specific
+personalities.[78] Even as of 2023, though, AI is rapidly gaining proficiency
+at imitating humans. Deep-learning approaches like transformers and GANs
+(generative adversarial networks) have propelled amazing progress.
+Transformers, as described in the previous chapter, can train on text a
+person has written and learn to realistically imitate their communication
+style. Meanwhile, a GAN entails two neural networks competing against
+each other. The first tries to generate an example from a target class, like a
+realistic image of a woman’s face. The second tries to discriminate between
+this image and other, real images of women’s faces. The first is rewarded
+(think of this as scoring points that the neural net is programmed to try to
+maximize) for fooling the second, and the second is rewarded for making
+accurate judgments. This process can repeat many times without human
+supervision, with both neural nets gradually increasing their proficiency.
+By combining these techniques, AI can thus already imitate a specific
+person’s writing style, replicate their voice, or even realistically graft their
+face into a whole video. As mentioned in the previous chapter, Google’s
+experimental Duplex technology uses AI that can react believably in
+unscripted phone conversations—so successfully that when it was first
+tested in 2018, real humans it called had no idea they were speaking to a
+computer.[79] “Deepfake” videos can be used to create harmful political
+propaganda, or to imagine what movies would look like with different
+actors in iconic roles.[80] For example, a YouTube channel called Ctrl Shift
+Face has a viral clip showing what Javier Bardem’s character in No Country
+for Old Men would look like if played by Arnold Schwarzenegger, Willem
+Dafoe, or Leonardo DiCaprio.[81] These technologies are still in their
+infancy. Not only will each individual capability (e.g., writing, voice, face,
+conversation) improve greatly in the coming years, but their convergence
+will create simulations that are more realistic than the sum of their parts.

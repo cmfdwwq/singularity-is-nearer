@@ -1,0 +1,53 @@
+24. Wolfram, New Kind of Science, 23–27, 31, wolframscience.com/nks.
+BACK TO NOTE REFERENCE 24
+25. For Wolfram’s foundational paper on cellular automata and complexity, see Stephen Wolfram,
+“Cellular Automata as Models of Complexity,” Nature 311, no. 5985 (October 1984),
+https://www.stephenwolfram.com/publications/academic/cellular-automata-models-
+complexity.pdf.
+BACK TO NOTE REFERENCE 25
+26. For a quick explainer on emergence, see Emily Driscoll and Lottie Kingslake, “What Is
+Emergence?,” 
+Quanta 
+Magazine, 
+YouTube 
+video, 
+December 
+20, 
+2018,
+https://www.youtube.com/watch?v=TlysTnxF_6c.
+BACK TO NOTE REFERENCE 26
+27. Wolfram, New Kind of Science, 31.
+BACK TO NOTE REFERENCE 27
+28. To explore more information about the Wolfram Physics Project, including visualizations and
+interactive tools, visit www.wolframphysics.org. For a highly detailed technical explainer, see
+Stephen Wolfram, “A Class of Models with the Potential to Represent Fundamental Physics,”
+Complex 
+Systems 
+29, 
+no. 
+2 
+(April 
+2020): 
+107–536,
+https://doi.org/10.25088/ComplexSystems.29.2.107.
+BACK TO NOTE REFERENCE 28
+29. Wolfram’s form of foresight-proof determinism is also compatible with the apparent
+randomness of quantum events—they would be following deterministic rules, but not in a way
+that could reveal any usable information about their future behavior. It’s worth noting that
+while the properties of quantum physics can be harnessed to generate numbers that are truly
+random as far as anyone within the universe is concerned, these don’t have emergent properties
+like class 4 automata do. In other words, if you know you’re going to get a random, unweighted
+distribution of 1s and 0s, nothing more complex will emerge out of that. There might be long
+strings like 11111111, for example, but each new digit is unrelated to the last. Thus, you can
+immediately say that the chances of the billionth digit being a 1 are 50 percent, without needing
+to know anything about the ones that came before. This is consistent with the ordinary
+scientific paradigm, where laws themselves fully explain the behavior of the phenomena they
+describe. See Xiongfeng Ma et al., “Quantum Random Number Generation,” npj Quantum
+Information 2, article 16021 (June 28, 2016), https://www.nature.com/articles/npjqi201621.
+BACK TO NOTE REFERENCE 29
+30. For more explanation of the Blue Brain Project, which discovered the eleven-dimensional brain
+structures and is working to map and digitally reconstruct animal (and eventually human)
+brains, see “Blue Brain Team Discovers a Multi-Dimensional Universe in Brain Networks,”
+Frontiers Science News, June 12, 2017, https://blog.frontiersin.org/2017/06/12/blue-brain-
+team-discovers-a-multi-dimensional-universe-in-brain-networks; Michael W. Reimann et al.,
+“Cliques of Neurons Bound into Cavities Provide a Missing Link Between Structure and

@@ -1,0 +1,58 @@
+BACK TO NOTE REFERENCE 151
+152. Mitch Kapor and Ray Kurzweil, “A Wager on the Turing Test: The Rules,” KurzweilAI.net,
+April 9, 2002, http://www.kurzweilai.net/a-wager-on-the-turing-test-the-rules [inactive].
+BACK TO NOTE REFERENCE 152
+153. Edward Moore Geist, “It’s Already Too Late to Stop the AI Arms Race—We Must Manage It
+Instead,” Bulletin of the Atomic Scientists 72, no. 5 (August 15, 2016): 318–21,
+https://doi.org/10.1080/00963402.2016.1216672.
+BACK TO NOTE REFERENCE 153
+154. For a representative example by leading science writer John Horgan in The New York Times,
+see John Horgan, “Smarter than Us? Who’s Us?,” New York Times, May 4, 1997,
+https://www.nytimes.com/1997/05/04/opinion/smarter-than-us-who-s-us.html.
+BACK TO NOTE REFERENCE 154
+155. See, for example, Hubert L. Dreyfus, “Why We Do Not Have to Worry About Speaking the
+Language of the Computer,” Information Technology & People 11, no. 4 (December 1998):
+281–89, 
+https://personal.lse.ac.uk/whitley/allpubs/heideggerspecialissue/heidegger01.pdf;
+Selmer Bringsjord, “Chess Is Too Easy,” MIT Technology Review, March 1, 1998,
+https://www.technologyreview.com/1998/03/01/237087/chess-is-too-easy.
+BACK TO NOTE REFERENCE 155
+156. Notably, one of the doctoral students who designed Proverb, the first AI to master crossword
+puzzles better than most human solvers, was Noam Shazeer. He went on to work at Google,
+where he was a lead author of “Attention Is All You Need,” the paper that invented the
+transformer architecture for large language models that has powered the latest AI revolution.
+See Duke University, “Duke Researchers Pit Computer Against Human Crossword Puzzle
+Players,” 
+ScienceDaily, 
+April 
+20, 
+1999,
+https://www.sciencedaily.com/releases/1999/04/990420064821.htm; Vaswani et al., “Attention
+Is All You Need.”
+BACK TO NOTE REFERENCE 156
+157. For a representative video clip from the matches and analyses of Watson and the competition,
+see OReilly, “Jeopardy! IBM Challenge Day 3 (HD) Ken Jennings vs. WATSON vs. Brad
+Rutter (02-16-11),” Vimeo video, June 19, 2017, https://vimeo.com/222234104; Sam Gustin,
+“Behind IBM’s Plan to Beat Humans at Their Own Game,” Wired, February 14, 2011,
+https://www.wired.com/2011/02/watson-jeopardy; 
+John 
+Markoff, 
+“Computer Wins 
+on
+‘Jeopardy!’: 
+Trivial, 
+It’s 
+Not,” 
+New 
+York 
+Times, 
+February 
+16, 
+2011,
+https://www.nytimes.com/2011/02/17/science/17jeopardy-watson.html.
+BACK TO NOTE REFERENCE 157
+158. “Show #6088—Wednesday, February 16, 2011,” J! Archive, accessed April 30, 2023, https://j-
+archive.com/showgame.php?game_id=3577.
+BACK TO NOTE REFERENCE 158
+159. “Show #6088—Wednesday, February 16, 2011,” J! Archive.
+BACK TO NOTE REFERENCE 159

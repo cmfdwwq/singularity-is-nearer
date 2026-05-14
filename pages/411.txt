@@ -1,0 +1,72 @@
+196. “People Living in Democracies and Autocracies, World,” Our World in Data; “The V-Dem
+Dataset (v13),” V-Dem; Herre, “Scripts and Datasets on Democracy”; Lührmann et al.,
+“Regimes of the World (RoW): Opening New Avenues.”
+BACK TO NOTE REFERENCE 196
+197. “People Living in Democracies and Autocracies, World,” Our World in Data; “The V-Dem
+Dataset (v13),” V-Dem; Herre, “Scripts and Datasets on Democracy”; Lührmann et al.,
+“Regimes of the World (RoW): Opening New Avenues.”
+BACK TO NOTE REFERENCE 197
+198. “People Living in Democracies and Autocracies, World,” Our World in Data; “The V-Dem
+Dataset (v13),” V-Dem; Herre, “Scripts and Datasets on Democracy”; Lührmann et al.,
+“Regimes of the World (RoW): Opening New Avenues.”
+BACK TO NOTE REFERENCE 198
+199. Bradley Honigberg, “The Existential Threat of AI-Enhanced Disinformation Operations,” Just
+Security, 
+July 
+8, 
+2022, 
+https://www.justsecurity.org/82246/the-existential-threat-of-ai-
+enhanced-disinformation-operations; Tiffany Hsu and Stuart A. Thompson, “Disinformation
+Researchers Raise Alarms About A.I. Chatbots,” New York Times, February 13, 2023,
+https://www.nytimes.com/2023/02/08/technology/ai-chatbots-disinformation.html.
+BACK TO NOTE REFERENCE 199
+200. This chart includes data from two useful datasets. Our World in Data has estimates covering a
+very long period, from 1800 to 2022. These are based primarily on the level of authoritarianism
+in a society and include some loose approximations, especially for the period before World War
+II. The Economist Intelligence Unit assesses whether countries are democracies based on much
+more granular information about a range of factors in each nation, such as political
+participation and civil liberties. Yet this data stretches back to only 2006. Because the two
+datasets use different methodology and criteria, and because there is not a consistent
+relationship between them for the years they overlap, it would not be suitable to splice them
+into a single set. Instead, both are presented: the OWD data gives a longer view of overall
+trends, while the EIU data offers a more precise picture of contemporary democratization. Note
+that the retreat of democracy since 2015 is largely driven by erosions of democracy in India,
+which slipped into being considered an “electoral autocracy.” See “People Living in
+Democracies and Autocracies, World,” Our World in Data; “The V-Dem Dataset (v13),” V-
+Dem; Herre, “Scripts and Datasets on Democracy”; Lührmann et al., “Regimes of the World
+(RoW): Opening New Avenues”; Laza Kekic, “The World in 2007: The Economist Intelligence
+Unit’s 
+Index 
+of 
+Democracy,” 
+Economist, 
+November 
+15, 
+2006, 
+6,
+https://www.economist.com/media/pdf/DEMOCRACY_INDEX_2007_v3.pdf; The Economist
+Intelligence Unit’s Index of Democracy 2008 (London: Economist Intelligence Unit, 2008), 2,
+https://graphics.eiu.com/PDF/Democracy%20Index%202008.pdf; Democracy Index 2010:
+Democracy 
+in 
+Retreat 
+(London: 
+Economist 
+Intelligence 
+Unit, 
+2010), 
+1,
+https://graphics.eiu.com/PDF/Democracy_Index_2010_web.pdf; 
+Democracy 
+Index 
+2011:
+Democracy 
+Under 
+Stress 
+(London: 
+Economist 
+Intelligence 
+Unit, 
+2011), 
+2,
+https://www.eiu.com/public/topical_report.aspx?campaignid=DemocracyIndex2011;

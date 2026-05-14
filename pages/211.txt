@@ -1,0 +1,32 @@
+will have much need for more mature versions of this technology over the
+coming decades.
+An alternative method is to print a whole custom-designed building as a
+single module.[281] Engineers set up a large frame around the area where the
+building will be and the printing nozzle robotically moves around within
+that frame, depositing layers of material (for example, concrete) in the
+shape of the walls. Very little human labor is needed for the main structural
+construction, but after it is complete, workers can go in to finish the inside
+of the building and add elements such as windowpanes and roof tiles. For
+example, in 2016 the HuaShang Tengda company announced completion of
+a two-story villa that had been printed in one piece in forty-five days.[282]
+Just as I write this, this technology is spreading to the United States, where
+in 2021 a company called Alquist 3D completed the first owner-occupied
+3D-printed home, and 2023 saw the first multistory construction for a home
+in Houston.[283] By the late 2020s, combining 3D printing of large and
+small objects with intelligent robotics will increase the ability to personalize
+buildings while at the same time dramatically reducing costs.
+3D printing of building modules has several key advantages, which will
+become even stronger as the technology develops. First, it cuts labor costs,
+which will enable basic housing to become more affordable. It also shortens
+construction times, which reduces the environmental impact that prolonged
+construction causes. This includes reducing factors such as waste and
+garbage, light and noise pollution, toxic dust, traffic disruption, and hazards
+to workers. In addition, 3D printing makes it easier to construct buildings
+out of materials that are readily and locally available instead of using
+resources that might be hundreds of miles away, like timber and steel.
+In the future, 3D printing may be used to make skyscrapers easier and
+cheaper to build. One of the main challenges of high-rise construction is
+getting people and building materials to the upper floors. A 3D-printing
+system, together with autonomous robots that can use building materials
+pumped up from ground level in liquid form, will make this process far
+easier and less expensive.

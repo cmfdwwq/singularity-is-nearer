@@ -1,0 +1,13 @@
+Photovoltaic Module Cost per Watt[175]
+Logarithmic scale
+Principal sources: Our World in Data; Gregory F. Nemet, “Interim Monitoring of Cost Dynamics
+for Publicly Supported Energy Technologies,” Energy Policy 37, no. 3 (March 2009); IRENA
+As this logarithmic plot shows, photovoltaic module costs per watt have been
+exponentially declining for almost five decades, a trend that is sometimes known
+as Swanson’s law. Note that while module cost is the largest single component of
+total costs for solar power installations, other factors, like permits and
+installation labor, can bring total costs up to roughly triple the module cost.[176]
+And while module costs have been falling very rapidly, those other factors have
+been declining more slowly. AI and robotics can bring down costs for labor and
+design, but we’ll also need policies that encourage efficient utility planning and
+permitting.

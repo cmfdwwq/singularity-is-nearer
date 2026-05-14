@@ -1,0 +1,33 @@
+playing video games or chatting via text to captioning images or controlling
+a robot arm.[109] None of these capabilities are new in themselves, but
+combining them into one unified brainlike system is a big step toward
+human-style generalization and portends very rapid progress ahead. In The
+Singularity Is Near, I predicted that we would combine thousands of
+individual skills into one AI before a successful Turing test would be
+accomplished.
+One of the most powerful tools for flexibly applying human intelligence
+is computer programming—indeed, that’s how we created AI in the first
+place. In 2021, OpenAI debuted Codex, which could take natural-language
+prompts from users and translate them into working code in a variety of
+languages like Python, JavaScript, and Ruby.[110] In minutes, someone with
+no programming experience could type out what they wanted the program
+to do and create a simple game or application. DeepMind’s 2022 model
+AlphaCode[111] boasted even greater coding proficiency, and by the time
+you read this, still more powerful programming AIs will be available. Such
+capabilities will unleash staggering amounts of human potential over the
+next few years as coding skill ceases to be a requirement for implementing
+creative ideas through software.
+Despite all the achievements of the models I’ve just described, though,
+they have all struggled when faced with complex tasks and no human
+guidance to intercede. Even if they could complete all the subtasks
+individually, it was hard for them to figure out how everything was
+supposed to fit together. In April 2022, Google’s 540-billion-parameter
+PaLM model achieved stunning progress on this problem, particularly in
+two areas fundamental to our own intelligence: humor and inferential
+reasoning.[112]
+Humor seems quintessentially human because it draws on so many
+different elements. To “get” any given joke, we may have to understand
+concepts like wordplay, irony, or common experiences people share. Often,
+several of these concepts are combined in complex ways. This is why jokes
+are often hard to translate across languages and cultures. PaLM was able to
+read jokes and accurately explain why they’re funny. For example, it was

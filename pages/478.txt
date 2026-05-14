@@ -1,0 +1,70 @@
+57. Evan Hubinger, “Clarifying Inner Alignment Terminology,” AI Alignment Forum, November 9,
+2020, 
+https://www.alignmentforum.org/posts/SzecSPYxqRa5GCaSF/clarifying-inner-
+alignment-terminology; Paul Christiano, “Current Work in AI Alignment,” Effective Altruism,
+accessed March 5, 2023, https://www.effectivealtruism.org/articles/paul-christiano-current-
+work-in-ai-alignment.
+BACK TO NOTE REFERENCE 57
+58. Hubinger, “Clarifying Inner Alignment Terminology”; Christiano, “Current Work in AI
+Alignment.”
+BACK TO NOTE REFERENCE 58
+59. For a relatively accessible deeper explanation of imitative generalization, see Beth Barnes,
+“Imitative Generalisation (AKA ‘Learning the Prior’),” AI Alignment Forum, January 9, 2021,
+https://www.alignmentforum.org/posts/JKj5Krff5oKMb8TjT/imitative-generalisation-aka-
+learning-the-prior-1.
+BACK TO NOTE REFERENCE 59
+60. Geoffrey Irving and Dario Amodei, “AI Safety via Debate,” OpenAI, May 3, 2018,
+https://openai.com/blog/debate.
+BACK TO NOTE REFERENCE 60
+61. For an insightful sequence of posts explaining iterated amplification, written by the concept’s
+primary originator, see Paul Christiano, “Iterated Amplification,” AI Alignment Forum,
+October 29, 2018, https://www.alignmentforum.org/s/EmDuGeRw749sD3GKd.
+BACK TO NOTE REFERENCE 61
+62. For more details on the technical challenges of AI safety, see Dario Amodei et al., “Concrete
+Problems 
+in 
+AI 
+Safety,” 
+arXiv:1606.06565v2 
+[cs.AI], 
+July 
+25, 
+2016,
+https://arxiv.org/pdf/1606.06565.pdf.
+BACK TO NOTE REFERENCE 62
+63. To read the Asilomar AI Principles in full for yourself, along with the regularly updated list of
+signatories, 
+see 
+“Asilomar 
+AI 
+Principles,” 
+Future 
+of 
+Life 
+Institute, 
+2019,
+https://futureoflife.org/ai-principles.
+BACK TO NOTE REFERENCE 63
+64. One of the fathers of the internet, Vint Cerf, wrote a helpful essay expanding on DARPA’s role
+in the internet’s creation. See Vint Cerf, “A Brief History of the Internet and Related
+Networks,” 
+Internet 
+Society, 
+accessed 
+March 
+5, 
+2023,
+https://www.internetsociety.org/internet/history-internet/brief-history-internet-related-networks.
+BACK TO NOTE REFERENCE 64
+65. “Asilomar AI Principles,” Future of Life Institute.
+BACK TO NOTE REFERENCE 65
+66. “Lethal 
+Autonomous 
+Weapons 
+Pledge,” 
+Future 
+of 
+Life 
+Institute, 
+2019,
+https://futureoflife.org/lethal-autonomous-weapons-pledge.

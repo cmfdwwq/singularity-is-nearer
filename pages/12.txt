@@ -1,0 +1,32 @@
+current level of intelligence. But as the transition happens, we will enhance
+our cognition quickly enough to adapt.
+As I detailed in The Singularity Is Near, long-term trends suggest that
+the Singularity will happen around 2045. At the time that book was
+published, that date lay forty years—two full generations—in the future. At
+that distance I could make predictions about the broad forces that would
+bring about this transformation, but for most readers the subject was still
+relatively far removed from daily reality in 2005. And many critics argued
+then that my timeline was overoptimistic, or even that the Singularity was
+impossible.
+Since then, though, something remarkable has happened. Progress has
+continued to accelerate in defiance of the doubters. Social media and
+smartphones have gone from virtually nonexistent to all-day companions
+that now connect a majority of the world’s population. Algorithmic
+innovations and the emergence of big data have allowed AI to achieve
+startling breakthroughs sooner than even experts expected—from mastering
+games like Jeopardy! and Go to driving automobiles, writing essays,
+passing bar exams, and diagnosing cancer. Now, powerful and flexible large
+language models like GPT-4 and Gemini can translate natural-language
+instructions into computer code—dramatically reducing the barrier between
+humans and machines. By the time you read this, tens of millions of people
+likely will have experienced these capabilities firsthand. Meanwhile, the
+cost to sequence a human’s genome has fallen by about 99.997 percent, and
+neural networks have begun unlocking major medical discoveries by
+simulating biology digitally. We’re even gaining the ability to finally
+connect computers to brains directly.
+Underlying all these developments is what I call the law of accelerating
+returns: information technologies like computing get exponentially cheaper
+because each advance makes it easier to design the next stage of their own
+evolution. As a result, as I write this, one dollar buys about 11,200 times as
+much computing power, adjusting for inflation, as it did when The
+Singularity Is Near hit shelves.

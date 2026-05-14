@@ -1,0 +1,29 @@
+Performance source: Owen Linderholm, “Intel Cuts Cost, Capabilities of 9486; Will Offer
+Companion Math Chip,” Byte, June 1991, 26, https://worldradiohistory.com/hd2/IDX-
+Consumer/Archive-Byte-IDX/IDX/90s/Byte-1991-06-IDX-32.pdf.
+1992  GATEWAY 486DX2/66
+Real price: $6,439.31
+Computations per second: 54,000,000
+Computations/second/dollar: 8,386
+Price source: Jim Seymour, “The 486 Buyers’ Guide,” PC Magazine 12, no. 21 (December 7, 1993),
+226, https://books.google.com/books?id=7k7q-wS0t00C.
+Performance source: Mike Feibus, “P6 and Beyond,” PC Magazine 12, no. 12 (June 29, 1993), 164,
+https://books.google.co.uk/books?id=gCfzPMoPJWgC&pg=PA164.
+1994  PENTIUM (75 MHZ)
+Real price: $4,477.91
+Computations per second: 87,100,000
+Computations/second/dollar: 19,451
+Price source: Bob Francis, “75-MHz Pentiums Deskbound,” Info World 16, no. 44 (October 31,
+1994), 5, https://books.google.com/books?id=cTgEAAAAMBAJ&pg=PA5.
+Performance source: Roy Longbottom, “Dhrystone Benchmark Results on PCs,” Roy Longbottom’s
+PC Benchmark Collection, February 2017,
+http://www.roylongbottom.org.uk/dhrystone%20results.htm.
+1996  PENTIUM PRO (166 MHZ)
+Real price: $3,233.73
+Computations per second: 242,000,000
+Computations/second/dollar: 74,836
+Price source: Michael Slater, “Intel Boosts Pentium Pro to 200 MHz,” Microprocessor Report 9, no.
+15 (November 13, 1995), 2, https://www.cl.cam.ac.uk/~pb22/test.pdf.
+Performance source: Roy Longbottom, “Dhrystone Benchmark Results on PCs,” Roy Longbottom’s
+PC Benchmark Collection, February 2017,
+http://www.roylongbottom.org.uk/dhrystone%20results.htm.

@@ -1,0 +1,33 @@
+Price source: Chris Smith, “Cracking the Enigma Code: How Turing’s Bombe Turned the Tide of
+WWII,” BT, November 2, 2017,
+http://web.archive.org/web/20180321035325/http://home.bt.com/tech-gadgets/cracking-the-enigma-
+code-how-turings-bombe-turned-the-tide-of-wwii-11363990654704; Jack Copeland (computing
+history expert), email to author, January 12, 2018; “Inflation Calculator,” Bank of England, January
+20, 2021, https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator;
+“Historical Rates for the GBP/USD Currency Conversion on 01 July 2020 (01/07/2020),” Pound
+Sterling Live, accessed November 11, 2021, https://www.poundsterlinglive.com/best-exchange-
+rates/british-pound-to-us-dollar-exchange-rate-on-2020-07-01. No unit cost figures for Colossus are
+directly available, as it was not built for commercial purposes. We know that the earlier Bombe
+machines were constructed at a cost of around £100,000 each. Although no precise declassified
+figures for the construction of Colossus are available, computing history expert Jack Copeland
+suggests as a very rough approximation that its costs were about five times as much as a single
+Bombe. This corresponds to £23,314,516 in 2020 British pounds, or $33,811,510 in early 2023 US
+dollars. Keep in mind that due to the uncertainty of the underlying estimates, only the first two
+significant digits should be regarded as meaningful.
+Performance source: B. Jack Copeland, ed., Colossus: The Secrets of Bletchley Park’s Codebreaking
+Computers (Oxford, UK: Oxford University Press, 2010), 282.
+1946  ENIAC
+Real price: $11,601,846.15
+Computations per second: 5,000
+Computations/second/dollar: 0.00043
+Price source: Martin H. Weik, A Survey of Domestic Electronic Digital Computing Systems, report
+no. 971 (Aberdeen Proving Ground, MD: Ballistic Research Laboratories, December 1955), 42,
+https://books.google.com/books?id=-BPSAAAAMAAJ.
+Performance source: Brendan I. Koerner, “How the World’s First Computer Was Rescued from the
+Scrap Heap,” Wired, November 25, 2014, https://www.wired.com/2014/11/eniac-unearthed.
+1949  BINAC
+Real price: $3,523,451.43
+Computations per second: 3,500
+Computations/second/dollar: 0.00099
+Price source: William R. Nester, American Industrial Policy: Free or Managed Markets? (New York:
+St. Martin’s, 1997), 106, https://books.google.com/books?id=hCi_DAAAQBAJ.

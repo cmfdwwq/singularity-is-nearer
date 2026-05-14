@@ -1,0 +1,80 @@
+Senior, 1880).
+BACK TO NOTE REFERENCE 27
+28. Stanley Lebergott, “Labor Force and Employment, 1800–1960,” in Output, Employment, and
+Productivity in the United States After 1800, ed. Dorothy S. Brady (Washington, DC: National
+Bureau of Economic Research, 1966), 119, https://www.nber.org/chapters/c1567.pdf; US
+Bureau of Labor Statistics, “All Employees, Manufacturing (MANEMP),” retrieved from
+FRED, 
+Federal 
+Reserve 
+Bank 
+of 
+St. 
+Louis, 
+updated 
+April 
+7, 
+2023,
+https://fred.stlouisfed.org/series/MANEMP; Organisation for Economic Co-operation and
+Development, “Employment by Economic Activity: Agriculture: All Persons for the United
+States (LFEAAGTTUSQ647S),” retrieved from FRED, Federal Reserve Bank of St. Louis,
+updated April 20, 2023, https://fred.stlouisfed.org/series/LFEAAGTTUSQ647S; US Bureau of
+Labor Statistics, “Civilian Labor Force Level (CLF16OV),” retrieved from FRED, Federal
+Reserve Bank of St. Louis, updated April 7, 2023, https://fred.stlouisfed.org/series/CLF16OV.
+BACK TO NOTE REFERENCE 28
+29. Lebergott, “Labor Force and Employment, 1800–1960,” 118; US Census Bureau, “Historical
+National Population Estimates July 1, 1900 to July 1, 1999,” Population Estimates Program,
+Population 
+Division, 
+US 
+Census 
+Bureau, 
+revised 
+June 
+28, 
+2000,
+https://www2.census.gov/programs-surveys/popest/tables/1900-
+1980/national/totals/popclockest.txt.
+BACK TO NOTE REFERENCE 29
+30. US Bureau of Labor Statistics, “Civilian Labor Force Level (CLF16OV)”; US Bureau of
+Economic Analysis, “Population (B230RC0A052NBEA),” retrieved from FRED, Federal
+Reserve 
+Bank 
+of 
+St. 
+Louis, 
+updated 
+January 
+26, 
+2023,
+https://fred.stlouisfed.org/series/B230RC0A052NBEA.
+BACK TO NOTE REFERENCE 30
+31. Michael Huberman and Chris Minns, “The Times They Are Not Changin’: Days and Hours of
+Work in Old and New Worlds, 1870–2000,” Explorations in Economic History 44, no. 4 (July
+12, 2007): 548, https://personal.lse.ac.uk/minns/Huberman_Minns_EEH_2007.pdf; University
+of Groningen and University of California, Davis, “Average Annual Hours Worked by Persons
+Engaged for United States (AVHWPEUSA065NRUG),” retrieved from FRED, Federal
+Reserve 
+Bank 
+of 
+St. 
+Louis, 
+updated 
+January 
+21, 
+2021,
+https://fred.stlouisfed.org/series/AVHWPEUSA065NRUG; Robert C. Feenstra, Robert Inklaar,
+and Marcel P. Timmer, “The Next Generation of the Penn World Table,” American Economic
+Review 
+105, 
+no. 
+10 
+(2015): 
+3150–82,
+https://www.rug.nl/ggdc/docs/the_next_generation_of_the_penn_world_table.pdf.
+BACK TO NOTE REFERENCE 31
+32. US Bureau of Labor Statistics, “Personal Income Per Capita (A792RC0A052NBEA),”
+retrieved from FRED, Federal Reserve Bank of St. Louis, updated March 30, 2023,
+https://fred.stlouisfed.org/series/A792RC0A052NBEA; “CPI Inflation Calculator,” US Bureau
+of Labor Statistics, accessed April 20, 2023, https://data.bls.gov/cgi-bin/cpicalc.pl; US Bureau
+of Labor Statistics, “Civilian Labor Force Level (CLF16OV)”; US Bureau of Labor Statistics,

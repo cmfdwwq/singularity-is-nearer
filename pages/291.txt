@@ -1,0 +1,29 @@
+these values are achievable in practice, it is clear that such technology will
+allow the digital parts of our brain (stored on nonbiological computing
+substrates) to vastly outnumber and outperform the biological ones.
+Recall my estimate that the computation inside the human brain (at the
+level of neurons) is on the order of 1014 per second. As of 2023, $1,000 of
+computing power could perform up to 130 trillion computations per second.
+[130] Based on the 2000–2023 trend, by 2053 about $1,000 of computing
+power (in 2023 dollars) will be enough to perform around 7 million times as
+many computations per second as the unenhanced human brain.[131] If it
+turns out, as I suspect, that only a fraction of the brain’s neurons are
+necessary to digitize the conscious mind (e.g., if we don’t have to simulate
+the actions of many cells that govern the body’s other organs), this point
+could be reached several years sooner. And even if it turns out that
+digitizing our conscious minds requires simulating every protein in every
+neuron (which I think is unlikely), it might take a few more decades to
+reach that level of affordability—but it’s still something that would happen
+within the lifetimes of many people living today. In other words, because
+this future depends on fundamental exponential trends, even if we greatly
+change our assumptions about how easy it will be to affordably digitize
+ourselves, that won’t dramatically change the date by which this milestone
+will be reached.
+In the 2040s and 2050s, we will rebuild our bodies and brains to go
+vastly beyond what our biology is capable of, including their backup and
+survival. As nanotechnology takes off, we will be able to produce an
+optimized body at will: we’ll be able to run much faster and longer, swim
+and breathe under the ocean like fish, and even give ourselves working
+wings if we want them. We will think millions of times faster, but most
+importantly, we will not be dependent on the survival of any of our bodies
+for our selves to survive.

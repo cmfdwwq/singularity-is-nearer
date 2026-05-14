@@ -1,0 +1,20 @@
+asynchronous,  25
+defining the topology,  20–21
+diagram of simple,  19
+key design decisions,  22–24
+Perceptrons,  27–28,  29,  57
+problem input,  19–20
+recognition trials,  21–22,  24
+synchronous,  25
+training,  22
+variations,  25
+neurograins,  71
+neurons,  71,  77,  93
+brain computing speed,  30–31,  32,  35,  61,  245–46,  264–65
+neural nets,  20–24
+neutrons,  7,  97
+Newell, Allen,  15
+New Kind of Science, A (Wolfram),  82–83
+news media,  130
+bad news bias,  114–16,  119–20
+newspapers,  130

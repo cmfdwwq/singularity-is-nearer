@@ -1,0 +1,3 @@
+World Wind Electricity Generation[181]
+Linear scale
+Sources: Our World in Data; BP; Ember

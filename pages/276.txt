@@ -1,0 +1,33 @@
+against this. If the instructions must all come from a central source, shutting
+off the broadcast in an emergency would render the nanobots inactive and
+physically unable to continue self-replicating.
+The actual construction machine taking these instructions would be a
+simple molecular robot with a single arm, similar to von Neumann’s
+universal constructor, built on a tiny scale.[66] The feasibility of building
+molecular-scale robot arms, gears, rotors, and motors has already been
+demonstrated repeatedly.[67]
+Physics does not allow a molecular-scale arm moving atoms around to
+grasp and carry them the way a human hand would. This makes the future
+of nanotechnology controversial. In 2001, American physicist and chemist
+Richard Smalley began a public debate with Eric Drexler over whether
+atomically precise manufacturing using “molecular assemblers” will ever
+be possible.[68] Both Smalley and Drexler had made essential contributions
+to the field of nanotechnology, but they differed in their approaches.
+Drexler argued that “top-down” methods are the ultimate goal of nanotech,
+allowing fabricator machines to build nanobots from scratch. Smalley
+argued that the laws of physics make this an impossibility—that “bottom-
+up” approaches of biology-style self-assembly are the only sensible goal.
+Smalley’s objection was twofold: the “fat fingers problem,” in which the
+manipulator arms necessary for moving a reaction’s atoms into place would
+be too bulky to work effectively at the nanoscale, and the “sticky fingers
+problem,” in which atoms being moved around would adhere to the
+manipulator arms.
+Drexler responded that techniques designed to use a single manipulator
+arm wouldn’t confront the former problem, and biological machines like
+enzymes and ribosomes already demonstrate that the latter is possible to
+overcome. As the debate heated up in 2003, I offered my own comments,
+mainly coming down on Drexler’s side of the argument.[69] Looking back
+almost two decades later, I am pleased to say that recent advances in
+nanotechnology are making the “top-down” view look more and more
+plausible—even though it will be at least a decade before the field starts
+maturing, likely aided by advances in AI. Scientists have already made

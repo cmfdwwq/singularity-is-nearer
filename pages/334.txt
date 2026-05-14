@@ -1,0 +1,3 @@
+Performance source: INT8 performance per chip. See Google Cloud, “System Architecture,” Google
+Cloud, accessed November 13, 2023, https://cloud.google.com/tpu/docs/system-architecture-tpu-
+vm#tpu_v5e.

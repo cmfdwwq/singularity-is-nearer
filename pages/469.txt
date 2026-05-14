@@ -1,0 +1,48 @@
+Ralph C. Merkle et al., “Mechanical Computing Systems Using Only Links and Rotary Joints,”
+24–27; Yehe Liu, Roberto Ballarini, and Steven J. Eppell, “Tension Tests on Mammalian
+Collagen Fibrils,” Interface Focus 6, no. 1, article 20150080 (February 6, 2016),
+https://doi.org/10.1098/rsfs.2015.0080; Min-Feng Yu et al., “Strength and Breaking Mechanism
+of Multiwalled Carbon Nanotubes Under Tensile Load,” Science 287, no. 5453 (January 28,
+2000): 637–40, https://doi.org/10.1126/science.287.5453.637; Amit Banerjee et al., “Ultralarge
+Elastic Deformation of Nanoscale Diamond,” Science 360, no. 6386 (April 20, 2018): 300–302,
+https://doi.org/10.1126/science.aar4165; Drexler, Nanosystems, 24–35, 142–43.
+BACK TO NOTE REFERENCE 125
+126. Robert A. Freitas, “Exploratory Design in Medical Nanotechnology: A Mechanical Artificial
+Red Cell,” Artificial Cells, Blood Substitutes, and Biotechnology 26, no. 4 (1998): 411–30,
+https://doi.org/10.3109/10731199809117682.
+BACK TO NOTE REFERENCE 126
+127. Freitas, “Exploratory Design in Medical Nanotechnology,” 426; Robert A. Freitas Jr.,
+“Respirocytes: A Mechanical Artificial Red Cell: Exploratory Design in Medical
+Nanotechnology,” Foresight Institute/Institute for Molecular Manufacturing,” April 17, 1996,
+https://web.archive.org/web/20210509160649/https://foresight.org/Nanomedicine/Respirocytes
+.php.
+BACK TO NOTE REFERENCE 127
+128. Herculano-Houzel, “The Human Brain in Numbers”; Drachman, “Do We Have Brain to
+Spare?”; Hervé Lemaître et al., “Normal Age-Related Brain Morphometric Changes:
+Nonuniformity Across Cortical Thickness, Surface Area and Grey Matter Volume?,”
+Neurobiology 
+of 
+Aging 
+33, 
+no. 
+3 
+(March 
+2012): 
+617.e1–617.e9,
+https://doi.org/10.1016/j.neurobiolaging.2010.07.013; Merkle et al., “Mechanical Computing
+Systems Using Only Links and Rotary Joints,” 24–27.
+BACK TO NOTE REFERENCE 128
+129. “Neuron Firing Rates in Humans,” AI Impacts; Merkle et al., “Mechanical Computing Systems
+Using Only Links and Rotary Joints,” 24–27; Drexler, Nanosystems, 370–71.
+BACK TO NOTE REFERENCE 129
+130. Herculano-Houzel, “The Human Brain in Numbers”; Drachman, “Do We Have Brain to
+Spare?”; “Firing Behavior and Network Activity of Single Neurons in Human Epileptic
+Hypothalamic Hamartoma,” Frontiers in Neurology 2, no. 210 (December 27, 2013),
+https://doi.org/10.3389/fneur.2013.00210; Ernest L. Abel, Behavioral Teratogenesis and
+Behavioral Mutagenesis: A Primer in Abnormal Development (New York: Plenum Press,
+1989), 113, https://books.google.co.uk/books?id=gV0rBgAAQBAJ; Anders Sandberg and Nick
+Bostrom, Whole Brain Emulation: A Roadmap, technical report 2008-3, Future of Humanity
+Institute, Oxford University (2008), 80, https://www.fhi.ox.ac.uk/brain-emulation-roadmap-
+report.pdf; see the appendix for the sources used for all the cost-of-computation calculations in
+this book.
+BACK TO NOTE REFERENCE 130

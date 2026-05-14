@@ -1,0 +1,33 @@
+In the long term, the economic incentives for automation will push AI to
+take over an ever-expanding set of tasks. All else being equal, it is less
+expensive to buy machines or AI software than to pay ongoing labor costs.
+[86] When business owners are designing their operations, they often have
+some flexibility over the balance between capital and labor. In places where
+wages are relatively low, it makes more sense to use labor-intensive
+processes. Where wages are high, there’s more of an incentive to innovate
+and design machines that require less labor. This is likely one reason why
+Great Britain was the cradle of the Industrial Revolution—it had wages that
+were higher than almost anywhere else in the world as well as abundant
+cheap coal. This drove development of technologies that substituted
+inexpensive steam power for expensive human labor. In today’s developed
+economies there is a similar dynamic. While machines can be one-time
+purchases that become assets, employee wages are ongoing costs, and
+workers have a range of other needs that employers must meet. So where
+it’s possible to increase automation, businesses have an incentive to do so.
+As AI approaches human—and, shortly thereafter, superhuman—levels of
+competence, there will be ever fewer tasks that unenhanced humans will be
+needed to perform. Until we merge with our AI more fully, this portends
+major disruptions for workers.
+Yet one sticking point in this thesis has been a productivity puzzle: if
+technological change really is starting to cause net job losses, classical
+economics predicts that there would be fewer hours worked for a given
+level of economic output. By definition, then, productivity would be
+markedly increasing. However, productivity growth as traditionally
+measured has actually slowed since the internet revolution in the 1990s.
+Productivity is often measured as real output per hour, which is the total
+amount of goods and services produced (adjusted for inflation) divided by
+the total number of hours worked to produce them. From the first quarter of
+1950 to the first quarter of 1990, real output per hour in the United States
+increased by an average of 0.55 percent per quarter.[87] As personal
+computers and the internet became widespread in the nineties, productivity
+gains accelerated. From the first quarter of 1990 to the first quarter of 2003,

@@ -1,0 +1,12 @@
+extract even as humanity’s need for cheap energy is soaring. Fortunately,
+the costs of environmentally friendly renewable energy have been dropping
+exponentially as we apply increasingly sophisticated technologies to the
+design of the underlying materials and mechanisms. For example, over the
+past decade we have been using supercomputing to discover new materials
+for both solar cells and energy storage—and in recent years deep neural nets
+have been employed for this as well.[172] As a result of these ongoing cost
+reductions, the overall amount of energy obtained from renewable sources
+—solar, wind, geothermal, tidal, and biofuels—is also growing
+exponentially.[173] Solar was responsible for about 3.6 percent of electricity
+in 2021, and this proportion has been doubling on average every twenty-
+eight months since 1983.[174] More on that later in this chapter.

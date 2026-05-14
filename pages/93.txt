@@ -1,0 +1,33 @@
+features in biology, all exhibit a class 4 type of coding.[27] We inhabit a
+world that is deeply affected by the kind of patterning found in such cellular
+automata—a very simple algorithm producing highly complex behavior
+straddling the boundary between order and chaos.
+It is this complexity in us that may give rise to consciousness and free
+will. Whether you ascribe the underlying programming of your free will to
+God or to panprotopsychism or to something else, you are more than the
+program itself.
+But it isn’t a coincidence that these rules would give rise to
+consciousness and such a wide range of other natural phenomena. Wolfram
+makes a forceful case that the laws of physics themselves arise from some
+kinds of computational rules related to cellular automata. In 2020 he
+announced the Wolfram Physics Project—an ambitious ongoing effort to
+understand all of physics via a model that is analogous to cellular automata
+but more generalized.[28]
+This would allow a sort of compromise between classical determinism
+and quantum indeterminism. While some parts of the macro-scale world
+can be approximated with algorithmic shortcuts—say, to predict where a
+satellite will be a million orbits from now—this is not true at the most
+fundamental scales. If reality is based on principles like class 4 rules at its
+deepest level, we could explain seeming randomness at the quantum scale
+in deterministic terms, but there would be no summarizing algorithm that
+could “look ahead” and predict the exact state of the entire universe at some
+time in the future.[29] This remains speculative, as we don’t yet know
+specifically what that full set of rules is. Perhaps a future “theory of
+everything” will unify all of this into one coherent explanation, but we’re
+not there yet.
+With effective prediction out of the question, that leaves simulation, but
+the universe couldn’t contain a computer large enough to simulate itself. In
+other words, there is no way to unfold reality without letting it actually go
+forward.
+Later in this chapter, I discuss future possibilities for transferring
+consciousness from our biological brains to nonbiological computers. This

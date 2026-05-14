@@ -1,0 +1,33 @@
+Google’s Imagen and a flowering of other models like Midjourney and
+Stable Diffusion, which quickly extended these capabilities to essentially
+photorealistic images.[107] Using a simple text input like “a photo of a fuzzy
+panda wearing a cowboy hat and black leather jacket riding a bike on top of
+a mountain,” the AI can conjure up a whole lifelike scene.[108] This
+creativity will transform creative fields that recently seemed strictly in the
+human realm.
+In addition to generating marvelous images, these multimodal models
+also achieved a more fundamental breakthrough. In general, models like
+GPT-3 exemplify “few-shot learning.” That is, after being trained, they can
+get a fairly small sample of text and cogently complete it. This is the
+equivalent of showing an image-focused AI only five images of something
+unfamiliar, like unicorns (instead of five thousand or five million, as
+previous methods required), and getting it to recognize new unicorn images,
+or even create unicorn images of its own. But DALL-E and Imagen took
+this a dramatic step further by excelling at “zero-shot learning.” DALL-E
+and Imagen could combine concepts they’d learned to create new images
+wildly different from anything they had ever seen in their training data.
+Prompted by the text “an illustration of a baby daikon radish in a tutu
+walking a dog,” DALL-E spat out adorable cartoon images of exactly that.
+Likewise for “a snail with the texture of a harp.” It even created “a
+professional high quality emoji of a lovestruck cup of boba”—complete
+with heart eyes beaming above the floating tapioca balls.
+Zero-shot learning is the very essence of analogical thinking and
+intelligence itself. It demonstrates that the AI isn’t just parroting back what
+we feed it. It is truly learning concepts with the ability to creatively apply
+them to novel problems. Perfecting these capabilities and expanding them
+across more domains will be a defining artificial intelligence challenge of
+the 2020s.
+In addition to zero-shot flexibility within a given type of task, AI models
+are also rapidly gaining cross-domain flexibility. Just seventeen months
+after MuZero demonstrated mastery across numerous games, DeepMind
+unveiled Gato—a single neural network that can tackle tasks ranging from

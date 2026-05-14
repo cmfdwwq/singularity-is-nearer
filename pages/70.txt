@@ -1,0 +1,33 @@
+interview the contestants and what capabilities the judges should have. On
+April 9, 2002, personal computing pioneer Mitch Kapor and I engaged in
+the first “Long Now” bet, concerning whether or not such a Turing test
+would be passed by 2029.[152] It introduced a series of issues such as
+defining how much cognitive enhancement a human could have (to be a
+judge or a human foil) and still be considered a human.
+The reason a well-defined empirical test is necessary is that, as
+mentioned previously, humans have a powerful tendency to redefine
+whatever artificial intelligence achieves as not really so hard in hindsight.
+This is often referred to as the “AI effect.”[153] Over the seven decades
+since Alan Turing devised his imitation game, computers have gradually
+surpassed humans in many narrow areas of intelligence. But they’ve always
+lacked the breadth and flexibility of human intellect. After IBM’s Deep
+Blue supercomputer beat world chess champion Garry Kasparov in 1997,
+many commentators dismissed the accomplishment’s relevance to real-
+world cognition.[154] Because chess involves perfect information about the
+location of the pieces on the board and their capabilities, and because there
+is a relatively small number of possible moves each turn, it is easy to
+represent the game mathematically. Thus, beating Kasparov could be
+written off as just a fancy trick of math. By contrast, some observers
+confidently predicted, computers would never master the kinds of
+ambiguous natural-language tasks that are needed to solve crossword
+puzzles or compete on the long-running quiz show Jeopardy![155] But
+crosswords fell within two years,[156] and less than twelve years after that,
+IBM’s Watson went on Jeopardy! and handily defeated the two greatest
+human players, Ken Jennings and Brad Rutter.[157]
+These matches demonstrate a very important idea about AI and the
+Turing test. Based on Watson’s ability to process game clues, buzz in, and
+confidently call out correct responses with his synthesized voice, “he”
+presented a very convincing illusion that he was thinking in a way that was
+very similar to how Ken and Brad were thinking. But that’s not the only
+information viewers of the match got. Along the bottom third of the screen,
+a display showed Watson’s top three guesses for each clue. Although the

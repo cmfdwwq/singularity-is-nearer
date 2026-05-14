@@ -1,0 +1,33 @@
+pandemic, vaccines typically took five to ten years to develop. Achieving
+this breakthrough so quickly surely saved millions of lives.
+But the war isn’t over. In 2021, with COVID-19 variants looming,
+researchers at USC developed an innovative AI tool to speed adaptive
+development of vaccines that may be needed as the virus continues to
+mutate.[13] Thanks to simulation, candidate vaccines can be designed in less
+than a minute and digitally validated within one hour. By the time you read
+this, even more advanced methods will likely be available.
+All the applications I’ve described are instances of a much more
+fundamental challenge in biology: predicting how proteins fold. The DNA
+instructions in our genome produce sequences of amino acids, which fold
+up into a protein whose three-dimensional features largely control how the
+protein actually works. Our bodies are mostly made of proteins, so
+understanding the relationship between their composition and function is
+key to developing new medicines and curing disease. Unfortunately,
+humans have had a fairly low accuracy rate at predicting protein folding, as
+the complexity involved defies any single easy-to-conceptualize rule. Thus,
+discoveries still depend on luck and laborious effort, and optimal solutions
+may remain undiscovered. This has long been one of the main obstacles to
+achieving new pharmaceutical breakthroughs.[14]
+This is where the pattern recognition capabilities of AI offer a profound
+advantage. In 2018 Alphabet’s DeepMind created a program called
+AlphaFold, which competed against the leading protein-folding predictors,
+including both human scientists and earlier software-driven approaches.[15]
+DeepMind did not use the usual method of drawing on a catalog of protein
+shapes to be used as models. Like AlphaGo Zero, it dispensed with
+established human knowledge. AlphaFold placed a prominent first out of
+ninety-eight competing programs, having accurately predicted twenty-five
+out of forty-three proteins, whereas the second-place competitor got only
+three out of forty-three.[16]
+Yet the AI predictions still weren’t as accurate as lab experiments, so
+DeepMind went back to the drawing board and incorporated transformers—
+the deep-learning technique that powers GPT-3. In 2021 DeepMind publicly

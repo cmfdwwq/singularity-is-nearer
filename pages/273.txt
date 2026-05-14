@@ -1,0 +1,33 @@
+densely and efficiently than the brain’s neurons, and because they can both
+be physically larger than the brain and network together remotely, they will
+leave unaugmented biological brains in the dust. The future is clear: minds
+based only on the organic substrates of biological brains can’t hope to keep
+up with minds augmented by nonbiological precision nanoengineering.
+The first reference to nanotechnology was made by the physicist Richard
+Feynman (1918–1988) in his seminal 1959 lecture “There’s Plenty of Room
+at the Bottom,” in which he described the inevitability of creating machines
+at the scale of individual atoms, as well as the profound implications of
+doing so.[51] As Feynman said: “The principles of physics, as far as I can
+see, do not speak against the possibility of maneuvering things atom by
+atom…. It would be, in principle, possible…for a physicist to synthesize
+any chemical substance that the chemist writes down…. How? Put the
+atoms down where the chemist says, and so you make the substance.”[52]
+Feynmann was optimistic: “The problems of chemistry and biology can be
+greatly helped if our ability to see what we are doing, and to do things on an
+atomic level, is ultimately developed—a development which I think cannot
+be avoided.”
+In order for nanotechnology to have an impact on large objects, it needs
+to have a self-replication system. The idea of how to create a self-
+replicating module was first formalized by legendary mathematician John
+von Neumann (1903–1957) in a series of lectures during the late 1940s and
+in a 1955 Scientific American article.[53] But the full range of his ideas was
+not collected and widely published until 1966, almost a decade after his
+death. Von Neumann’s approach was highly abstract and mathematical, and
+focused mostly on the logical underpinnings rather than the detailed
+physical practicalities of building self-replicating machines. In his concept,
+a self-replicator includes a “universal computer” and a “universal
+constructor.” The computer runs a program that controls the constructor,
+and the constructor can copy both the whole self-replicator and the program
+—so the copies can do likewise indefinitely.[54]
+In the mid-1980s, engineer K. Eric Drexler founded the modern field of
+nanotechnology, building upon this concept from von Neumann.[55] Drexler

@@ -1,0 +1,33 @@
+will be faster and smoother, and you can devote your attention to other
+aspects of success. When musicians have this mastery of their instrument,
+they can produce a given note as effortlessly and intuitively as ordinary
+people produce notes with their voice while singing “Happy Birthday.” If I
+asked you how you make your vocal cords produce the right note as
+opposed to the wrong one, you probably couldn’t describe the process in
+words. This is what psychologists and coaches call “unconscious
+competence,” because the ability largely functions at a level below your
+conscious awareness.[42]
+Yet the powers of the cerebellum aren’t the result of some supremely
+complex architecture. While it does contain the majority of the neurons in
+an adult human (or other species’) brain, there is not a lot of information
+about its overall design in the genome—it is composed largely of small and
+simple modules.[43] Although neuroscience is still working to understand
+the details of how the cerebellum functions, we know that it consists of
+thousands of small processing modules arranged in a feed-forward
+structure.[44] This helps shape our understanding of what neural
+architectures are needed to accomplish the cerebellum’s functions, and new
+discoveries about the cerebellum may therefore provide further insights that
+are useful to the AI field.
+Most of the cerebellum’s modules have narrowly defined functions—
+those that govern your finger movements while playing the piano don’t
+apply to the movement of your legs while walking. Even though the
+cerebellum has been a key brain region for hundreds of millions of years,
+humans rely on it less and less for survival, as our more flexible neocortex
+has taken the lead in navigating modern society.[45]
+By contrast, non-mammalian animals don’t have the advantages of a
+neocortex. Rather, their cerebellums have recorded very precisely the key
+behaviors that they need to survive. These cerebellum-driven animal
+behaviors are known as fixed action patterns. These are hardwired into
+members of a species, unlike behavior learned through observation and
+imitation. Even in mammals, some fairly complex behaviors are innate. For
+example, deer mice dig short burrows, while beach mice dig longer burrows

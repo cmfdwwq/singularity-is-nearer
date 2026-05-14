@@ -1,0 +1,20 @@
+If different computational processes lead a future AI to make
+groundbreaking scientific discoveries or write heartrending novels, why
+should we care how they were generated? And if an AI is able to eloquently
+proclaim its own consciousness, what ethical grounds could we have for
+insisting that only our own biology can give rise to worthwhile sentience?
+The empiricism of the Turing test puts our focus firmly where it should be.
+Yet while the Turing test will be very useful for assessing the progress of
+AI, we should not treat it as the sole benchmark of advanced intelligence.
+As systems like PaLM 2 and GPT-4 have demonstrated, machines can
+surpass humans at cognitively demanding tasks without being able to
+convincingly imitate a human in other domains. Between 2023 and 2029,
+the year I expect the first robust Turing test to be passed, computers will
+achieve clearly superhuman ability in a widening range of areas. Indeed, it
+is even possible that AI could achieve a superhuman level of skill at
+programming itself before it masters the commonsense social subtleties of
+the Turing test. That remains an unresolved question, but the possibility
+shows why our notion of human-level intelligence needs to be rich and
+nuanced. The Turing test is certainly a major part of this, but we’ll also need
+to develop more sophisticated means of assessing the complex and varied
+ways that human and machine intelligence will be similar and different.

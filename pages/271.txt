@@ -1,0 +1,32 @@
+remarkable levels of performance. For the same reason, it will be relatively
+easy to generalize systems like CheXNet and its cousin CheXpert to other
+kinds of medical image analysis. Ultimately AI will likely be able to unlock
+vast untapped potential in medical images—perhaps identifying risk factors
+hidden in apparently healthy organs, which might allow lifesaving
+preventive measures long before a problem causes damage.
+Surgeries will also benefit from this revolution, as both the amount of
+quality data about surgeries and available computational resources are
+rapidly growing.[40] For years robots have been used to assist human
+doctors, but they are now demonstrating an ability to perform without
+human participation. In the United States in 2016, the Smart Tissue
+Autonomous Robot (STAR) achieved better outcomes than human surgeons
+at an intestinal stitching task in animal testing.[41] In 2017, a Chinese robot
+completed a full dental implant surgery on its own, a very high-precision
+procedure.[42] Then, in 2020, Neuralink debuted a surgical robot that
+automates much of the process of implanting a brain–computer interface,
+and the company is working toward full autonomy.[43]
+The average human surgeon may perform several hundred surgeries per
+year, amounting to, at most, a few tens of thousands over a full career. In
+many cases, such as surgeons in specialties requiring longer and more
+complex procedures, this number may be even smaller. By contrast, the AI
+powering robotic surgeons will be able to learn from the experience of any
+surgery that system performs, anywhere in the world. This will cover a
+much wider range of clinical circumstances than any human could
+encounter—potentially many millions of surgeries. In addition, the AI will
+be able to perform billions of simulated surgeries, tinkering with unusual
+variables that would be impossible or unethical to train on in a clinical
+setting. For example, simulated surgeries could train robotic surgeons in
+dealing with rare combinations of diseases, or in pushing the limits of
+trauma medicine with complex injuries that most surgeons won’t see even
+once in a career. This will make surgery much safer and more effective than
+it is today.[44]

@@ -1,0 +1,76 @@
+alphafold-predicts-3d-shapes-of-proteins; Matt Reynolds, “DeepMind’s AI Is Getting Closer to
+Its 
+First 
+Big 
+Real-World 
+Application,” 
+Wired, 
+January 
+15, 
+2020,
+https://www.wired.co.uk/article/deepmind-protein-folding-alphafold.
+BACK TO NOTE REFERENCE 16
+17. For some more detailed explainers of AlphaFold 2 and the scientific paper describing it, see
+“AlphaFold: The Making of a Scientific Breakthrough,” DeepMind, YouTube video, November
+30, 2020, https://www.youtube.com/watch?v=gg7WjuFs8F4; “DeepMind Solves Protein
+Folding 
+| 
+AlphaFold 
+2,” 
+Lex 
+Fridman, 
+YouTube 
+video, 
+December 
+2, 
+2020,
+https://www.youtube.com/watch?v=W7wJDJ56c88; Ewen Callaway, “ ‘It Will Change
+Everything’: DeepMind’s AI Makes Gigantic Leap in Solving Protein Structures,” Nature 588,
+no. 7837 (November 30, 2020): 203–4, https://doi.org/10.1038/d41586-020-03348-4; Demis
+Hassabis, “Putting the Power of AlphaFold into the World’s Hands,” DeepMind, July 22, 2022,
+https://deepmind.com/blog/article/putting-the-power-of-alphafold-into-the-worlds-hands; John
+Jumper et al., “Highly Accurate Protein Structure Prediction with AlphaFold,” Nature 596, no.
+7873 (July 15, 2021): 583–89, https://doi.org/10.1038/s41586-021-03819-2.
+BACK TO NOTE REFERENCE 17
+18. Mohammed AlQuraishi, “Protein-Structure Prediction Revolutionized,” Nature 596, no. 7873
+(August 23, 2021): 487–88, https://doi.org/10.1038/d41586-021-02265-4.
+BACK TO NOTE REFERENCE 18
+19. Hassabis, “Putting the Power of AlphaFold into the World’s Hands”; Jumper et al., “Highly
+Accurate Protein Structure Prediction with AlphaFold.”
+BACK TO NOTE REFERENCE 19
+20. For relatively simple explainers of these methods, see National Cancer Institute, “CAR T Cells:
+Engineering Patients’ Immune Cells to Treat Their Cancers,” National Institutes of Health,
+March 10, 2022, https://www.cancer.gov/about-cancer/treatment/research/car-t-cells; “BiTE:
+The 
+Engager,” 
+Amgen, 
+2022, 
+https://www.amgenoncology.com/resources/BiTE-the-
+Engager.pdf; “Immune Checkpoint Inhibitor Cancer Treatment,” Memorial Sloan Kettering
+Cancer Center, accessed October 20, 2022, https://www.mskcc.org/cancer-care/diagnosis-
+treatment/cancer-treatments/immunotherapy/checkpoint-inhibitors.
+BACK TO NOTE REFERENCE 20
+21. Robert C. Sterner and Rosalie M. Sterner, “CAR-T Cell Therapy: Current Limitations and
+Potential 
+Strategies,” 
+Blood 
+Cancer 
+Journal 
+11, 
+article 
+69 
+(April 
+6, 
+2021),
+https://doi.org/10.1038/s41408-021-00459-7.
+BACK TO NOTE REFERENCE 21
+22. For succinct summaries of the theorized mechanisms of neurodegenerative diseases, see
+“Alzheimer’s Disease,” Mayo Clinic, February 19, 2022, https://www.mayoclinic.org/diseases-
+conditions/alzheimers-disease/symptoms-causes/syc-20350447; “Parkinson’s Disease,” Mayo
+Clinic, 
+July 
+8, 
+2022, 
+https://www.mayoclinic.org/diseases-conditions/parkinsons-
+disease/symptoms-causes/syc-20376055.
+BACK TO NOTE REFERENCE 22

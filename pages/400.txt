@@ -1,0 +1,57 @@
+139. Bolt and van Zanden, Maddison Project Database; Bolt and van Zanden, “Maddison Style
+Estimates of the Evolution of the World Economy”; US Bureau of Economic Analysis, “Real
+Gross Domestic Product Per Capita (A939RX0Q048SBEA)”; “Consumer Price Index, 1913,”
+Federal Reserve Bank of Minneapolis; US Bureau of Labor Statistics, “Consumer Price Index
+for All Urban Consumers”; McCusker, “Colonial Statistics,” V-671; Sutch, “National Income
+and Product”; Prados de la Escosura, “Lost Decades?”; Bolt et al., “Rebasing ‘Maddison.’ ”
+BACK TO NOTE REFERENCE 139
+140. Max Roser, “Working Hours,” Our World in Data, 2013, https://ourworldindata.org/working-
+hours; Michael Huberman and Chris Minns, “The Times They Are Not Changin’: Days and
+Hours of Work in Old and New Worlds, 1870–2000,” Explorations in Economic History 44, no.
+4 (July 12, 2007): 548, https://personal.lse.ac.uk/minns/Huberman_Minns_EEH_2007.pdf;
+University of Groningen and University of California, Davis, “Average Annual Hours Worked
+by Persons Engaged for United States (AVHWPEUSA065NRUG),” retrieved from FRED,
+Federal 
+Reserve 
+Bank 
+of 
+St. 
+Louis, 
+January 
+21, 
+2021,
+https://fred.stlouisfed.org/series/AVHWPEUSA065NRUG.
+BACK TO NOTE REFERENCE 140
+141. US Census Bureau, “Real Median Personal Income in the United States (MEPAINUSA672N),”
+retrieved from FRED, Federal Reserve Bank of St. Louis, updated September 13, 2022,
+https://fred.stlouisfed.org/series/MEPAINUSA672N; “Consumer Price Index, 1913–,” Federal
+Reserve Bank of Minneapolis; US Bureau of Labor Statistics, “Consumer Price Index for All
+Urban Consumers.”
+BACK TO NOTE REFERENCE 141
+142. US Bureau of Economic Analysis, “Personal Income Per Capita (A792RC0A052NBEA)”;
+Lindert and Williamson, “American Incomes 1774–1860”; Klein, “New State-Level Estimates
+of Personal Income in the United States, 1880–1910,” 220; “Consumer Price Index, 1800–,”
+Federal Reserve Bank of Minneapolis; US Bureau of Labor Statistics, “Consumer Price Index
+for All Urban Consumers.”
+BACK TO NOTE REFERENCE 142
+143. US Bureau of Economic Analysis, “Personal Income Per Capita (A792RC0A052NBEA)”;
+Huberman and Minns, “The Times They Are Not Changin’,” 548; University of Groningen and
+University of California, Davis, “Average Annual Hours Worked by Persons Engaged for
+United States; “Consumer Price Index, 1913–,” Federal Reserve Bank of Minneapolis.
+BACK TO NOTE REFERENCE 143
+144. Bolt and van Zanden, Maddison Project Database; US Bureau of Economic Analysis,
+“Population (B230RC0A052NBEA)”; US Bureau of Economic Analysis, “Personal Income
+(PI),” retrieved from FRED, Federal Reserve Bank of St. Louis, updated February 24, 2023,
+https://fred.stlouisfed.org/series/PI; US Bureau of Economic Analysis, “Hours Worked by Full-
+Time and Part-Time Employees (B4701C0A222NBEA),” retrieved from FRED, Federal
+Reserve 
+Bank 
+of 
+St. 
+Louis, 
+updated 
+October 
+12, 
+2022,
+https://fred.stlouisfed.org/series/B4701C0A222NBEA; Stanley Lebergott, “Labor Force and
+Employment, 1800–1960,” in Output, Employment, and Productivity in the United States After

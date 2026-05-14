@@ -1,0 +1,33 @@
+proposals have come from Ralph Merkle and his co-authors.[77] As early as
+1997 Merkle devised a “metabolism” for an assembler that could construct
+hydrocarbons like diamondoids from a “feedstock solution” of butadiyne.
+[78]
+Since The Singularity Is Near was published in 2005, there have also
+been exciting new breakthroughs in graphene (a one-atom-thick hexagonal
+lattice of carbon), carbon nanotubes (essentially rolled tubes of graphene),
+and carbon nanothreads (nearly one-dimensional strands of carbon
+surrounded by hydrogen), all of which will see a huge variety of practical
+applications over the next two decades.[79]
+Many pathways to this type of mechanosynthesis and other
+nanotechnologies are currently being pursued.[80] Among them are DNA
+origami[81] and DNA nanorobotics,[82] bio-inspired molecular machines,[83]
+molecular Lego,[84] single-atom qubits for quantum computing,[85] electron
+beam–based atom placement,[86] hydrogen depassivation lithography,[87]
+and scanning tunneling microscope–based manufacturing.[88] There are
+several stealth projects within these spaces that are making steady progress,
+and—considering that superhuman engineering AI will be available by the
+end of the 2020s to solve remaining problems—we are on track for
+nanotechnology concepts using atom-by-atom placement to be implemented
+sometime in the 2030s.
+In practice, this will entail information being imparted to “dumb” raw
+materials through an exponential process. A central computer would
+broadcast commands simultaneously to a small core of starting nanobots,
+placed amid the feedstock of atoms or basic molecules they need. They
+would be directed to self-replicate, iteratively creating a cascade of copies
+of themselves, soon reaching into the trillions of assemblers. Then the
+computer would give these molecular robots commands for how to build
+the desired structures.
+In the technology’s mature form, a molecular assembler might be a
+tabletop-size unit capable of manufacturing virtually any physical product
+for which it has the requisite atoms. This will require mastering one of the
+great challenges of nanoscale manufacturing: generalizability. It is one thing

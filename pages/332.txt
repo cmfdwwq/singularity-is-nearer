@@ -1,0 +1,30 @@
+Price source: “NVIDIA GeForce GTX TITAN X,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/geforce-gtx-titan-x.c2632.
+Performance source: “NVIDIA GeForce GTX TITAN X,” TechPowerUp, accessed November 10,
+2021, https://www.techpowerup.com/gpu-specs/geforce-gtx-titan-x.c2632.
+2016  TITAN X (PASCAL)
+Real price: $1,506.98
+Computations per second: 10,974,000,000,000
+Computations/second/dollar: 7,282,098,756
+Price source: “NVIDIA TITAN X Pascal,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/titan-x-pascal.c2863.
+Performance source: “NVIDIA TITAN X Pascal,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/titan-x-pascal.c2863.
+2017  AMD RADEON RX 580
+Real price: $281.83
+Computations per second: 6,100,000,000,000
+Computations/second/dollar: 21,643,984,475
+Price source: “AMD Radeon RX 580,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/radeon-rx-580.c2938.
+Performance source: “AMD Radeon RX 580,” TechPowerUp, accessed November 10, 2021,
+https://www.techpowerup.com/gpu-specs/radeon-rx-580.c2938.
+2021  GOOGLE CLOUD TPU V4-4096
+Real price: $22,796,129.30
+Computations per second: 1,100,000,000,000,000,000
+Computations/second/dollar: 48,253,805,968
+Price source: Wherever possible, this chart uses open-market equipment purchase costs as prices,
+which best reflects overall civilization-level progress in computing price-performance. Yet Google
+Cloud TPUs are not sold externally and are made available only on a time-rental basis. Counting the
+hourly rental costs as the price would reflect a staggeringly high price-performance, and while it
+would be accurate for some very small projects (e.g., short machine-learning tasks for which buying
+hardware wouldn’t be sensible), it would not reflect most actual use cases. Therefore, as a very rough

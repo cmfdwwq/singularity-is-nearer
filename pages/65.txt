@@ -1,0 +1,33 @@
+collection and analysis is more challenging. Arguing a legal case in court
+leads to clear win-or-loss outcomes, but it is hard to disentangle how much
+the lawyer’s skill contributed to these outcomes compared to factors like the
+strength of the case or juror bias. And in some instances, it’s not even clear
+how to quantify the skill—for example, quality of poetry writing or how
+suspenseful a mystery novel is. Yet even in these latter examples, proxy
+measures could plausibly be used to train AI. Poetry readers might provide
+scored 0–100 assessments of how beautiful a poem seemed to them, or
+fMRI could show how much their brains lit up. Heart rate data or cortisol
+levels might reveal readers’ reactions to suspense. The takeaway is that,
+with a sufficient amount of data, imperfect and indirect metrics can still
+guide AI toward improvement. Finding these metrics takes creativity and
+experimentation.
+While a neocortex can have some idea of what a training set is all about,
+a well-designed neural net can extract insights beyond what biological
+brains can perceive. From playing a game to driving a car, analyzing
+medical images, or predicting protein folding, data availability provides an
+increasingly clear path to superhuman performance. This is creating a
+powerful economic incentive to identify and collect kinds of data that were
+previously considered too difficult to bother with.
+It can be useful to think about data as a bit like petroleum. Oil deposits
+exist along a continuum of extraction difficulty.[136] Some oil gushes out of
+the ground under its own pressure, ready to refine and cheap to produce.
+Other deposits need expensive deep drilling, hydraulic fracturing, or special
+heating processes to extract it from shale rock. When oil prices are low,
+energy companies extract oil only from the cheap and easy sources, but as
+prices rise it becomes economically viable to exploit the tougher-to-access
+deposits.
+In a similar way, when the benefits of big data were relatively small,
+companies collected it only in cases where it was relatively cheap to do so.
+But as machine-learning techniques advance and compute becomes cheaper,
+the economic value (and often the social value) of many harder-to-access
+kinds of data will increase. Indeed, thanks to accelerating innovations in big

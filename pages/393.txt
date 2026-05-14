@@ -1,0 +1,53 @@
+BACK TO NOTE REFERENCE 99
+100. Estimated based primarily on data from the International Telecommunication Union. While the
+ITU does not directly collect data on the percentage of households with a computer,
+smartphone, or tablet (which would be the optimal metric), its estimates of the percentage of
+households with internet access at home is the best available proxy. We know all these
+households have some kind of functional computer, and this metric leaves out a small
+additional number of households with a computer but no internet access on any device, so I use
+that conservative figure here. See “Statistics—Individuals Using the Internet,” International
+Telecommunication 
+Union, 
+January 
+31, 
+2023, 
+https://www.itu.int/en/ITU-
+D/Statistics/Pages/stat/default.aspx; “Key ICT Indicators for Developed and Developing
+Countries,” ITU World Telecommunication/ICT Indicators Database.
+BACK TO NOTE REFERENCE 100
+101. Data includes both PCs and computer-containing devices such as tablets and smartphones. See
+“Computer and Internet Access in the United States: 2012—Table 4: Households with a
+Computer and Internet Use: 1984 to 2012,” US Census Bureau, February 3, 2014,
+https://www2.census.gov/programs-surveys/demo/tables/computer-internet/2012/computer-
+use-2012/table4.xls; Thom File and Camille Ryan, “Computer and Internet Use in the United
+States: 2013,” American Community Survey Reports ACS-28, US Census Bureau, November
+2014, 3, https://www.census.gov/content/dam/Census/library/publications/2017/acs/acs-37.pdf;
+Camille Ryan and Jamie M. Lewis, “Computer and Internet Use in the United States: 2015,”
+American Community Survey Reports ACS-37, US Census Bureau, September 2017, 4,
+https://www.census.gov/content/dam/Census/library/publications/2017/acs/acs-37.pdf; Martin,
+“Computer and Internet Use in the United States: 2018”; International Telecommunication
+Union, “Key ICT Indicators for Developed and Developing Countries, the World and Special
+Regions (Totals and Penetration Rates),” from ITU World Telecommunication/ICT Indicators
+Database, 
+International 
+Telecommunication 
+Union, 
+November 
+2020,
+https://www.itu.int/en/ITU-
+D/Statistics/Documents/facts/ITU_regional_global_Key_ICT_indicator_aggregates_Nov_2020
+.xlsx; “Statistics—Individuals Using the Internet,” International Telecommunication Union;
+International Telecommunication Union, “Key ICT Indicators for the World and Special
+Regions (Totals and Penetration Rates),” ITU World Telecommunication/ICT Indicators
+database, November 2022, updated February 15, 2023, https://www.itu.int/en/ITU-
+D/Statistics/Documents/facts/ITU_regional_global_Key_ICT_indicator_aggregates_Nov_2022
+_revised_15Feb2023.xlsx.
+BACK TO NOTE REFERENCE 101
+102. “Drug Discovery and Development Process,” Novartis, YouTube video, January 14, 2011,
+https://www.youtube.com/watch?v=3Gl0gAcW8rw; Robert Gaynes, “The Discovery of
+Penicillin—New Insights After More than 75 Years of Clinical Use,” Emerging Infectious
+Diseases 23, no. 5 (May 2017): 849–53, http://dx.doi.org/10.3201/eid2305.161556; Sabrina
+Barr, “Penicillin Allergy: How Common Is It and What Are the Symptoms,” Independent,
+October 23, 2018, https://www.independent.co.uk/life-style/health-and-families/penicillin-
+allergy-how-common-symptoms-antibiotic-drug-bacteria-a8597246.html.
+BACK TO NOTE REFERENCE 102

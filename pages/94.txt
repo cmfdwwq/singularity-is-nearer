@@ -1,0 +1,33 @@
+raises an important point for clarification. Although it will eventually
+become possible to digitally emulate the workings of the brain, this is not
+the same as pre-computing it in a deterministic sense. This is because brains
+(whether biological or not) are not closed systems. Brains take in input from
+the outside world and then manipulate it via astoundingly complex
+networks—in fact, scientists have recently identified networks in the brain
+that exist in up to eleven dimensions![30] This complexity likely makes use
+of rule 110–style phenomena for which there is no way to computationally
+“peek ahead” without simulating each step in sequence. And because brains
+are open systems, it is impossible to factor unknown future inputs into a
+step-by-step simulation. Thus, being able to replicate the function of the
+brain does not imply an ability to pre-compute its future states. That may be
+a good reason that the universe exists.
+Stated differently, if the rules of a universe are based on something like
+cellular automata, the only way for them to be expressed would be through
+unfolding step-by-step—through reality actually happening. By contrast, if
+a universe had rules that were deterministic but without automata-like
+emergence, or was based only on randomness, reality wouldn’t necessarily
+require the step-by-step unfolding that we actually observe. Further, if
+consciousness can emerge only from the kind of order-and-chaos
+complexity of class 4 automata, this can be seen as a philosophical
+argument for why we exist—without such rules, we wouldn’t be here to
+ponder the question.
+This opens the door to “compatibilism”—the view that a deterministic
+world can still be a world with free will.[31] We can make free decisions
+(that is, ones not caused by something else, like another person), even
+though our decisions are determined by underlying laws of reality. A
+determined world means that we could theoretically look either forward or
+backward in time, since everything is determined in either direction. But
+under rule 110–style rules, the only way we can perfectly see forward is
+through all the steps actually unfolding. And so, viewed through the lens of
+panprotopsychism, the emergent processes in our brains aren’t controlling
+us; they are us. We arise from deeper forces, but our choices cannot be

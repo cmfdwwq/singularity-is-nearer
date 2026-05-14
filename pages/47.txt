@@ -1,0 +1,31 @@
+DEEP LEARNING: RE-CREATING THE POWERS OF THE
+NEOCORTEX
+How can we digitally replicate the flexibility and abstraction power of the
+neocortex? As discussed at the beginning of this chapter, rule-based
+symbolic systems are too rigid to capture the fluidity of human cognition.
+Connectionist approaches were impractical for a long time because they
+take so much computing power to train. But the price of computation has
+fallen dramatically. Why?
+Intel cofounder Gordon Moore (1929–2023) was the eponymous
+originator of Moore’s law, which he first articulated in 1965 and has since
+become the most prominent trend in information technology.[74] In its best-
+known form, it observes that, owing to progressive miniaturization, the
+number of transistors that can be put on a computer chip doubles roughly
+every two years. Skeptics of continued exponential progress in computing
+have frequently pointed out that Moore’s law will inevitably come to an end
+as transistor density in integrated circuits reaches its physical limit at atomic
+scale, but this overlooks a deeper fact. Moore’s law is just one instance of
+the more fundamental force I call the law of accelerating returns, where
+information technology creates feedback loops of innovation. This had
+already driven exponentially improving computational price-performance
+across four major technological paradigms—electromechanical, relays,
+vacuum tubes, and transistors—when Moore made his famous observation.
+And after integrated circuits have reached their limits, new paradigms using
+nanomaterials or three-dimensional computing will take over.[75]
+This megatrend has been steadily and exponentially progressing since at
+least 1888 (long before Moore was even born!).[76] Around 2010 it finally
+reached a threshold where it became able to unlock the hidden power of a
+connectionist approach modeled on the many-layered hierarchical
+computation that takes place in the neocortex: deep learning. It is deep
+learning that has enabled the startling and seemingly sudden breakthroughs
+that the AI field has achieved since The Singularity Is Near was published.

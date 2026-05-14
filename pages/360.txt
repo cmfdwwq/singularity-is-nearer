@@ -1,0 +1,67 @@
+167. For an explainer on fMRI technology, see Mark Stokes, “What Does fMRI Measure?,”
+Scitable, 
+May 
+16, 
+2015, 
+https://www.nature.com/scitable/blog/brain-
+metrics/what_does_fmri_measure.
+BACK TO NOTE REFERENCE 167
+168. Sriranga Kashyap et al., “Resolving Laminar Activation in Human V1 Using Ultra-High Spatial
+Resolution fMRI at 7T,” Scientific Reports 8, article 17-63 (November 20, 2018),
+https://doi.org/10.1038/s41598-018-35333-3; Jozien Goense, Yvette Bohraus, and Nikos K.
+Logothetis, “fMRI at High Spatial Resolution: Implications for BOLD-Models,” Frontiers in
+Computational 
+Neuroscience 
+10, 
+no. 
+66 
+(June 
+28, 
+2016),
+https://doi.org/10.3389/fncom.2016.00066.
+BACK TO NOTE REFERENCE 168
+169. There are techniques that can achieve 100-millisecond temporal resolution, but they come at
+the cost of badly degraded spatial resolution, around 5–6 millimeters. See Benjamin Zahneisen
+et al., “Three-Dimensional MR-Encephalography: Fast Volumetric Brain Imaging Using
+Rosette Trajectories,” Magnetic Resonance in Medicine 65, no. 5 (May 2011): 1260–68,
+https://doi.org/10.1002/mrm.22711; David A. Feinberg et al., “Multiplexed Echo Planar
+Imaging for Sub-Second Whole Brain FMRI and Fast Diffusion Imaging.,” PloS ONE 5, no.
+12: e15710 (December 20, 2010), https://doi.org/10.1371/journal.pone.0015710.
+BACK TO NOTE REFERENCE 169
+170. Alexandra List et al., “Pattern Classification of EEG Signals Reveals Perceptual and
+Attentional 
+States,” 
+PLoS 
+ONE 
+12, 
+no. 
+4: 
+e0176349 
+(April 
+26, 
+2017),
+https://doi.org/10.1371/journal.pone.0176349; Boris Burle et al., “Spatial and Temporal
+Resolutions of EEG: Is It Really Black and White? A Scalp Current Density View,”
+International Journal of Psychophysiology 97, no. 3 (September 2015): 210–20,
+https://doi.org/10.1016/j.ijpsycho.2015.05.004.
+BACK TO NOTE REFERENCE 170
+171. Yahya Aghakhani et al., “Co-Localization Between the BOLD Response and Epileptiform
+Discharges Recorded by Simultaneous Intracranial EEG-fMRI at 3 T,” NeuroImage: Clinical 7
+(2015): 755–63, https://doi.org/10.1016/j.nicl.2015.03.002; Brigitte Stemmer and Frank A.
+Rodden, “Functional Brain Imaging of Language Processes,” in International Encyclopedia of
+the Social & Behavioral Sciences, ed. James D. Wright, 2nd ed. (Amsterdam: Elsevier Science,
+2015), 476–513, https://doi.org/10.1016/B978-0-08-097086-8.54009-4; Burle et al., “Spatial
+and Temporal Resolutions of EEG); Claudio Babiloni et al., “Fundamentals of
+Electroencefalography, 
+Magnetoencefalography, 
+and 
+Functional 
+Magnetic 
+Resonance
+Imaging,” in Brain Machine Interfaces for Space Applications: Enhancing Astronaut
+Capabilities, ed. Luca Rossini, Dario Izzo, and Leopold Summerer (New York: Academic
+Press, 2009), 73, https://books.google.co.uk/books?id=l5Q1bul_ZbEC.
+BACK TO NOTE REFERENCE 171
+172. For video of the BrainGate system in action, see BrainGate Collaboration, “Thought Control of
+Robotic Arms Using the BrainGate System,” NIHNINDS, YouTube video, May 16, 2012,
+https://www.youtube.com/watch?v=QRt8QCx3BCo.

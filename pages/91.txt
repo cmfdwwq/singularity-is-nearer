@@ -1,0 +1,2 @@
+If I follow this rule from a single starting black cell, the result is:
+If we continue the iterations, we get images like this:[24]

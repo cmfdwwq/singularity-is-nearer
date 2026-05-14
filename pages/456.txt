@@ -1,0 +1,53 @@
+27. “The Drug Development Process: Step 3: Clinical Resarch,” US Food and Drug
+Administration.
+BACK TO NOTE REFERENCE 27
+28. Daniel Bastardo Blanco, “Our Cells Are Filled with ‘Junk DNA’—Here’s Why We Need It,”
+Discover, August 13, 2019, https://www.discovermagazine.com/health/our-cells-are-filled-
+with-junk-dna-heres-why-we-need-it.
+BACK TO NOTE REFERENCE 28
+29. Jian Zhou et al., “Whole-Genome Deep-Learning Analysis Identifies Contribution of
+Noncoding Mutations to Autism Risk,” Nature Genetics 51, no. 6 (May 27, 2019): 973–80,
+https://doi.org/10.1038/s41588-019-0420-0; Thomas Sumner, “New Causes of Autism Found in
+‘Junk’ 
+DNA,” 
+Simons 
+Foundation, 
+May 
+27, 
+2019,
+https://www.simonsfoundation.org/2019/05/27/autism-noncoding-mutations.
+BACK TO NOTE REFERENCE 29
+30. Sumner, “New Causes of Autism Found in ‘Junk’ DNA.”
+BACK TO NOTE REFERENCE 30
+31. Nancy Fliesler, “Using Multiple Data Streams and Artificial Intelligence to ‘Nowcast’ Local
+Flu 
+Outbreaks,” 
+Vector, 
+Boston 
+Children’s 
+Hospital, 
+January 
+14, 
+2019,
+https://web.archive.org/web/20210121214157/https://vector.childrenshospital.org/2019/01/local
+-flu-prediction-argonet.
+BACK TO NOTE REFERENCE 31
+32. Fliesler, “Using Multiple Data Streams and Artificial Intelligence to ‘Nowcast’ Local Flu
+Outbreaks.”
+BACK TO NOTE REFERENCE 32
+33. Fliesler, “Using Multiple Data Streams and Artificial Intelligence to ‘Nowcast’ Local Flu
+Outbreaks.”
+BACK TO NOTE REFERENCE 33
+34. Fliesler, “Using Multiple Data Streams and Artificial Intelligence to ‘Nowcast’ Local Flu
+Outbreaks”; Fred S. Lu et al., “Improved State-Level Influenza Nowcasting in the United States
+Leveraging Internet-Based Data and Network Approaches,” Nature Communications 10, article
+147 (January 11, 2019), https://doi.org/10.1038/s41467-018-08082-0.
+BACK TO NOTE REFERENCE 34
+35. For more detail on CheXNet and its successor, CheXpert, see “CheXNet and Beyond,”
+Matthew Lungren, YouTube video, November 10, 2018, https://www.youtube.com/watch?
+v=JqYte9UMJCg; Pranav Rajpurkar et al., “CheXNet: Radiologist-Level Pneumonia Detection
+on Chest X-Rays with Deep Learning,” Stanford Machine Learning Group working paper,
+November 14, 2017, https://arxiv.org/pdf/1711.05225v1.pdf; Jeremy Irvin et al., “CheXpert: A
+Large Chest Radiograph Dataset with Uncertainty Labels and Expert Comparison,”
+Proceedings of the AAAI Conference on Artificial Intelligence 33, no. 1 (July 17, 2019): AAAI-
+10, IAAI-19, EAAI-20, https://www.aaai.org/ojs/index.php/AAAI/article/view/3834.

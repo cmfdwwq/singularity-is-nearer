@@ -1,0 +1,33 @@
+But that is not the most significant milestone for DeepMind. The next
+incarnation, AlphaZero, can transfer abilities learned from Go to other
+games like chess.[84] The program not only defeated all human challengers
+at chess but also defeated all other chess-playing machines, and did so after
+only four hours of training, using no prior knowledge except the rules. It
+was equally successful at the game Shōgi. The latest version as I write this
+is MuZero, which repeated these feats without even being given the rules!
+[85] With this “transfer learning” ability, MuZero can master any board
+game in which there is no chance, ambiguity, or hidden information, or any
+deterministic video game like Atari’s Pong. This ability to apply learning
+from one domain to a related subject is a key feature of human intelligence.
+But deep reinforcement learning is not limited to mastering such games.
+AIs that can play StarCraft II or poker, both of which feature uncertainty
+and require a sophisticated understanding of rival players in the game, have
+also recently exceeded the performance of all humans.[86] The only
+exceptions (for now) are board games that require very high linguistic
+competencies. Diplomacy is perhaps the best example of this—a world
+domination game that is impossible for a player to win through luck or skill,
+and forces players to talk to one another.[87] To win, you have to be able to
+convince people that moves that help you will be in their own self-interest.
+So an AI that can consistently dominate Diplomacy games will likely have
+also mastered deception and persuasion more broadly. But even at
+Diplomacy, AI made impressive progress in 2022, most notably Meta’s
+CICERO, which can beat many human players.[88] Such milestones are now
+being reached almost every week.
+The same deep-learning capabilities that dominate games with ease can
+also be applied to performance in complex real-world situations. Basically
+what we need is a simulator that can replicate the domain about which the
+AI is trying to learn—such as the varied and ambiguity-filled experience of
+driving a car. All kinds of things can happen while you’re behind the wheel,
+from another car suddenly stopping in front of you or coming toward you
+the wrong way to a child chasing a ball into the street. To address this, the
+Alphabet subsidiary Waymo created self-driving software for its

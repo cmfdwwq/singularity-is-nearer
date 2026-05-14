@@ -1,0 +1,25 @@
+CHAPTER 8
+DIALOGUE WITH CASSANDRA
+CASSANDRA: So you anticipate a neural net with sufficient processing
+power to be able to exceed all capabilities by humans by 2029.
+RAY: Correct. They are already doing that with one capability after
+another.
+CASSANDRA: And when they do that, they will be far better than any
+human in every skill possessed by any human.
+RAY: Correct. In one area after another, they will be better than all
+humans by 2029.
+CASSANDRA: And to pass a Turing test, an AI will have to be made less
+smart.
+RAY: Yes, otherwise we would know they would not be an unenhanced
+human.
+CASSANDRA: And you are also expecting that by the early 2030s we will
+have a means of going inside the brain and connecting to the top
+levels of the neocortex, both to tell what is going on and to
+activate connections.
+RAY: Right.
+CASSANDRA: And thus this superintelligence we are creating will directly
+be part of our brain, at least through these connections to the
+cloud.
+RAY: Correct.
+CASSANDRA: Okay, but these two advances—teaching a neural net
+everything that all humans can do and beyond and connecting

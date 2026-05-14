@@ -1,0 +1,33 @@
+dissimilar sentences will be far away from one another. If we run this
+process for many billions of sentences, the position of any sentence in the
+500-dimensional space will indicate what it means by virtue of what it is
+close to.
+In this way the AI learns meaning not from a grammatical rule book or
+dictionary but rather from the contexts that words are actually used in. For
+example, it would learn that the word “jam” has distinct homonyms by
+virtue of the fact that in some contexts people talk about eating jam, and in
+others they jam with electric guitars, but nobody talks about eating electric
+guitars. With the exception of the tiny fraction of our vocabularies we
+formally learn in school or look up explicitly, this is exactly how humans
+learn all the words we know. And AI has already expanded its associative
+powers beyond the realm of text. A 2021 OpenAI project called CLIP is a
+neural network trained to link images to text that describes them. As a
+result, nodes in CLIP are able to “respond to the same concept whether
+presented literally, symbolically, or conceptually.”[92] For example, the
+same node may fire in response to a photo of a spider, a drawing of Spider-
+Man, or the word “spider.” This is exactly how the human brain processes
+concepts across contexts, and it is a major leap forward for AI.
+Another variation of this method is a 500-dimensional space that carries
+sentences in every language. Thus, if you want to translate a sentence from
+one language to another, you just look for another sentence in the target
+language at the closest point in this hyperdimensional space. You can also
+find other sentences that are reasonably close to your intended meaning by
+looking at other nearby sentences in the space. A third option is to create
+two paired 500-dimensional spaces, where one of the spaces reveals the
+answers to questions in the first space. This requires assembling billions of
+sentences for which one is a response to the other. A further expansion of
+this concept is to create a “Universal Sentence Encoder,”[93] which my team
+at Google created to embed each sentence in a dataset with thousands of
+detected features such as “ironic,” humorous,” or “positive.” AI trained on
+this richer data learns not just to mimic how humans use language but also
+to grasp deeper semantic features that may not be apparent from the literal

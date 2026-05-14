@@ -1,0 +1,55 @@
+BACK TO NOTE REFERENCE 172
+173. Tech at Meta, “Imagining a New Interface: Hands-Free Communication Without Saying a
+Word,” Facebook Reality Labs, March 30, 2020, https://tech.fb.com/imagining-a-new-
+interface-hands-free-communication-without-saying-a-word; Tech at Meta, “BCI Milestone:
+New Research from UCSF with Support from Facebook Shows the Potential of Brain-
+Computer Interfaces for Restoring Speech Communication,” Facebook Reality Labs, July 14,
+2021, 
+https://tech.fb.com/ar-vr/2021/07/bci-milestone-new-research-from-ucsf-with-support-
+from-facebook-shows-the-potential-of-brain-computer-interfaces-for-restoring-speech-
+communication; Joseph G. Makin et al., “Machine Translation of Cortical Activity to Text with
+an Encoder–Decoder Framework,” Nature Neuroscience 23, no. 4 (March 30, 2020): 575–82,
+https://doi.org/10.1038/s41593-020-0608-8.
+BACK TO NOTE REFERENCE 173
+174. Antonio Regalado, “Facebook Is Ditching Plans to Make an Interface that Reads the Brain,”
+MIT 
+Technology 
+Review, 
+July 
+14, 
+2021,
+https://www.technologyreview.com/2021/07/14/1028447/facebook-brain-reading-interface-
+stops-funding.
+BACK TO NOTE REFERENCE 174
+175. For a long but very accessible conceptual explainer of Neuralink’s goals for brain–computer
+interfaces and the working paper explaining this technology in more technical detail, see Tim
+Urban, “Neuralink and the Brain’s Magical Future (G-Rated Version),” Wait But Why, April 20,
+2017, https://waitbutwhy.com/2017/04/neuralink-cleanversion.html; Elon Musk and Neuralink,
+“An Integrated Brain-Machine Interface Platform with Thousands of Channels,” Neuralink
+working paper, July 17, 2019, bioRxiv 703801, https://doi.org/10.1101/703801.
+BACK TO NOTE REFERENCE 175
+176. John Markoff, “Elon Musk’s Neuralink Wants ‘Sewing Machine-Like’ Robots to Wire Brains
+to 
+the 
+Internet,” 
+New 
+York 
+Times, 
+July 
+16, 
+2019,
+https://www.nytimes.com/2019/07/16/technology/neuralink-elon-musk.html.
+BACK TO NOTE REFERENCE 176
+177. To watch the monkey in action, see “Monkey MindPong,” Neuralink, YouTube video, April 8,
+2021, https://www.youtube.com/watch?v=rsCul1sp4hQ.
+BACK TO NOTE REFERENCE 177
+178. Kelsey Ables, “Musk’s Neuralink Implants Brain Chip in its First Human Subject,” Washington
+Post, January 30, 2024, https://www.washingtonpost.com/business/2024/01/30/neuralink-
+musk-first-human-brain-chip; Neuralink, “Neuralink Clinical Trial,” Neuralink, accessed
+February 6, 2024, https://neuralink.com/pdfs/PRIME-Study-Brochure.pdf; Rachael Levy and
+Hyunjoo Jin, “Musk Expects Brain Chip Start-up Neuralink to Implant ‘First Case’ This Year,”
+Reuters, June 20, 2023, https://www.reuters.com/technology/musk-expects-brain-chip-start-up-
+neuralink-implant-first-case-this-year-2023-06-16; Rachael Levy and Marisa Taylor, “U.S.
+Regulators Rejected Elon Musk’s Bid to Test Brain Chips in Humans, Citing Safety Risks,”
+Reuters, March 2, 2023, https://www.reuters.com/investigates/special-report/neuralink-musk-
+fda; Mary Beth Griggs, “Elon Musk Claims Neuralink Is About ‘Six Months’ Away from First

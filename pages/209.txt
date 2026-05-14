@@ -1,0 +1,33 @@
+smallest attainable design features shrinks) and costs fall, the range of
+goods that can be economically printed will grow. For example, many
+common fabrics have fibers with diameters that are 10 to 22 microns
+(millionths of a meter) wide.[269] Some 3D printers can already achieve
+resolution of 1 micron or less.[270] Once the technology can achieve fabric-
+like diameters with fabric-like materials at similar prices to regular fabric, it
+will be economically feasible to print out any clothing we wish.[271]
+Because printing speed is also increasing, high-volume manufacturing will
+become more practical.[272]
+In addition to manufacturing of everyday goods like shoes and tools,
+new research is applying 3D printing to biology. Scientists are currently
+testing techniques that will make possible the printing of human body
+tissues and, ultimately, whole organs.[273] The general principle involves a
+biologically inactive material, such as synthetic polymer or ceramic, printed
+into a three-dimensional “scaffold” in the shape of the desired body
+structure. Fluid rich with reprogrammed stem cells is then deposited over
+the scaffold, where the cells multiply and fill in the appropriate shape,
+thereby creating a replacement organ with the patient’s own DNA. United
+Therapeutics (a company for which I am a board member) is applying this
+approach (and others) to someday grow entire lungs, kidneys, and hearts.
+[274] This method will ultimately be far superior to transplanting organs
+from one person to another, which has profound limitations in terms of
+availability and incompatibility with a patient’s immune system.[275]
+One potential drawback of 3D printing is that it could be used to
+manufacture pirated designs. Why pay $200 for a pair of designer shoes if
+you can download the file and print them for yourself at a fraction of the
+cost? We are already facing similar issues with the intellectual property of
+music, books, movies, and other creative forms. All of this requires new
+approaches to protect intellectual property.[276]
+Another troubling implication is that decentralized manufacturing will
+allow civilians to create weapons that they otherwise couldn’t easily access.
+Files are already circulating on the internet that enable people to print the
+parts to assemble their own guns.[277] This will present a challenge for gun

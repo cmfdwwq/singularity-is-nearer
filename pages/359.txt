@@ -1,0 +1,56 @@
+160. Jeffrey Grubb, “Google Duplex: A.I. Assistant Calls Local Businesses to Make Appointments,”
+Jeff Grubb’s Game Mess, YouTube video, May 8, 2018, https://www.youtube.com/watch?
+v=D5VN56jQMWM; Georgina Torbet, “Google Duplex Begins International Rollout with a
+New Zealand pilot,” Engadget, October 22, 2019, https://www.engadget.com/2019-10-22-
+google-duplex-pilot-new-zealand.html; IBM, “Man vs. Machine: Highlights from the Debate
+Between IBM’s Project Debater and Harish Natarajan,” BusinessWorldTV, YouTube video,
+February 13, 2019, https://www.youtube.com/watch?v=nJXcFtY9cWY.
+BACK TO NOTE REFERENCE 160
+161. For more information on the problems LLMs have with hallucination, see Tom Simonite, “AI
+Has a Hallucination Problem That’s Proving Tough to Fix,” Wired, March 9, 2018,
+https://www.wired.com/story/ai-has-a-hallucination-problem-thats-proving-tough-to-fix; Craig
+S. Smith, “Hallucinations Could Blunt ChatGPT’s Success,” IEEE Spectrum, March 13, 2023,
+https://spectrum.ieee.org/ai-hallucination; Cade Metz, “What Makes A.I. Chatbots Go
+Wrong?,” 
+New 
+York 
+Times, 
+March 
+29, 
+2023 
+(updated 
+April 
+4, 
+2023),
+https://www.nytimes.com/2023/03/29/technology/ai-chatbots-hallucinations.html; Ziwei Ji et
+al., “Survey of Hallucination in Natural Language Generation,” ACM Computing Surveys 55,
+no. 12, article 248 (March 3, 2023): 1–38, https://doi.org/10.1145/3571730.
+BACK TO NOTE REFERENCE 161
+162. Jonathan Cohen, “Right on Track: NVIDIA Open-Source Software Helps Developers Add
+Guardrails 
+to 
+AI 
+Chatbots,” 
+NVIDIA, 
+April 
+25, 
+2023,
+https://blogs.nvidia.com/blog/2023/04/25/ai-chatbot-guardrails-nemo.
+BACK TO NOTE REFERENCE 162
+163. Turing, “Computing Machinery and Intelligence.”
+BACK TO NOTE REFERENCE 163
+164. Turing, “Computing Machinery and Intelligence.”
+BACK TO NOTE REFERENCE 164
+165. For example, in 2014 a chatbot called Eugene Goostman gained entirely unearned headlines as
+having passed the Turing test by imitating a thirteen-year-old Ukrainian boy who spoke poor
+English. See Doug Aamoth “Interview with Eugene Goostman, the Fake Kid Who Passed the
+Turing Test,” Time, June 9, 2014, https://time.com/2847900/eugene-goostman-turing-test.
+BACK TO NOTE REFERENCE 165
+166. For more information from our Google team on how Talk to Books worked, and for my TED
+podcast interview with Chris Anderson, see Google AI, “Talk to Books,” Experiments with
+Google, September 2018, https://experiments.withgoogle.com/talk-to-books; Chris Anderson,
+“Ray Kurzweil on What the Future Holds Next,” in The Ted Interview podcast, December
+2018,
+https://www.ted.com/talks/the_ted_interview_ray_kurzweil_on_what_the_future_holds_next/tr
+anscript.
+BACK TO NOTE REFERENCE 166

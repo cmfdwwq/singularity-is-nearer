@@ -1,0 +1,33 @@
+disease—mostly via drinking water contaminated by the bacteria in feces.
+[243] These diseases include cholera, dysentery, and typhoid fever and are
+particularly deadly to children.
+The problem is that much of the world still lacks the infrastructure to
+collect fresh water, keep it clean, and deliver it to homes for people to use
+for drinking, cooking, washing, and bathing. Constructing huge networks of
+wells, pumps, aqueducts, and pipes is expensive, and many developing
+countries cannot afford to do so. In addition, civil wars and other political
+problems sometimes make large infrastructure projects impractical. As a
+result, centralized water purification and distribution systems like those in
+developed countries are not a viable solution for most of that last tenth. The
+alternative is technologies that enable people to purify water in their local
+neighborhoods, or even on their own.
+In general, decentralized technologies will define the 2020s and beyond
+in many areas, including energy production (solar cells), food production
+(vertical agriculture), and production of everyday objects (3D printing). For
+water purification, this approach can take several forms, ranging from
+building-size machines like the Janicki Omni Processor that purify water
+for an entire village to portable filters like the LifeStraw that individuals
+can use.[244]
+Some purification cells use heat—from solar energy or burning fuels—
+to boil water before use. Boiling kills disease-causing bacteria but does not
+remove other toxic pollutants, and it is easy for the water to become
+recontaminated if it is not consumed immediately after boiling. Adding
+antibacterial chemicals to water can prevent recontamination, but it still
+does not remove other toxins. In recent years, some portable water
+purification units have used electricity to turn oxygen in the air into ozone,
+a gas that can be passed through water to kill pathogens very efficiently.[245]
+Others kill bacteria and viruses by shining strong ultraviolet light through
+the water. But this, likewise, does not protect against chemical pollution.
+An alternate method is filtration. For many years, filtration technology
+was able to get most but not all organisms and toxins out of water. Many of
+the deadliest viruses are so small that they pass through the holes in

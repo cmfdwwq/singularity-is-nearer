@@ -1,0 +1,33 @@
+look for the glasses when she comes back into the room? LaMDA correctly
+answered that she will look in the drawer. Within two years PaLM and
+GPT-4 were correctly answering many theory-of-mind questions. This
+capability will afford AI crucial flexibility. A human Go champion can play
+the game very well but can also monitor how other people nearby are doing
+and make jokes when appropriate, or be flexible and stop the game if
+someone needs medical attention.
+My optimism about AI soon closing the gap in all these areas rests on
+the convergence of three concurrent exponential trends: improving
+computing price-performance, which makes it cheaper to train large neural
+nets; the skyrocketing availability of richer and broader training data, which
+allows training computation cycles to be put to better use; and better
+algorithms that enable AI to learn and reason more efficiently.[132] Although
+computation speeds for the same cost have been doubling roughly every 1.4
+years on average since 2000, the actual growth in the total computations
+(“compute”) used to train a state-of-the-art artificial intelligence model has
+been doubling every 5.7 months since 2010. This is around a ten-billion-
+fold increase.[133] By contrast, during the pre-deep-learning era, from 1952
+(the demonstration of one of the first machine learning systems, six years
+before the Perceptron’s groundbreaking neural network) to the rise of big
+data, around 2010, there was a nearly two-year doubling time (which
+roughly tracked with Moore’s law) in the amount of compute to train a top
+AI.[134]
+Put another way, if the 1952–2010 trend had continued to 2021, compute
+would have increased by a factor of less than 75 instead of some ten-billion-
+fold. This has been much faster than improvements in overall computing
+price-performance. So the cause isn’t a major hardware revolution. Instead,
+it’s mainly two factors. First, AI researchers have been innovating new
+methods in parallel computing—so that greater numbers of chips can work
+together on the same machine-learning problem. Second, as big data has
+made deep learning more useful, investors around the world have been
+pouring ever greater amounts of money into the field, hoping to achieve
+breakthroughs.

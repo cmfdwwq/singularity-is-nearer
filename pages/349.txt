@@ -1,0 +1,52 @@
+82. Carl Engelking, “The AI That Dominated Humans in Go Is Already Obsolete,” Discover,
+October 
+18, 
+2017, 
+https://www.discovermagazine.com/technology/the-ai-that-dominated-
+humans-in-go-is-already-obsolete; DeepMind, “AlphaGo China,” DeepMind, accessed
+November 20, 2021, https://deepmind.com/alphago-china; DeepMind, “AlphaGo Zero: Starting
+from Scratch.”
+BACK TO NOTE REFERENCE 82
+83. DeepMind, “AlphaGo Zero: Starting from Scratch.”
+BACK TO NOTE REFERENCE 83
+84. David Silver et al., “AlphaZero: Shedding New Light on Chess, Shogi, and Go,” DeepMind,
+December 6, 2018, https://deepmind.com/blog/article/alphazero-shedding-new-light-grand-
+games-chess-shogi-and-go.
+BACK TO NOTE REFERENCE 84
+85. Julian Schrittwiese et al., “MuZero: Mastering Go, Chess, Shogi and Atari Without Rules,”
+DeepMind, December 23, 2020, https://deepmind.com/blog/article/muzero-mastering-go-chess-
+shogi-and-atari-without-rules.
+BACK TO NOTE REFERENCE 85
+86. AlphaStar Team, “AlphaStar: Mastering the Real-Time Strategy Game StarCraft II,”
+DeepMind, January 24, 2019, https://deepmind.com/blog/article/alphastar-mastering-real-time-
+strategy-game-starcraft-ii; Noam Brown and Tuomas Sandholm, “Superhuman AI for Heads-
+Up No-Limit Poker: Libratus Beats Top Professionals,” Science 359, no. 6374 (January 26,
+2018): 418–24, https://doi.org/10.1126/science.aao1733; Cade Metz, “Inside Libratus, the
+Poker 
+AI 
+That 
+Out-Bluffed 
+the 
+Best 
+Humans,” 
+Wired, 
+February 
+1, 
+2017,
+https://www.wired.com/2017/02/libratus.
+BACK TO NOTE REFERENCE 86
+87. For more on the dynamics of Diplomacy, see “Diplomacy: Running the Game #40, Politics
+#3,” Matthew Colville, YouTube video, July 15, 2017, https://www.youtube.com/watch?
+v=HWt0AQWjhPg; Ben Harsh, “Harsh Rules: Let’s Learn to Play Diplomacy,” Harsh Rules,
+YouTube video, August 9, 2018, https://www.youtube.com/watch?v=S-sSWsBdbNI; Blake
+Eskin, “World Domination: The Game,” Washington Post, November 14, 2004,
+https://www.washingtonpost.com/archive/lifestyle/magazine/2004/11/14/world-domination-
+the-game/b65c9d9f-71c7-4846-961f-6dcdd1891e01; David Hill, “The Board Game of the
+Alpha Nerds,” Grantland, June 18, 2014, https://grantland.com/features/diplomacy-the-board-
+game-of-the-alpha-nerds.
+BACK TO NOTE REFERENCE 87
+88. Matthew Hutson, “AI Learns the Art of Diplomacy,” Science, November 22, 2022,
+https://www.science.org/content/article/ai-learns-art-diplomacy-game; Yoram Bachrach and
+János Kramár, “AI for the Board Game Diplomacy,” DeepMind, December 6, 2022,
+https://www.deepmind.com/blog/ai-for-the-board-game-diplomacy.
+BACK TO NOTE REFERENCE 88

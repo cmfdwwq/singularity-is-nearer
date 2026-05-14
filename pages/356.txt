@@ -1,0 +1,74 @@
+138. For a much deeper dive on the potential nature of an intelligence explosion, see Nick Bostrom,
+“The Intelligence Explosion Hypothesis—eDay 2012,” EMERCE, YouTube video, November
+19, 2012, https://www.youtube.com/watch?v=g3FMpn321zs; Luke Muehlhauser and Anna
+Salamon, “Intelligence Explosion: Evidence and Import,” in Singularity Hypotheses: A
+Scientific and Philosophical Assessment, ed. Amnon Eden et al. (Berlin: Springer, 2013),
+https://intelligence.org/files/IE-EI.pdf; Eliezer Yudkowsky, “Recursive Self-Improvement,”
+LessWrong.com, 
+December 
+1, 
+2008,
+https://www.lesswrong.com/posts/JBadX7rwdcRFzGuju/recursive-self-improvement; 
+Eliezer
+Yudkowsky, 
+“Hard 
+Takeoff,” 
+LessWrong.com, 
+December 
+2, 
+2008,
+https://www.lesswrong.com/posts/tjH8XPxAnr6JRbh7k/hard-takeoff; 
+Eliezer 
+Yudkowsky,
+Intelligence Explosion Microeconomics, Machine Intelligence Research Institute technical
+report 2013-1, September 13, 2013, https://intelligence.org/files/IEM.pdf; I. J. Good,
+“Speculations Concerning the First Ultraintelligent Machine,” Advances in Computers 6
+(1966): 31–88, https://doi.org/10.1016/S0065-2458(08)60418-0; Ephrat Livni, “The Mirror
+Test for Animal Self-Awareness Reflects the Limits of Human Cognition,” Quartz, December
+19, 
+2018, 
+https://qz.com/1501318/the-mirror-test-for-animals-reflects-the-limits-of-human-
+cognition; Darold A. Treffert, “The Savant Syndrome: An Extraordinary Condition. A Synopsis:
+Past, Present, Future,” Philosophical Transactions of the Royal Society B: Biological Sciences
+364, no. 1522 (May 27, 2009): 1351–57, https://doi.org/10.1098/rstb.2008.0326.
+BACK TO NOTE REFERENCE 138
+139. Robin Hanson and Eliezer Yudkowsky, The Hanson-Yudkowsky AI-Foom Debate, Machine
+Intelligence Research Institute, 2013, https://intelligence.org/files/AIFoomDebate.pdf.
+BACK TO NOTE REFERENCE 139
+140. Hanson and Yudkowsky, Hanson-Yudkowsky AI-Foom Debate.
+BACK TO NOTE REFERENCE 140
+141. Jon Brodkin, “1.1 Quintillion Operations per Second: US Has World’s Fastest Supercomputer,”
+Ars Technica, May 31, 2022, https://arstechnica.com/information-technology/2022/05/1-1-
+quintillion-operations-per-second-us-has-worlds-fastest-supercomputer; 
+“November 
+2022,”
+Top500.org, accessed November 14, 2023, https://www.top500.org/lists/top500/2022/11.
+BACK TO NOTE REFERENCE 141
+142. For an outstanding report by Joseph Carlsmith at Open Philanthropy that deeply explores
+multiple perspectives on the topic and an AI Impacts summary of many estimates with varying
+methodologies, see Joseph Carlsmith, How Much Computational Power Does It Take to Match
+the 
+Human 
+Brain?, 
+Open 
+Philanthropy, 
+September 
+11, 
+2020,
+https://www.openphilanthropy.org/brain-computation-report; “Brain Performance in FLOPS,”
+AI Impacts, July 26, 2015, https://aiimpacts.org/brain-performance-in-flops.
+BACK TO NOTE REFERENCE 142
+143. Herculano-Houzel, “Human Brain in Numbers”; David A. Drachman, “Do We Have Brain to
+Spare?,” 
+Neurology 
+64, 
+no. 
+12 
+(June 
+27, 
+2005),
+https://doi.org/10.1212/01.WNL.0000166914.38327.BB; 
+Ernest 
+L. 
+Abel, 
+Behavioral
